@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:50:29.106Z",
+ "updated": "2026-12-17T21:46:45.320Z",
  "rate": 333.13,
  "games": [
   {
@@ -54,9 +54,9 @@
      "url": "https://www.cheapshark.com/redirect?dealID=nugMKgw%2BrFITk2HauITu32gSKG%2FfqavqESMi7cLKg0k%3D"
     },
     {
-     "store": "Gamesplanet",
-     "price": 11990,
-     "url": "https://www.cheapshark.com/redirect?dealID=d%2FYj6A60IXQ084UMtXtGws%2BW%2BijQzHCUJ8tBho6LF5Q%3D"
+     "store": "Steam",
+     "price": 8660,
+     "url": "https://www.cheapshark.com/redirect?dealID=TWtp9Qcp5CDEu0qsteGxrM0WpdAifR%2FsOMtW0yURvjo%3D"
     }
    ],
    "lowest": 7350,
@@ -69,12 +69,17 @@
    "id": 227942,
    "title": "Disco Elysium - The Final Cut",
    "genre": "RPG",
-   "plat": "IndieGala",
-   "sale": 2730,
+   "plat": "Steam",
+   "sale": 1330,
    "normal": 13320,
    "hue": 64,
    "rating": 4.6,
    "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D"
+    },
     {
      "store": "IndieGala",
      "price": 2730,
@@ -84,59 +89,54 @@
      "store": "GreenManGaming",
      "price": 2760,
      "url": "https://www.cheapshark.com/redirect?dealID=yH4q9vjfXHzCoklo17NcmhyjszB1yCsJkdj6wNWmJSo%3D"
-    },
-    {
-     "store": "Gamesplanet",
-     "price": 3150,
-     "url": "https://www.cheapshark.com/redirect?dealID=AUvSqG%2BjgjZBM4JGg0dEDho7mk8Sxn2CpCvml8OEW40%3D"
     }
    ],
    "lowest": 1200,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/header.jpg",
    "desc": "Disco Elysium - The Final Cut is a groundbreaking role playing game. You’re a detective with a unique skill system at your disposal and a whole city to carve your path across. Interrogate unforgettable characters, crack...",
    "rel": "2019-10-15",
-   "url": "https://www.cheapshark.com/redirect?dealID=3Y%2Fp3MbsSuCo%2FLOFoOL7cnlYwZl1qBKQCMsAaqZHRl8%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D"
   },
   {
    "id": 146697,
    "title": "Divinity: Original Sin - Enhanced Edition",
    "genre": "RPG",
-   "plat": "GOG",
-   "sale": 2000,
+   "plat": "Steam",
+   "sale": 1330,
    "normal": 13320,
    "hue": 192,
    "rating": 4.3,
    "offers": [
     {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D"
+    },
+    {
      "store": "GOG",
      "price": 2000,
      "url": "https://www.cheapshark.com/redirect?dealID=jwdaiSvD5t2xWwSWXlsejGLf56BiKCLJ8ZouICVKDzY%3D"
-    },
-    {
-     "store": "Steam",
-     "price": 13320,
-     "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D"
     }
    ],
    "lowest": 1330,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/373420/header.jpg",
    "desc": "Gather your party and get ready for the kick-ass new version of GameSpot's PC Game of the Year 2014. With hours of new content, new game modes, full voiceovers, split-screen multiplayer, and thousands of improvements,...",
    "rel": "2015-10-27",
-   "url": "https://www.cheapshark.com/redirect?dealID=jwdaiSvD5t2xWwSWXlsejGLf56BiKCLJ8ZouICVKDzY%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D"
   },
   {
    "id": 1684,
    "title": "Battlefield 3",
    "genre": "Action",
    "plat": "Steam",
-   "sale": 13320,
+   "sale": 660,
    "normal": 13320,
    "hue": 301,
    "rating": 3.5,
    "offers": [
     {
      "store": "Steam",
-     "price": 13320,
+     "price": 660,
      "url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D"
     }
    ],
@@ -205,14 +205,14 @@
    "title": "Half-Life 2",
    "genre": "Shooter",
    "plat": "Steam",
-   "sale": 3330,
+   "sale": 660,
    "normal": 3330,
    "hue": 328,
    "rating": 4.85,
    "offers": [
     {
      "store": "Steam",
-     "price": 3330,
+     "price": 660,
      "url": "https://www.cheapshark.com/redirect?dealID=Vz5eZMF1sKvs02I4cuEgrGnmM1r%2BkWHig0YMa0lJ0vM%3D"
     }
    ],
@@ -291,14 +291,14 @@
    "title": "Portal 2",
    "genre": "Adventure",
    "plat": "Steam",
-   "sale": 3330,
+   "sale": 660,
    "normal": 3330,
    "hue": 22,
    "rating": 4.9,
    "offers": [
     {
      "store": "Steam",
-     "price": 3330,
+     "price": 660,
      "url": "https://www.cheapshark.com/redirect?dealID=rwQ2JCEr5NOySyBsAj6fyPuZg4qMlh9w67U%2BmM6b2VE%3D"
     }
    ],
@@ -367,14 +367,14 @@
    "title": "Super Meat Boy",
    "genre": "Action",
    "plat": "Steam",
-   "sale": 4990,
+   "sale": 400,
    "normal": 4990,
    "hue": 156,
    "rating": 4.65,
    "offers": [
     {
      "store": "Steam",
-     "price": 4990,
+     "price": 400,
      "url": "https://www.cheapshark.com/redirect?dealID=Fs%2BQgmFZf9VVUIOJkAyGLakgSUq%2BFTHMuSGkS6qrs34%3D"
     },
     {
@@ -448,25 +448,25 @@
    "title": "Unity of Command II",
    "genre": "Strategy",
    "plat": "Steam",
-   "sale": 9990,
+   "sale": 1000,
    "normal": 9990,
    "hue": 251,
    "rating": 4,
    "offers": [
     {
      "store": "Steam",
-     "price": 9990,
+     "price": 1000,
      "url": "https://www.cheapshark.com/redirect?dealID=fwNwzWaH9FmEtHMgvo6sAC3Rh%2BYLdvHR2LPBx21jh9U%3D"
+    },
+    {
+     "store": "GamersGate",
+     "price": 1000,
+     "url": "https://www.cheapshark.com/redirect?dealID=vrL3GEG4hfW4ygd8ciHwmz0%2F2OlDCMlR%2Fuf1ZjXjaGY%3D"
     },
     {
      "store": "Fanatical",
      "price": 9990,
      "url": "https://www.cheapshark.com/redirect?dealID=JiyofpdvaidhbrzNOH2ZNG7vrWK9yjWBO%2FDly3nnhjA%3D"
-    },
-    {
-     "store": "GamersGate",
-     "price": 9990,
-     "url": "https://www.cheapshark.com/redirect?dealID=vrL3GEG4hfW4ygd8ciHwmz0%2F2OlDCMlR%2Fuf1ZjXjaGY%3D"
     }
    ],
    "lowest": 1000,
@@ -533,12 +533,17 @@
    "id": 170049,
    "title": "Wolfenstein II: The New Colossus",
    "genre": "Action",
-   "plat": "GreenManGaming",
-   "sale": 1660,
+   "plat": "Steam",
+   "sale": 1600,
    "normal": 19980,
    "hue": 284,
    "rating": 3.9,
    "offers": [
+    {
+     "store": "Steam",
+     "price": 1600,
+     "url": "https://www.cheapshark.com/redirect?dealID=87xV5nWWYreL5zsHRwL8OARvLSv%2BtjQKkqK9z04jzsc%3D"
+    },
     {
      "store": "GreenManGaming",
      "price": 1660,
@@ -548,32 +553,27 @@
      "store": "Fanatical",
      "price": 1800,
      "url": "https://www.cheapshark.com/redirect?dealID=Iv%2FGxj5CA5CLmzuFwqK5Fi1c9d%2BUR51S13mi%2BSV4A1U%3D"
-    },
-    {
-     "store": "Gamesplanet",
-     "price": 1880,
-     "url": "https://www.cheapshark.com/redirect?dealID=BF5oqEginLpxmFZWCYYONHiOlkSpGo6e9CMUdjKWlQQ%3D"
     }
    ],
-   "lowest": 1660,
+   "lowest": 1600,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/612880/header.jpg",
    "desc": "America, 1961. The assassination of Nazi General Deathshead was a short-lived victory. The Nazis maintain their stranglehold on the world. You are BJ Blazkowicz, aka “Terror-Billy,” member of the Resistance, scourge of...",
    "rel": "2017-10-26",
-   "url": "https://www.cheapshark.com/redirect?dealID=esTlL4z9bsy8mR%2FWllR0t75AA358eJzH4m8OFyKu3FU%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=87xV5nWWYreL5zsHRwL8OARvLSv%2BtjQKkqK9z04jzsc%3D"
   },
   {
    "id": 96380,
    "title": "Battlefield 4",
    "genre": "Action",
    "plat": "Steam",
-   "sale": 13320,
+   "sale": 660,
    "normal": 13320,
    "hue": 302,
    "rating": 4.15,
    "offers": [
     {
      "store": "Steam",
-     "price": 13320,
+     "price": 660,
      "url": "https://www.cheapshark.com/redirect?dealID=jorrBw%2B6tBsGXOvIN8XZmHUu3u3GwkMbrIugL3Qo4rE%3D"
     }
    ],
@@ -675,14 +675,14 @@
      "url": "https://www.cheapshark.com/redirect?dealID=dKEChl4oge1iERtCeaxD2Pq7SCbFHVCAeNBMa341tV8%3D"
     },
     {
+     "store": "Steam",
+     "price": 660,
+     "url": "https://www.cheapshark.com/redirect?dealID=4Qck4RHBfza55qmx04vbr3QeQKr8Jc322pFaUbKOQpg%3D"
+    },
+    {
      "store": "GreenManGaming",
      "price": 670,
      "url": "https://www.cheapshark.com/redirect?dealID=IU5qrbluBFU3yWJo4oQ4YIRnmFEqon4G6jAjOEa1dCA%3D"
-    },
-    {
-     "store": "WinGameStore",
-     "price": 1000,
-     "url": "https://www.cheapshark.com/redirect?dealID=enTlSHyxkIqQiwSNQ4ONlMuN07SVOUtXuDuJYpD9cgs%3D"
     }
    ],
    "lowest": 330,
@@ -693,6 +693,51 @@
   }
  ],
  "news": [
+  {
+   "id": 200521562,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+   "sum": "Strategy publisher doubles down on AI use following recent controversy, mandating it company-wide.",
+   "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+   "src": "PC Gamer",
+   "date": "2026-12-17T21:04:26.000Z",
+   "g": {
+    "id": 300391214,
+    "genre": "Strategy",
+    "hue": 254
+   }
+  },
+  {
+   "id": 200361912,
+   "cat": "UPCOMING",
+   "col": "#7ee0a0",
+   "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+   "sum": "The hardcore ruleset is available for testing right now before it launches next year.",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
+   "src": "PC Gamer",
+   "date": "2026-12-17T21:02:52.000Z",
+   "g": {
+    "id": 300435657,
+    "genre": "Action",
+    "hue": 57
+   }
+  },
+  {
+   "id": 200534239,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
+   "sum": "A movie based on the horror game Outlast was announced in 2024 , with The Hunger Games and Twilight studio Lionsgate making a deal with developer Red Barrels for it....",
+   "url": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/",
+   "src": "GameSpot",
+   "date": "2026-12-17T20:39:09.000Z",
+   "g": {
+    "id": 300699786,
+    "genre": "Horror",
+    "hue": 306
+   }
+  },
   {
    "id": 200712460,
    "cat": "NEWS",
@@ -781,51 +826,6 @@
     "id": 300402380,
     "genre": "RPG",
     "hue": 260
-   }
-  },
-  {
-   "id": 200567870,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
-   "sum": "After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing what no other video game soundtrack has done before, Sandfall...",
-   "url": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
-   "src": "GameSpot",
-   "date": "2026-12-17T17:42:27.000Z",
-   "g": {
-    "id": 300813418,
-    "genre": "Action",
-    "hue": 178
-   }
-  },
-  {
-   "id": 200540867,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch",
-   "sum": "Stranger Than Heaven , that game which has Tupac Shakur's face in it for reasons and is also the Like A Dragon/Yakuza devs doing a jazz-heavy hop through different...",
-   "url": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-17T17:09:10.000Z",
-   "g": {
-    "id": 300495619,
-    "genre": "Action",
-    "hue": 259
-   }
-  },
-  {
-   "id": 200655003,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
-   "sum": "\"I saw that urge in him to write a little more classic, Tolkien-esque fantasy.\"",
-   "url": "https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it/",
-   "src": "PC Gamer",
-   "date": "2026-12-17T17:08:16.000Z",
-   "g": {
-    "id": 300649984,
-    "genre": "RPG",
-    "hue": 184
    }
   }
  ]
