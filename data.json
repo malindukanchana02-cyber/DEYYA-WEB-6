@@ -1,0 +1,832 @@
+{
+ "updated": "2026-12-17T20:50:29.106Z",
+ "rate": 333.13,
+ "games": [
+  {
+   "id": 100574061,
+   "title": "My Time at Sandrock",
+   "genre": "Adventure",
+   "plat": "Epic",
+   "sale": 0,
+   "normal": 0,
+   "hue": 231,
+   "rating": 0,
+   "today": "free",
+   "endsAt": 1797609600000,
+   "img": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+   "desc": "My Time at Sandrock",
+   "url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock"
+  },
+  {
+   "id": 100407956,
+   "title": "Mystery Game 3 - Holiday Sale 2026",
+   "genre": "Adventure",
+   "plat": "Epic",
+   "sale": 0,
+   "normal": 0,
+   "hue": 222,
+   "rating": 0,
+   "upcoming": true,
+   "endsAt": 1797696000000,
+   "startsAt": 1797609600000,
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "desc": "Mystery Game 3 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/p/[]"
+  },
+  {
+   "id": 285631,
+   "title": "Gray Zone Warfare",
+   "genre": "Shooter",
+   "plat": "GameBillet",
+   "sale": 7350,
+   "normal": 13320,
+   "hue": 207,
+   "rating": 3.7,
+   "offers": [
+    {
+     "store": "GameBillet",
+     "price": 7350,
+     "url": "https://www.cheapshark.com/redirect?dealID=QR0CmPEKsDGUYEhN%2B4TN4iXxFtPw05swgEV0NQ1mWM0%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 8660,
+     "url": "https://www.cheapshark.com/redirect?dealID=nugMKgw%2BrFITk2HauITu32gSKG%2FfqavqESMi7cLKg0k%3D"
+    },
+    {
+     "store": "Gamesplanet",
+     "price": 11990,
+     "url": "https://www.cheapshark.com/redirect?dealID=d%2FYj6A60IXQ084UMtXtGws%2BW%2BijQzHCUJ8tBho6LF5Q%3D"
+    }
+   ],
+   "lowest": 7350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2479810/header.jpg",
+   "desc": "Enter a high-stakes PvE-first open-world tactical shooter set on a quarantined Southeast Asian island torn apart by faction warfare. Deploy as an elite operator, fight solo or with your squad to carry out missions, earn...",
+   "rel": "2024-04-30",
+   "url": "https://www.cheapshark.com/redirect?dealID=QR0CmPEKsDGUYEhN%2B4TN4iXxFtPw05swgEV0NQ1mWM0%3D"
+  },
+  {
+   "id": 227942,
+   "title": "Disco Elysium - The Final Cut",
+   "genre": "RPG",
+   "plat": "IndieGala",
+   "sale": 2730,
+   "normal": 13320,
+   "hue": 64,
+   "rating": 4.6,
+   "offers": [
+    {
+     "store": "IndieGala",
+     "price": 2730,
+     "url": "https://www.cheapshark.com/redirect?dealID=3Y%2Fp3MbsSuCo%2FLOFoOL7cnlYwZl1qBKQCMsAaqZHRl8%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 2760,
+     "url": "https://www.cheapshark.com/redirect?dealID=yH4q9vjfXHzCoklo17NcmhyjszB1yCsJkdj6wNWmJSo%3D"
+    },
+    {
+     "store": "Gamesplanet",
+     "price": 3150,
+     "url": "https://www.cheapshark.com/redirect?dealID=AUvSqG%2BjgjZBM4JGg0dEDho7mk8Sxn2CpCvml8OEW40%3D"
+    }
+   ],
+   "lowest": 1200,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/header.jpg",
+   "desc": "Disco Elysium - The Final Cut is a groundbreaking role playing game. You’re a detective with a unique skill system at your disposal and a whole city to carve your path across. Interrogate unforgettable characters, crack...",
+   "rel": "2019-10-15",
+   "url": "https://www.cheapshark.com/redirect?dealID=3Y%2Fp3MbsSuCo%2FLOFoOL7cnlYwZl1qBKQCMsAaqZHRl8%3D"
+  },
+  {
+   "id": 146697,
+   "title": "Divinity: Original Sin - Enhanced Edition",
+   "genre": "RPG",
+   "plat": "GOG",
+   "sale": 2000,
+   "normal": 13320,
+   "hue": 192,
+   "rating": 4.3,
+   "offers": [
+    {
+     "store": "GOG",
+     "price": 2000,
+     "url": "https://www.cheapshark.com/redirect?dealID=jwdaiSvD5t2xWwSWXlsejGLf56BiKCLJ8ZouICVKDzY%3D"
+    },
+    {
+     "store": "Steam",
+     "price": 13320,
+     "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D"
+    }
+   ],
+   "lowest": 1330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/373420/header.jpg",
+   "desc": "Gather your party and get ready for the kick-ass new version of GameSpot's PC Game of the Year 2014. With hours of new content, new game modes, full voiceovers, split-screen multiplayer, and thousands of improvements,...",
+   "rel": "2015-10-27",
+   "url": "https://www.cheapshark.com/redirect?dealID=jwdaiSvD5t2xWwSWXlsejGLf56BiKCLJ8ZouICVKDzY%3D"
+  },
+  {
+   "id": 1684,
+   "title": "Battlefield 3",
+   "genre": "Action",
+   "plat": "Steam",
+   "sale": 13320,
+   "normal": 13320,
+   "hue": 301,
+   "rating": 3.5,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 13320,
+     "url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D"
+    }
+   ],
+   "lowest": 660,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238820/header.jpg",
+   "desc": "Enjoy total freedom to fight the way you want. Explore 29 massive multiplayer maps and use loads of vehicles, weapons, and gadgets to help you turn up the heat. Every second of battle gets you closer to unlocking tons...",
+   "rel": "2020-06-11",
+   "url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D"
+  },
+  {
+   "id": 152332,
+   "title": "Battlefield 1",
+   "genre": "Action",
+   "plat": "Steam",
+   "sale": 660,
+   "normal": 13320,
+   "hue": 299,
+   "rating": 4.3,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 660,
+     "url": "https://www.cheapshark.com/redirect?dealID=ICV0L0NmwniVHpc4NjfQsDO5gRILOIkqPz05jfxFtCM%3D"
+    }
+   ],
+   "lowest": 660,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238840/header.jpg",
+   "desc": "Battlefield™ 1 takes you back to The Great War, WW1, where new technology and worldwide conflict changed the face of warfare forever.",
+   "rel": "2020-06-11",
+   "url": "https://www.cheapshark.com/redirect?dealID=ICV0L0NmwniVHpc4NjfQsDO5gRILOIkqPz05jfxFtCM%3D"
+  },
+  {
+   "id": 102249,
+   "title": "Deus Ex: Human Revolution - Director's Cut",
+   "genre": "RPG",
+   "plat": "Fanatical",
+   "sale": 560,
+   "normal": 6660,
+   "hue": 31,
+   "rating": 4.55,
+   "offers": [
+    {
+     "store": "Fanatical",
+     "price": 560,
+     "url": "https://www.cheapshark.com/redirect?dealID=BwBySgiQDWSUWaevxrBX4Ptg5RlGSMGJHSrLWgJlmrA%3D"
+    },
+    {
+     "store": "Steam",
+     "price": 660,
+     "url": "https://www.cheapshark.com/redirect?dealID=HhzMJAgQYGZ%2B%2BFPpBG%2BRFcuUQZJO3KXvlnyYYGwGUfU%3D"
+    },
+    {
+     "store": "DreamGame",
+     "price": 670,
+     "url": "https://www.cheapshark.com/redirect?dealID=Y4Ig3TxogTnj2Ny%2F18X5TjWcKlzA3%2FPBuquowYHoMtI%3D"
+    }
+   ],
+   "lowest": 500,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/238010/header.jpg",
+   "desc": "You play Adam Jensen, an ex-SWAT specialist who's been handpicked to oversee the defensive needs of one of America's most experimental biotechnology firms. When a black ops team breaks in and kills the very scientists...",
+   "rel": "2013-10-25",
+   "url": "https://www.cheapshark.com/redirect?dealID=BwBySgiQDWSUWaevxrBX4Ptg5RlGSMGJHSrLWgJlmrA%3D"
+  },
+  {
+   "id": 59,
+   "title": "Half-Life 2",
+   "genre": "Shooter",
+   "plat": "Steam",
+   "sale": 3330,
+   "normal": 3330,
+   "hue": 328,
+   "rating": 4.85,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 3330,
+     "url": "https://www.cheapshark.com/redirect?dealID=Vz5eZMF1sKvs02I4cuEgrGnmM1r%2BkWHig0YMa0lJ0vM%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/220/header.jpg",
+   "desc": "Reawakened from stasis in the occupied metropolis of City 17, Gordon Freeman is joined by Alyx Vance as he leads a desperate human resistance. Experience the landmark first-person shooter packed with immersive...",
+   "rel": "2004-11-16",
+   "url": "https://www.cheapshark.com/redirect?dealID=Vz5eZMF1sKvs02I4cuEgrGnmM1r%2BkWHig0YMa0lJ0vM%3D"
+  },
+  {
+   "id": 109746,
+   "title": "Metro 2033 Redux",
+   "genre": "Action",
+   "plat": "Steam",
+   "sale": 660,
+   "normal": 6660,
+   "hue": 129,
+   "rating": 4.4,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 660,
+     "url": "https://www.cheapshark.com/redirect?dealID=o35o2DS12hd%2BlYrHgmxPiMry13keOtIO83Cziy6I2l8%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 660,
+     "url": "https://www.cheapshark.com/redirect?dealID=0lJwpbepaimkcrhG1GOnffv3tDxFtmjkuOzBzsT0TUQ%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 660,
+     "url": "https://www.cheapshark.com/redirect?dealID=7xy5A9tNsHVw8JjckcBDRr7PL6MXHN4jBwRXQ9GX6Ps%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/286690/header.jpg",
+   "desc": "In 2013 the world was devastated by an apocalyptic event, annihilating almost all mankind and turning the Earth's surface into a poisonous wasteland. A handful of survivors took refuge in the depths of the Moscow...",
+   "rel": "2014-08-25",
+   "url": "https://www.cheapshark.com/redirect?dealID=o35o2DS12hd%2BlYrHgmxPiMry13keOtIO83Cziy6I2l8%3D"
+  },
+  {
+   "id": 61,
+   "title": "Sid Meier's Civilization V",
+   "genre": "Strategy",
+   "plat": "Steam",
+   "sale": 1000,
+   "normal": 9990,
+   "hue": 15,
+   "rating": 4.75,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1000,
+     "url": "https://www.cheapshark.com/redirect?dealID=SGRhfWxOc7YoCvRw4DGIk%2F5CkMJePGm9uhnbY8lh7rg%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 2150,
+     "url": "https://www.cheapshark.com/redirect?dealID=Ps4jxAAMMiR%2BcvU8QulviBQNA8Iu9Vi3KLKfXQ5KeiI%3D"
+    },
+    {
+     "store": "DreamGame",
+     "price": 2500,
+     "url": "https://www.cheapshark.com/redirect?dealID=LP610SN3Qz5FIFa0VM9xFabpO%2F3EjZIDeMoU0JPJhYo%3D"
+    }
+   ],
+   "lowest": 660,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/8930/header.jpg",
+   "desc": "Create, discover, and download new player-created maps, scenarios, interfaces, and more!",
+   "rel": "2010-09-21",
+   "url": "https://www.cheapshark.com/redirect?dealID=SGRhfWxOc7YoCvRw4DGIk%2F5CkMJePGm9uhnbY8lh7rg%3D"
+  },
+  {
+   "id": 36,
+   "title": "Portal 2",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 3330,
+   "normal": 3330,
+   "hue": 22,
+   "rating": 4.9,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 3330,
+     "url": "https://www.cheapshark.com/redirect?dealID=rwQ2JCEr5NOySyBsAj6fyPuZg4qMlh9w67U%2BmM6b2VE%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/620/header.jpg",
+   "desc": "The \"Perpetual Testing Initiative\" has been expanded to allow you to design co-op puzzles for you and your friends!",
+   "rel": "2011-04-18",
+   "url": "https://www.cheapshark.com/redirect?dealID=rwQ2JCEr5NOySyBsAj6fyPuZg4qMlh9w67U%2BmM6b2VE%3D"
+  },
+  {
+   "id": 88304,
+   "title": "Borderlands 2",
+   "genre": "RPG",
+   "plat": "Steam",
+   "sale": 660,
+   "normal": 6660,
+   "hue": 262,
+   "rating": 4.5,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 660,
+     "url": "https://www.cheapshark.com/redirect?dealID=y9vH5Xf2O3lmQzX8IprLnYJ8PT7C2MafD4gPIMz7y%2Fs%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 1430,
+     "url": "https://www.cheapshark.com/redirect?dealID=3jpYAVDe2cqcTa%2BL0IXoawvkQTwP%2FZJXirGDQ3JcLJU%3D"
+    },
+    {
+     "store": "DreamGame",
+     "price": 1670,
+     "url": "https://www.cheapshark.com/redirect?dealID=WXNIzdSnfc54Q3hIGhAYlz4Re5dkZFTyYQBqEMD%2Fh0c%3D"
+    }
+   ],
+   "lowest": 630,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/49520/header.jpg",
+   "desc": "The Ultimate Vault Hunter’s Upgrade lets you get the most out of the Borderlands 2 experience.",
+   "rel": "2012-09-17",
+   "url": "https://www.cheapshark.com/redirect?dealID=y9vH5Xf2O3lmQzX8IprLnYJ8PT7C2MafD4gPIMz7y%2Fs%3D"
+  },
+  {
+   "id": 224792,
+   "title": "Cruelty Squad",
+   "genre": "Simulation",
+   "plat": "Steam",
+   "sale": 660,
+   "normal": 6660,
+   "hue": 76,
+   "rating": 4.8,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 660,
+     "url": "https://www.cheapshark.com/redirect?dealID=z7QIDb1gN5GCKZ%2FoJN88DNqeGqnf7r1J4XQ0tT6q1zY%3D"
+    }
+   ],
+   "lowest": 660,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1388770/header.jpg",
+   "desc": "An immersive power fantasy simulator with tactical stealth elements set in a sewage infused garbage world",
+   "rel": "2021-06-15",
+   "url": "https://www.cheapshark.com/redirect?dealID=z7QIDb1gN5GCKZ%2FoJN88DNqeGqnf7r1J4XQ0tT6q1zY%3D"
+  },
+  {
+   "id": 136,
+   "title": "Super Meat Boy",
+   "genre": "Action",
+   "plat": "Steam",
+   "sale": 4990,
+   "normal": 4990,
+   "hue": 156,
+   "rating": 4.65,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 4990,
+     "url": "https://www.cheapshark.com/redirect?dealID=Fs%2BQgmFZf9VVUIOJkAyGLakgSUq%2BFTHMuSGkS6qrs34%3D"
+    },
+    {
+     "store": "Gamesplanet",
+     "price": 4990,
+     "url": "https://www.cheapshark.com/redirect?dealID=CdqCIlYM7hS74A7gasnXNFYEfDmfQMxNU9KlZX9ibYQ%3D"
+    }
+   ],
+   "lowest": 250,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/40800/header.jpg",
+   "desc": "The infamous, tough-as-nails platformer comes to Steam with a playable Head Crab character (Steam-exclusive)!",
+   "rel": "2010-11-30",
+   "url": "https://www.cheapshark.com/redirect?dealID=Fs%2BQgmFZf9VVUIOJkAyGLakgSUq%2BFTHMuSGkS6qrs34%3D"
+  },
+  {
+   "id": 57,
+   "title": "LIMBO",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 410,
+   "normal": 4160,
+   "hue": 341,
+   "rating": 4.55,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 410,
+     "url": "https://www.cheapshark.com/redirect?dealID=X9XEB%2Fw3H%2BmI80UYR458fzGB9zWEHde%2Bz2e8vPvNWl4%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/48000/header.jpg",
+   "desc": "Uncertain of his sister's fate, a boy enters LIMBO",
+   "rel": "2011-08-02",
+   "url": "https://www.cheapshark.com/redirect?dealID=X9XEB%2Fw3H%2BmI80UYR458fzGB9zWEHde%2Bz2e8vPvNWl4%3D"
+  },
+  {
+   "id": 334,
+   "title": "Hitman 2: Silent Assassin",
+   "genre": "Action",
+   "plat": "Steam",
+   "sale": 300,
+   "normal": 2990,
+   "hue": 337,
+   "rating": 3.9,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 300,
+     "url": "https://www.cheapshark.com/redirect?dealID=9LFlfPPXEpdvcFz68YG4VUutBRsMNuc2at1lcODyQYk%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 300,
+     "url": "https://www.cheapshark.com/redirect?dealID=02BngC2eerCKDu6td3LDoognymPLwY5pWbigLzanh5I%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 2990,
+     "url": "https://www.cheapshark.com/redirect?dealID=sR5HktniFHAX4Kvkn3gR70%2BzY0hJ%2FyNiYeAvph%2FjkLg%3D"
+    }
+   ],
+   "lowest": 300,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/6850/header.jpg",
+   "desc": "Enter the realm of a retired assassin, forced back into action by treason. You may be a hired killer but you still have a sense of loyalty and justice. Visit the dark recesses of a world corrupted by crime, greed,...",
+   "rel": "2007-03-15",
+   "url": "https://www.cheapshark.com/redirect?dealID=9LFlfPPXEpdvcFz68YG4VUutBRsMNuc2at1lcODyQYk%3D"
+  },
+  {
+   "id": 207139,
+   "title": "Unity of Command II",
+   "genre": "Strategy",
+   "plat": "Steam",
+   "sale": 9990,
+   "normal": 9990,
+   "hue": 251,
+   "rating": 4,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 9990,
+     "url": "https://www.cheapshark.com/redirect?dealID=fwNwzWaH9FmEtHMgvo6sAC3Rh%2BYLdvHR2LPBx21jh9U%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 9990,
+     "url": "https://www.cheapshark.com/redirect?dealID=JiyofpdvaidhbrzNOH2ZNG7vrWK9yjWBO%2FDly3nnhjA%3D"
+    },
+    {
+     "store": "GamersGate",
+     "price": 9990,
+     "url": "https://www.cheapshark.com/redirect?dealID=vrL3GEG4hfW4ygd8ciHwmz0%2F2OlDCMlR%2Fuf1ZjXjaGY%3D"
+    }
+   ],
+   "lowest": 1000,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/809230/header.jpg",
+   "desc": "Unity of Command II is the sequel to one of the most critically acclaimed strategy games of all time; a game critics called 'the perfect gateway' into computer war games.",
+   "rel": "2019-11-12",
+   "url": "https://www.cheapshark.com/redirect?dealID=fwNwzWaH9FmEtHMgvo6sAC3Rh%2BYLdvHR2LPBx21jh9U%3D"
+  },
+  {
+   "id": 153803,
+   "title": "INSIDE",
+   "genre": "Action",
+   "plat": "Steam",
+   "sale": 830,
+   "normal": 8320,
+   "hue": 84,
+   "rating": 4.8,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 830,
+     "url": "https://www.cheapshark.com/redirect?dealID=MNeCPwsOA2Ep3wim%2FLwY4C0rcPZGEkwjwOSlzBwXs8c%3D"
+    }
+   ],
+   "lowest": 660,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/304430/header.jpg",
+   "desc": "Hunted and alone, a boy finds himself drawn into the center of a dark project. INSIDE is a dark, narrative-driven platformer combining intense action with challenging puzzles. It has been critically acclaimed for its...",
+   "rel": "2016-07-07",
+   "url": "https://www.cheapshark.com/redirect?dealID=MNeCPwsOA2Ep3wim%2FLwY4C0rcPZGEkwjwOSlzBwXs8c%3D"
+  },
+  {
+   "id": 126,
+   "title": "Sid Meier's Civilization IV",
+   "genre": "Strategy",
+   "plat": "Steam",
+   "sale": 1330,
+   "normal": 6660,
+   "hue": 260,
+   "rating": 4.6,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=khSrhkgpaxgOWWEYV9MdKid%2FcDzIGa0zHzvh5j73lLo%3D"
+    },
+    {
+     "store": "GameBillet",
+     "price": 5590,
+     "url": "https://www.cheapshark.com/redirect?dealID=BvT8OhZrctaeov6sILtY4koD9ZiZx6PO%2F%2Fc250gq6D4%3D"
+    },
+    {
+     "store": "Gamesplanet",
+     "price": 6660,
+     "url": "https://www.cheapshark.com/redirect?dealID=xl8KMfr%2Bl5VAXiPWx4I4BPpQ64Gupd7Ij6ZmUvqZz%2Bw%3D"
+    }
+   ],
+   "lowest": 460,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3900/header.jpg",
+   "desc": "With over 6 million units sold and unprecedented critical acclaim from fans and press around the world, Sid Meier's Civilization is recognized as one of the greatest PC game franchises of all-time. Now, Sid Meier and...",
+   "rel": "2006-10-25",
+   "url": "https://www.cheapshark.com/redirect?dealID=khSrhkgpaxgOWWEYV9MdKid%2FcDzIGa0zHzvh5j73lLo%3D"
+  },
+  {
+   "id": 170049,
+   "title": "Wolfenstein II: The New Colossus",
+   "genre": "Action",
+   "plat": "GreenManGaming",
+   "sale": 1660,
+   "normal": 19980,
+   "hue": 284,
+   "rating": 3.9,
+   "offers": [
+    {
+     "store": "GreenManGaming",
+     "price": 1660,
+     "url": "https://www.cheapshark.com/redirect?dealID=esTlL4z9bsy8mR%2FWllR0t75AA358eJzH4m8OFyKu3FU%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 1800,
+     "url": "https://www.cheapshark.com/redirect?dealID=Iv%2FGxj5CA5CLmzuFwqK5Fi1c9d%2BUR51S13mi%2BSV4A1U%3D"
+    },
+    {
+     "store": "Gamesplanet",
+     "price": 1880,
+     "url": "https://www.cheapshark.com/redirect?dealID=BF5oqEginLpxmFZWCYYONHiOlkSpGo6e9CMUdjKWlQQ%3D"
+    }
+   ],
+   "lowest": 1660,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/612880/header.jpg",
+   "desc": "America, 1961. The assassination of Nazi General Deathshead was a short-lived victory. The Nazis maintain their stranglehold on the world. You are BJ Blazkowicz, aka “Terror-Billy,” member of the Resistance, scourge of...",
+   "rel": "2017-10-26",
+   "url": "https://www.cheapshark.com/redirect?dealID=esTlL4z9bsy8mR%2FWllR0t75AA358eJzH4m8OFyKu3FU%3D"
+  },
+  {
+   "id": 96380,
+   "title": "Battlefield 4",
+   "genre": "Action",
+   "plat": "Steam",
+   "sale": 13320,
+   "normal": 13320,
+   "hue": 302,
+   "rating": 4.15,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 13320,
+     "url": "https://www.cheapshark.com/redirect?dealID=jorrBw%2B6tBsGXOvIN8XZmHUu3u3GwkMbrIugL3Qo4rE%3D"
+    }
+   ],
+   "lowest": 660,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238860/header.jpg",
+   "desc": "Embrace unrivaled destruction in Battlefield 4™. Revel in the glorious chaos of all-out war packed with rewarding, tactical challenges in an interactive environment.",
+   "rel": "2020-06-11",
+   "url": "https://www.cheapshark.com/redirect?dealID=jorrBw%2B6tBsGXOvIN8XZmHUu3u3GwkMbrIugL3Qo4rE%3D"
+  },
+  {
+   "id": 152578,
+   "title": "Sid Meiers Civilization VI",
+   "genre": "Adventure",
+   "plat": "GameBillet",
+   "sale": 1680,
+   "normal": 19980,
+   "hue": 297,
+   "rating": 4.25,
+   "offers": [
+    {
+     "store": "GameBillet",
+     "price": 1680,
+     "url": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 1700,
+     "url": "https://www.cheapshark.com/redirect?dealID=RLvbhHaMktvde0Lw5FAG8Ir4XFCi1ypH5yW8NSlN1%2FU%3D"
+    },
+    {
+     "store": "Gamesplanet",
+     "price": 1920,
+     "url": "https://www.cheapshark.com/redirect?dealID=w%2B5ojedM7X0TvzRbvuxsC%2FYfJqXI2J8yH%2FwEhXlSDRg%3D"
+    }
+   ],
+   "lowest": 760,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/289070/header.jpg",
+   "desc": "Expand your empire, advance your culture and go head-to-head against history’s greatest leaders. Will your civilization stand the test of time?",
+   "rel": "2016-10-20",
+   "url": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D"
+  },
+  {
+   "id": 145517,
+   "title": "Rise of the Tomb Raider",
+   "genre": "Horror",
+   "plat": "Steam",
+   "sale": 1000,
+   "normal": 9990,
+   "hue": 206,
+   "rating": 4.6,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1000,
+     "url": "https://www.cheapshark.com/redirect?dealID=JLFqGNvtew3enSlgxRtAZBJ3GeU4Rd0XYhGePiQcaI8%3D"
+    }
+   ],
+   "lowest": 1000,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/391220/header.jpg",
+   "desc": "Rise of the Tomb Raider: 20 Year Celebration includes the base game and Season Pass featuring all-new content. Explore Croft Manor in the new “Blood Ties” story, then defend it against a zombie invasion in “Lara’s...",
+   "rel": "2016-02-09",
+   "url": "https://www.cheapshark.com/redirect?dealID=JLFqGNvtew3enSlgxRtAZBJ3GeU4Rd0XYhGePiQcaI8%3D"
+  },
+  {
+   "id": 117,
+   "title": "Company of Heroes",
+   "genre": "Strategy",
+   "plat": "Steam",
+   "sale": 1000,
+   "normal": 4990,
+   "hue": 14,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1000,
+     "url": "https://www.cheapshark.com/redirect?dealID=jMk%2BhjGpIo9Go5VfAYi1PHYlp%2FFpcax2ABPgj4Gj%2FPo%3D"
+    }
+   ],
+   "lowest": 660,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4560/header.jpg",
+   "desc": "Delivering a visceral WWII gaming experience, Company of Heroes redefines RTS by bringing the sacrifice of heroic soldiers, war-ravaged environments, and dynamic battlefields to life. This legacy version also grants...",
+   "rel": "2007-07-17",
+   "url": "https://www.cheapshark.com/redirect?dealID=jMk%2BhjGpIo9Go5VfAYi1PHYlp%2FFpcax2ABPgj4Gj%2FPo%3D"
+  },
+  {
+   "id": 173440,
+   "title": "SteamWorld Dig 2",
+   "genre": "Adventure",
+   "plat": "GOG",
+   "sale": 660,
+   "normal": 6660,
+   "hue": 310,
+   "rating": 4.75,
+   "offers": [
+    {
+     "store": "GOG",
+     "price": 660,
+     "url": "https://www.cheapshark.com/redirect?dealID=dKEChl4oge1iERtCeaxD2Pq7SCbFHVCAeNBMa341tV8%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 670,
+     "url": "https://www.cheapshark.com/redirect?dealID=IU5qrbluBFU3yWJo4oQ4YIRnmFEqon4G6jAjOEa1dCA%3D"
+    },
+    {
+     "store": "WinGameStore",
+     "price": 1000,
+     "url": "https://www.cheapshark.com/redirect?dealID=enTlSHyxkIqQiwSNQ4ONlMuN07SVOUtXuDuJYpD9cgs%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/571310/header.jpg",
+   "desc": "SteamWorld Dig is back! Dig deep, gain riches and unearth the terrors of the underworld in this platform mining adventure influenced by classic Metroidvania style games.",
+   "rel": "2017-09-22",
+   "url": "https://www.cheapshark.com/redirect?dealID=dKEChl4oge1iERtCeaxD2Pq7SCbFHVCAeNBMa341tV8%3D"
+  }
+ ],
+ "news": [
+  {
+   "id": 200712460,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+   "sum": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform. Speaking...",
+   "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+   "src": "GameSpot",
+   "date": "2026-12-17T19:49:19.000Z",
+   "g": {
+    "id": 300312248,
+    "genre": "Action",
+    "hue": 128
+   }
+  },
+  {
+   "id": 200270208,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The first 10 GTA 6 mods we want when it comes to PC",
+   "sum": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
+   "src": "PC Gamer",
+   "date": "2026-12-17T19:28:13.000Z",
+   "g": {
+    "id": 300357827,
+    "genre": "Action",
+    "hue": 347
+   }
+  },
+  {
+   "id": 200818794,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+   "sum": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
+   "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
+   "src": "PC Gamer",
+   "date": "2026-12-17T18:14:30.000Z",
+   "g": {
+    "id": 300275919,
+    "genre": "Sports",
+    "hue": 159
+   }
+  },
+  {
+   "id": 200792790,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The Steam Winter Sale returns for 2026",
+   "sum": "Big discounts on thousands of games, plus Steam Award voting and more.",
+   "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
+   "src": "PC Gamer",
+   "date": "2026-12-17T18:01:07.000Z",
+   "g": {
+    "id": 300822323,
+    "genre": "Action",
+    "hue": 83
+   }
+  },
+  {
+   "id": 200584557,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
+   "sum": "The rule of cool.",
+   "url": "https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/",
+   "src": "PC Gamer",
+   "date": "2026-12-17T18:00:00.000Z",
+   "g": {
+    "id": 300513887,
+    "genre": "Action",
+    "hue": 167
+   }
+  },
+  {
+   "id": 200156543,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests",
+   "sum": "Sword Hero is an open world fantasy RPG inspired by the crusty Gothic series, in which you explore a weather-beaten island contested by three factions. You'll visit...",
+   "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-17T17:45:00.000Z",
+   "g": {
+    "id": 300402380,
+    "genre": "RPG",
+    "hue": 260
+   }
+  },
+  {
+   "id": 200567870,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
+   "sum": "After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing what no other video game soundtrack has done before, Sandfall...",
+   "url": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
+   "src": "GameSpot",
+   "date": "2026-12-17T17:42:27.000Z",
+   "g": {
+    "id": 300813418,
+    "genre": "Action",
+    "hue": 178
+   }
+  },
+  {
+   "id": 200540867,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch",
+   "sum": "Stranger Than Heaven , that game which has Tupac Shakur's face in it for reasons and is also the Like A Dragon/Yakuza devs doing a jazz-heavy hop through different...",
+   "url": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-17T17:09:10.000Z",
+   "g": {
+    "id": 300495619,
+    "genre": "Action",
+    "hue": 259
+   }
+  },
+  {
+   "id": 200655003,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
+   "sum": "\"I saw that urge in him to write a little more classic, Tolkien-esque fantasy.\"",
+   "url": "https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it/",
+   "src": "PC Gamer",
+   "date": "2026-12-17T17:08:16.000Z",
+   "g": {
+    "id": 300649984,
+    "genre": "RPG",
+    "hue": 184
+   }
+  }
+ ]
+}
