@@ -141,6 +141,67 @@ header.top{position:sticky;top:0;z-index:30;background:rgba(7,8,11,.92);backdrop
 @keyframes bgm3{to{transform:translate(-30vw,-26vh) scale(.85)}}
 @keyframes bggrid{to{transform:translateY(56px)}}
 @media (max-width:640px){.bgfx i{filter:blur(60px)}}
+
+/* ===== Keys store ===== */
+.mut{color:var(--mut);font-size:14px}
+[hidden]{display:none!important}
+.gc-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.gc{border:1px solid var(--line);border-radius:16px;background:var(--p1);padding:10px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,border-color .25s}
+.gc:hover{transform:translateY(-4px);border-color:#56c1ff}
+.gc svg{width:100%;display:block;border-radius:12px}
+.gc-b{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 4px}.gc-b small{display:block;color:var(--mut);font-size:12px}.gc-b strong{font-family:var(--fd);font-size:21px;color:var(--lime)}
+.gc-o,.kc-o{width:100%;text-align:center;justify-content:center}
+.kbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 16px}
+.kin{flex:1 1 240px;min-width:0;padding:11px 14px;border-radius:11px;border:1px solid var(--line);background:var(--p1);color:var(--ink);font:inherit}
+.kin:focus{outline:2px solid var(--lime);outline-offset:1px}
+.kchips{display:flex;gap:6px;flex-wrap:wrap}
+.kbar .sel{width:auto;min-width:190px}
+.kchips .chip{padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--p1);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.kchips .chip:hover{border-color:var(--lime)}
+.kchips .chip[aria-pressed="true"]{background:var(--lime);color:var(--lime-ink);border-color:var(--lime)}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(236px,1fr));gap:14px}
+.kc{border:1px solid var(--line);border-radius:14px;background:var(--p1);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
+.kc:hover{transform:translateY(-4px);border-color:var(--lime);box-shadow:0 10px 30px -12px var(--lime)}
+.kc-i{position:relative;aspect-ratio:460/215;overflow:hidden;background:#000}
+.kc-i .art,.kc-i .cimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kc-i .art svg{width:100%;height:100%;display:block}
+.kc-off{position:absolute;right:8px;top:8px;background:#ff4d4d;color:#fff;font-weight:800;font-size:13px;padding:3px 9px;border-radius:8px}
+.kc-t{position:absolute;left:0;right:0;bottom:0;padding:5px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:12px;color:#e8ecf5}.kc-t b{color:var(--lime);font-variant-numeric:tabular-nums}
+.kc-b{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}.kc-b h3{font-size:16px;line-height:1.2;margin:0}.kc-b small{color:var(--mut)}
+.kc-p{display:flex;align-items:baseline;gap:8px;margin:2px 0 6px}.kc-p strong{font-family:var(--fd);font-size:23px}.kc-p s{color:var(--mut);font-size:13px}
+.kc-o{margin-top:auto}
+
+/* ===== Music button ===== */
+#musicBtn{cursor:pointer;color:var(--ink)}
+#musicBtn[aria-pressed="true"]{border-color:var(--lime);color:var(--lime);box-shadow:0 0 0 3px rgba(255,255,255,.04),0 0 16px -4px var(--lime)}
+#musicBtn[aria-pressed="true"] svg{animation:mbeat 1s ease-in-out infinite}
+@keyframes mbeat{50%{transform:scale(1.18)}}
+
+/* ===== Seasonal decorations ===== */
+.evstrip{position:relative;z-index:70}
+.evstrip{overflow:hidden;background-size:220% 100%;animation:gshift 9s ease-in-out infinite alternate}
+@keyframes gshift{to{background-position:100% 0}}
+.evstrip .sd{position:absolute;top:50%;margin-top:-13px;width:24px;height:26px;pointer-events:none;animation:bounce 2.2s ease-in-out infinite}
+.evstrip .sd svg{width:100%;height:100%;display:block}
+.evstrip .sl{left:calc(50% - 330px)}.evstrip .sg{left:calc(50% - 360px);animation-delay:-.7s}.evstrip .sr{left:calc(50% + 330px);animation-delay:-1.4s}
+@keyframes bounce{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-4px) rotate(6deg)}}
+.evstrip .sfs{position:absolute;inset:0;pointer-events:none}
+.evstrip .sf{position:absolute;top:-8px;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:.85;animation:sfall var(--d) linear infinite;animation-delay:var(--w)}
+@keyframes sfall{to{transform:translate(10px,60px);opacity:0}}
+@media (max-width:900px){.evstrip .sl,.evstrip .sr{display:none}.evstrip .sg{left:8px}}
+.evstrip.hg{padding-bottom:30px}
+.garland{position:absolute;left:0;right:0;bottom:0;height:30px;pointer-events:none;overflow:hidden}
+.garland svg{display:block;width:100%;height:30px}
+.garland .w{fill:none;stroke:#0c0f14;stroke-width:2;opacity:.9}
+.garland .b{animation:bulb 1.8s ease-in-out infinite;filter:drop-shadow(0 0 4px currentColor)}
+@keyframes bulb{0%,100%{opacity:1}50%{opacity:.3}}
+.bb{position:absolute;top:0;z-index:2;width:0;transform-origin:50% 0;animation:swing 4.5s ease-in-out infinite;animation-delay:var(--d,0s)}
+.bb::before{content:"";position:absolute;left:0;top:0;width:1.5px;height:var(--h);background:rgba(255,255,255,.55)}
+.bb::after{content:"";position:absolute;left:-15px;top:var(--h);width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0,var(--c) 28%,rgba(0,0,0,.55) 100%);box-shadow:0 0 14px -2px var(--c)}
+@keyframes swing{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.sleigh{position:absolute;top:14px;left:-140px;width:110px;z-index:1;pointer-events:none;animation:fly 26s linear infinite;animation-delay:2s;filter:drop-shadow(0 0 8px rgba(255,220,120,.6))}
+@keyframes fly{0%{transform:translate(0,10px) rotate(4deg)}50%{transform:translate(55vw,-6px) rotate(-3deg)}100%{transform:translate(120vw,12px) rotate(4deg)}}
+@media (prefers-reduced-motion:reduce){.garland .b,.bb,.sleigh,.evstrip,.evstrip .sd,.evstrip .sf{animation:none}}
 </style>
 <div class="evstrip" id="evstrip" hidden></div>
 <div class="util"><div class="w">
@@ -160,6 +221,7 @@ header.top{position:sticky;top:0;z-index:30;background:rgba(7,8,11,.92);backdrop
   </label>
   <nav class="nav" aria-label="Main" id="nav"><a href="#home" data-r="home">Home</a><a href="#deals" data-r="deals">Deals</a><a href="#free" data-r="free">Free Games<i></i></a><a href="#news" data-r="news">News</a><a href="#keys" data-r="keys">Keys<i></i></a><a href="#categories" data-r="categories">Categories</a></nav>
   <div class="hact">
+    <button class="ib" id="musicBtn" type="button" aria-pressed="false" aria-label="Background music" title="Music on / off"><svg class="ic" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></button>
     <a class="ib" href="#wishlist" aria-label="Wishlist"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg><em id="wl-n">0</em></a>
     <a class="join" href="#free"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="11" rx="2"/><path d="M12 9v11M3 13h18M12 9c-2-4-6-3-5 0 .6 1.600 3 .6 5 0Zm0 0c2-4 6-3 5 0-.6 1.600-3 .6-5 0Z"/></svg>Today's Free Games</a>
   </div>
@@ -433,6 +495,7 @@ const SITE = {
   email:"Malindukanchana02@gmail.com", phone:"078 851 0916 / 072 751 0916", wa:"94788510916", city:"Sri Lanka", hours:"Messages answered daily",
   social:{facebook:"", instagram:"", youtube:"", discord:"", tiktok:"https://vm.tiktok.com/ZS9aUjKdnRksa-MK6IB/"},
   rate:300, /* approximate LKR per 1 USD */
+  keys:{ margin:0.10, giftMargin:0.06, giftValues:[5,10,20,50,100] }, /* your profit on top of the supplier price (0.10 = 10%). Change these numbers. */
   stores:{
     Steam:"https://store.steampowered.com/", Epic:"https://store.epicgames.com/", GOG:"https://www.gog.com/",
     Fanatical:"https://www.fanatical.com/", EA:"https://www.ea.com/"
@@ -452,6 +515,7 @@ GENRE_INFO.Strategy="Plan, build and outsmart your opponents."; GENRE_INFO.Casua
 const icon = (p, ex="") => `<svg class="ic" viewBox="0 0 24 24" ${ex}><path d="${p}"/></svg>`;
 
 /* ===== Sample catalogue (prices in LKR). Replace with real data later. ===== */
+let KEYS = [], KREAL = false;
 let GAMES = [
   {id:1,title:"Midnight Harbor 2",genre:"Action",sale:12490,normal:14990,hue:285,rating:4.8,plat:"Steam",rel:"2026-03-12",size:"80 GB",desc:"Chase a stolen cargo through a neon coastline in this open-city action game. Drive, fight and talk your way across three districts."},
   {id:2,title:"Crown of Ash",genre:"RPG",sale:8990,normal:11990,hue:25,rating:4.7,plat:"Steam",rel:"2025-09-04",size:"60 GB",desc:"A 70-hour role-playing saga with deep crafting, faction politics and branching quests across a burned kingdom."},
@@ -504,6 +568,7 @@ async function loadData(){
     const j = await r.json();
     if (Array.isArray(j.games) && j.games.length){ GAMES = j.games.map(g=>({...g, real:true})); REAL = true; }
     if (Array.isArray(j.news) && j.news.length) NEWS.splice(0, NEWS.length, ...j.news);
+    if (Array.isArray(j.keys) && j.keys.length){ KEYS = j.keys; KREAL = true; }
     if (j.rate > 50 && j.rate < 1000) SITE.rate = j.rate;
     if (j.updated) SITE.updated = j.updated;
   }catch(_){}
@@ -512,6 +577,8 @@ function normalise(){
   const now = Date.now();
   GAMES.forEach(g => { if (g.hrs!==undefined && !g.endsAt) g.endsAt = now+g.hrs*3600e3; if (g.startHrs!==undefined && !g.startsAt) g.startsAt = now+g.startHrs*3600e3; });
   GAMES = GAMES.filter(g => !(g.today && g.endsAt && g.endsAt < now));
+  if (!KEYS.length) KEYS = GAMES.filter(g=>!g.today&&!g.upcoming&&g.sale&&g.normal).map((g,i)=>({id:g.id,title:g.title,usd:+(g.sale/SITE.rate).toFixed(2),usdNormal:+(g.normal/SITE.rate).toFixed(2),off:off(g),genre:g.genre,hue:g.hue||200,endsAt:i%3===0?undefined:now+((i%6)+1)*4.5*3600e3}));
+  KEYS = KEYS.filter(k => !(k.endsAt && k.endsAt < now));
   NEWS.forEach(n => { if (n.days===undefined) n.days = Math.max(0, Math.floor((now - new Date(n.date||now))/864e5)); });
   if (REAL){
     const cnt = {}; GAMES.forEach(g=>{ if(!g.upcoming) cnt[g.genre]=(cnt[g.genre]||0)+1; });
@@ -609,7 +676,7 @@ function card(g){
 }
 function newsCard(n){
   return `<article class="nc"><div class="art">${scene(n.g)}<div class="nt"><b style="background:${n.col}">${n.cat}</b>${ago(n.days)}</div></div>
-  <div class="nb"><h3><a href="#news-${n.id}">${esc(n.title)}</a></h3><p>${esc(n.sum)}</p><span class="rd">Read more &rarr;</span></div></article>`;
+  <div class="nb">${n.nolink?`<h3>${esc(n.title)}</h3><p style="color:var(--mut)">Source: ${esc(n.src||"")}</p>`:`<h3><a href="#news-${n.id}">${esc(n.title)}</a></h3><p>${esc(n.sum)}</p><span class="rd">Read more &rarr;</span>`}</div></article>`;
 }
 const crumbs = (...c) => `<nav class="crumb" aria-label="Breadcrumb">${c.map((x,i)=> i<c.length-1 ? x+" <span>/</span>" : `<span style="color:var(--ink)">${x}</span>`).join(" ")}</nav>`;
 function counter(){
@@ -749,19 +816,71 @@ const STATIC = {
   terms:["Terms of <em>use</em>",`<p>Prices, discounts and free-game dates can change without notice. Always check the price on the store before you buy or claim.</p><p>We are not responsible for the content of external sites we link to.</p><p style="color:var(--mut)">Sample text. Have final terms reviewed before launch.</p>`],
   disclosure:["Affiliate <em>disclosure</em>",`<p>Some links on this site are affiliate links. If you buy a game through one, we may earn a small commission. It never changes the price you pay, and we list the lowest price we know of first.</p><p style="color:var(--mut)">Sample text. Keep a clear disclosure like this once affiliate links are live.</p>`]
 };
+const kLkr = (usd, m) => Math.round(usd * SITE.rate * (1 + m) / 10) * 10;
+const waLink = txt => "https://wa.me/" + SITE.wa + "?text=" + encodeURIComponent(txt);
+const kst = {q:"", sort:"off", min:0, n:24, remote:[], rstate:""};
+let kTimer = null;
+function fillRemote(){
+  const box = $("kremote"); if (!box) return;
+  const have = new Set(KEYS.map(k=>k.id)), list = kst.remote.filter(x=>!have.has(x.id));
+  if (kst.q.trim().length < 3){ box.innerHTML = ""; return; }
+  if (kst.rstate==="load"){ box.innerHTML = `<p class="mut">Searching the Steam catalogue...</p>`; return; }
+  if (kst.rstate==="err"){ box.innerHTML = `<p class="mut">The full Steam search works on the live site (not in this preview). You can also message us the game name.</p>`; return; }
+  box.innerHTML = list.length ? `<div class="sh" style="margin-top:22px"><h2>More from <em>Steam</em></h2><span class="mut">Any game, any price</span></div><div class="kgrid">${list.map(keyCard).join("")}</div>` : "";
+}
+async function remoteSearch(q){
+  kst.rstate = "load"; fillRemote();
+  try{
+    const r = await fetch("/api/steam?q=" + encodeURIComponent(q)); if (!r.ok) throw 0;
+    const j = await r.json();
+    if (q !== kst.q.trim()) return;
+    kst.remote = (j.items||[]).map(i=>({id:i.id,title:i.title,usd:i.usd,usdNormal:i.usdNormal,off:i.usdNormal&&i.usd!=null&&i.usdNormal>i.usd?Math.round((1-i.usd/i.usdNormal)*100):0,img:i.img,genre:"Action",hue:(i.id*37)%360}));
+    kst.rstate = "ok";
+  }catch(_){ kst.remote = []; kst.rstate = "err"; }
+  fillRemote();
+}
+function giftCard(v){
+  const p = kLkr(v, SITE.keys.giftMargin), u = ++UID;
+  return `<article class="gc"><svg viewBox="0 0 300 170" aria-hidden="true"><defs><linearGradient id="gg${u}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16233f"/><stop offset=".55" stop-color="#1b5fa8"/><stop offset="1" stop-color="#56c1ff"/></linearGradient><radialGradient id="gh${u}" cx=".85" cy=".1" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="300" height="170" rx="16" fill="url(#gg${u})"/><rect width="300" height="170" rx="16" fill="url(#gh${u})"/><g fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.2"><circle cx="238" cy="52" r="70"/><circle cx="238" cy="52" r="46"/><circle cx="238" cy="52" r="22"/></g><text x="22" y="48" fill="#fff" font-family="Rajdhani,Inter,sans-serif" font-weight="700" font-size="15" letter-spacing="3" opacity=".9">STEAM WALLET</text><text x="22" y="118" fill="#fff" font-family="Rajdhani,Inter,sans-serif" font-weight="700" font-size="62">$${v}</text><text x="22" y="148" fill="#fff" font-size="11" letter-spacing="2" opacity=".75">DIGITAL CODE</text></svg>
+  <div class="gc-b"><div><b>Steam Wallet $${v}</b><small>Digital code</small></div><strong>${rs(p)}</strong></div>
+  <a class="btn gc-o" target="_blank" rel="noopener" href="${waLink(`Hi DEYYA PC GAMES, I want to order a Steam Wallet $${v} code (${rs(p)}). Please confirm availability.`)}">Order on WhatsApp</a></article>`;
+}
+function keyCard(k){
+  const nop = k.usd==null, lkr = nop ? 0 : kLkr(k.usd, SITE.keys.margin), was = nop ? 0 : Math.round(k.usdNormal * SITE.rate / 10) * 10;
+  const ptxt = nop ? "Ask for price" : rs(lkr);
+  const art = k.img ? `<img class="cimg" src="${esc(k.img)}" alt="" loading="lazy" onerror="this.remove()">` : "";
+  return `<article class="kc"><div class="kc-i"><div class="art">${scene({id:k.id,genre:k.genre||"Action",hue:k.hue||200})}</div>${art}${k.off>0?`<span class="kc-off">-${k.off}%</span>`:""}${k.endsAt?`<span class="kc-t">Ends in <b class="cdn" data-end="${k.endsAt}">${fmtLeft(k.endsAt-Date.now())}</b></span>`:""}</div>
+  <div class="kc-b"><h3>${esc(k.title)}</h3><small>Steam key &middot; PC</small><div class="kc-p"><strong>${ptxt}</strong>${was>lkr?`<s>${rs(was)}</s>`:""}</div>
+  <a class="btn kc-o" target="_blank" rel="noopener" href="${waLink(`Hi DEYYA PC GAMES, I want to order: ${k.title} (Steam key)${nop?"":" - "+rs(lkr)}. Please confirm the price and availability.`)}">Order on WhatsApp</a></div></article>`;
+}
+function fillKeys(){
+  const q = kst.q.trim().toLowerCase();
+  let l = KEYS.filter(k => (!q || k.title.toLowerCase().includes(q)) && k.off >= kst.min);
+  const by = {off:(a,b)=>b.off-a.off, lo:(a,b)=>a.usd-b.usd, hi:(a,b)=>b.usd-a.usd, end:(a,b)=>(a.endsAt||9e15)-(b.endsAt||9e15)};
+  l = l.sort(by[kst.sort] || by.off);
+  $("kgrid").innerHTML = l.length ? l.slice(0, kst.n).map(keyCard).join("") : `<div class="pnl" style="grid-column:1/-1"><b>No sale match.</b> Check "More from Steam" below for the full Steam search, or message us the game name on WhatsApp.</div>`;
+  $("kcount").textContent = l.length + " games";
+  $("kmore").hidden = l.length <= kst.n;
+  document.querySelectorAll("[data-kmin]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.kmin === kst.min)));
+}
 function keysPage(){
-  const wa = "https://wa.me/"+SITE.wa+"?text="+encodeURIComponent("Hi DEYYA PC GAMES, please let me know when game keys open.");
-  const steps = [["01","Browse","Pick a PC game from the Keys page once it opens."],["02","Order","Place your order and pay with a method we will announce."],["03","Receive","Your key is delivered to you after your payment is confirmed."]];
+  const steps = [["01","Choose","Pick a game or a Steam Wallet code and tap Order on WhatsApp."],["02","Confirm &amp; pay","We confirm the price and stock, then share payment details."],["03","Receive","Your code is sent after your payment is confirmed."]];
+  const ask = waLink("Hi DEYYA PC GAMES, I am looking for a game key that I cannot find on the site: ");
   return `${crumbs(`<a href="#home">Home</a>`,"Game Keys")}
-  <section class="kz"><div class="kz-b"><span class="kz-tag"><i></i>OPENING SOON</span>
-    <h1>Game <em>Keys</em><br>coming soon</h1>
-    <p>We are getting the game key store ready for Sri Lankan gamers, with prices in rupees. Orders are not open yet, so there is nothing to buy on this page today.</p>
-    <div class="kz-a"><a class="btn" href="${wa}" target="_blank" rel="noopener">Tell me when it opens</a><a class="kz-s" href="mailto:${esc(SITE.email)}?subject=Game%20keys%20launch">Email us</a><a class="kz-s" href="${esc(SITE.social.tiktok)}" target="_blank" rel="noopener">Follow on TikTok</a></div></div>
+  <section class="kz"><div class="kz-b"><span class="kz-tag"><i></i>STEAM KEYS &amp; WALLET CODES</span>
+    <h1>Steam games, <em>Sri Lankan</em> prices</h1>
+    <p>Browse games on sale, see the discount and how long it lasts, then order in a minute on WhatsApp. Prices are shown in rupees and confirmed in chat before you pay.</p>
+    <div class="kz-a"><a class="btn" href="#keys" onclick="event.preventDefault();document.getElementById('kfind').scrollIntoView({behavior:'smooth'})">Browse games</a><a class="kz-s" href="#keys" onclick="event.preventDefault();document.getElementById('kgift').scrollIntoView({behavior:'smooth'})">Steam Wallet codes</a><a class="kz-s" target="_blank" rel="noopener" href="${ask}">Can't find a game?</a></div></div>
     <div class="kz-art" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><linearGradient id="kg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--lime)"/><stop offset="1" style="stop-color:var(--pur)"/></linearGradient></defs><g class="kz-ring"><circle cx="100" cy="100" r="86" fill="none" stroke="url(#kg)" stroke-width="2" stroke-dasharray="6 10"/></g><g class="kz-key"><circle cx="78" cy="100" r="26" fill="none" stroke="url(#kg)" stroke-width="9"/><circle cx="78" cy="100" r="7" fill="url(#kg)"/><path d="M104 100h60M146 100v18M162 100v26" stroke="url(#kg)" stroke-width="9" stroke-linecap="round" fill="none"/></g></svg></div>
   </section>
-  <h2 class="kz-h">How it will <em>work</em></h2>
-  <div class="kz-g">${steps.map(x=>`<div class="pnl"><span class="kz-n">${x[0]}</span><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join("")}</div>
-  <p class="kz-f">Details such as payment methods and delivery time will be published here before orders open. Meanwhile, the Deals and Free Games pages are live and update automatically.</p>`;
+  <div class="kz-g" style="margin-top:14px">${steps.map(x=>`<div class="pnl"><span class="kz-n">${x[0]}</span><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join("")}</div>
+  <section class="sec" id="kgift"><div class="sh"><h2>Steam <em>Wallet</em> codes</h2></div><div class="gc-row">${SITE.keys.giftValues.map(giftCard).join("")}</div></section>
+  <section class="sec" id="kfind"><div class="sh"><h2>Games on <em>sale</em></h2><span id="kcount" class="mut"></span></div>
+    <div class="kbar"><input id="kq" class="kin" type="search" placeholder="Search a game..." aria-label="Search games" value="${esc(kst.q)}">
+      <select id="ksort" class="sel" aria-label="Sort"><option value="off">Biggest discount</option><option value="end">Ending soon</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select>
+      <div class="kchips"><button class="chip" data-kmin="0">All</button><button class="chip" data-kmin="25">25%+</button><button class="chip" data-kmin="50">50%+</button><button class="chip" data-kmin="75">75%+</button></div></div>
+    <div class="kgrid" id="kgrid"></div><div id="kremote"></div><div style="text-align:center;margin-top:18px"><button class="btn" id="kmore" hidden>Show more games</button></div>
+    <p class="kz-f">${KREAL?"Prices follow Steam's current sale prices and refresh automatically.":"Sample listings for the preview. Real Steam prices load automatically once the update bot has run."} The final price is confirmed on WhatsApp before you pay. Not every Steam game is listed here, so message us any game name and we will check it for you.</p></section>`;
 }
 function staticPage(k){ const [t,b] = STATIC[k]; return `${crumbs(`<a href="#home">Home</a>`,t.replace(/<[^>]+>/g,""))}<div class="ph"><h1>${t}</h1></div><div class="static">${b}</div>`; }
 function notFound(){ return `${crumbs(`<a href="#home">Home</a>`,"Not found")}<div class="ph"><h1>Page <em>not found</em></h1><p>That page does not exist. Try the <a href="#deals" style="color:var(--lime)">Deals</a> page or go <a href="#home" style="color:var(--lime)">home</a>.</p></div>`; }
@@ -806,7 +925,7 @@ function blackFriday(y){ const d1 = new Date(D(y,11,1)).getUTCDay(); return D(y,
 const around = (t,a,b) => [t-a*DAY, t+b*DAY];
 /* Priority order: the first matching event wins. */
 const EVENTS = [
-  {k:"christmas", wins:y=>[[D(y,12,20),D(y,12,26)]]},
+  {k:"christmas", wins:y=>[[D(y,12,15),D(y,12,26)]]},
   {k:"newyear", wins:y=>[[D(y,12,27),D(y+1,1,2)]]},
   {k:"vesak", wins:y=>[around(vesakDay(y),3,1)]},
   {k:"poson", wins:y=>[around(posonDay(y),2,1)]},
@@ -845,9 +964,37 @@ const TH_DEFS = {
   blackfriday:{label:"Black Friday week", greet:"Black Friday deals", local:"", sub:"The year's biggest discounts. Sorted by saving.", cta:["See the biggest savings","#deals"], c:["#ffe14d","#ff3b3b","#1a1500"], fx:null, art:{genre:"Action",hue:0}, tag:"BLACK FRIDAY"}
 };
 let TH = null;
+function stripDeco(k){
+  if (!["christmas","newyear","winter"].includes(k)) return "";
+  const tree = `<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 3l6 8h-3l5 7h-4l5 7H3l5-7H4l5-7H6Z" fill="#0f7a3e"/><path d="M12 3l6 8h-3l5 7h-4l5 7H12Z" fill="#14a352" opacity=".55"/><rect x="10.5" y="24" width="3" height="4" fill="#6b3f1d"/><path d="M12 0l1.2 2.6 2.8.3-2.1 1.9.6 2.8L12 6.200 9.500 7.600l.6-2.800L8 2.900l2.800-.3Z" fill="#ffd34d"/></svg>`;
+  const gift = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="10" width="18" height="12" rx="1.5" fill="#d6283b"/><rect x="2" y="7" width="20" height="4.500" rx="1.500" fill="#ef4a5c"/><rect x="10.800" y="7" width="2.400" height="15" fill="#ffd34d"/><path d="M12 7C9 2 5 4 7 6.500c1 1.200 3.500.8 5 .5Zm0 0c3-5 7-3 5-.5-1 1.200-3.500.8-5 .5Z" fill="none" stroke="#ffd34d" stroke-width="1.800"/></svg>`;
+  let fl = ""; for (let i=0;i<16;i++) fl += `<b class="sf" style="left:${(i*6.4+((i*37)%5)).toFixed(1)}%;--d:${(3.2+(i*0.37)%2.6).toFixed(2)}s;--w:-${((i*0.53)%3).toFixed(2)}s;--s:${(3+(i%3)*1.4).toFixed(1)}px"></b>`;
+  return `<span class="sd sl">${tree}</span><span class="sd sg">${gift}</span><span class="sd sr">${tree}</span><span class="sfs" aria-hidden="true">${fl}</span>`;
+}
+const SLEIGH = `<svg class="sleigh" viewBox="0 0 120 56" aria-hidden="true"><g fill="none" stroke="#ffd98a" stroke-width="2.4" stroke-linecap="round"><path d="M14 46c18 2 62 2 84-2 6-1 8-6 4-9"/><path d="M34 46V34M72 45V32"/></g><path d="M26 34h54c2 0 4 2 3 4l-3 6H30c-2 0-4-2-4-4Z" fill="#d6283b"/><circle cx="52" cy="26" r="11" fill="#2fbf71"/><path d="M44 22c4-10 14-10 16-1" fill="none" stroke="#ffd98a" stroke-width="2"/><circle cx="96" cy="28" r="2" fill="#fff"/><circle cx="108" cy="22" r="1.6" fill="#ffd98a"/><circle cx="116" cy="30" r="1.2" fill="#fff"/></svg>`;
+function garland(){
+  document.querySelectorAll(".garland").forEach(g=>g.remove());
+  const host = $("evstrip"); host.classList.remove("hg"); if (!TH || host.hidden || !["christmas","newyear","winter","deepavali"].includes(TH.key)) return;
+  const W = Math.max(320, document.documentElement.clientWidth), seg = W < 700 ? 120 : 170, n = Math.ceil(W/seg);
+  const cols = TH.key==="christmas" ? ["#ff3b4a","#33d17a","#ffd34d","#4db8ff"] : ["#ffd34d", TH.c[0], TH.c[1], "#ff7aa8"];
+  let path = "", bulbs = "", c = 0;
+  for (let i=0;i<n;i++){
+    const x0 = i*seg, x1 = x0+seg, xm = x0+seg/2, dip = 12;
+    path += `M${x0} 2Q${xm} ${dip*2} ${x1} 2`;
+    for (let t=0.14;t<0.95;t+=0.18){
+      const x = (1-t)*(1-t)*x0 + 2*(1-t)*t*xm + t*t*x1, y = (1-t)*(1-t)*2 + 2*(1-t)*t*dip*2 + t*t*2, col = cols[c++ % cols.length];
+      bulbs += `<circle class="b" cx="${x.toFixed(1)}" cy="${(y+4).toFixed(1)}" r="4.2" fill="${col}" style="color:${col};animation-delay:-${((c*0.37)%1.8).toFixed(2)}s"/>`;
+    }
+  }
+  const el = document.createElement("div"); el.className = "garland"; el.setAttribute("aria-hidden","true");
+  el.innerHTML = `<svg viewBox="0 0 ${n*seg} 30" preserveAspectRatio="none" width="${W}" height="30"><path class="w" d="${path}"/>${bulbs}</svg>`;
+  host.classList.add("hg"); host.appendChild(el);
+}
+let gRz; addEventListener("resize", () => { clearTimeout(gRz); gRz = setTimeout(garland, 250); });
 function bannerHtml(){
   if (!TH) return "";
-  return `<section class="evt" aria-label="${esc(TH.label)}"><div class="art">${scene({id:77,genre:TH.art.genre,hue:TH.art.hue})}</div><div class="et"><span class="ek">${esc(TH.label)}</span><h2>${esc(TH.greet)}</h2>${TH.local?`<p class="loc">${esc(TH.local)}</p>`:""}<p>${esc(TH.sub)}</p><a class="btn" href="${TH.cta[1]}">${esc(TH.cta[0])}</a></div></section>`;
+  const xmas = TH.key==="christmas" || TH.key==="winter", deco = xmas ? `<div class="bb" style="right:9%;--h:14px;--c:#e5383b"></div><div class="bb" style="right:14%;--h:34px;--c:#ffd34d;--d:-1.2s"></div><div class="bb" style="right:19%;--h:20px;--c:#2fbf71;--d:-2.4s"></div>`+(TH.key==="christmas"?SLEIGH:"") : "";
+  return `<section class="evt" aria-label="${esc(TH.label)}">${deco}<div class="art">${scene({id:77,genre:TH.art.genre,hue:TH.art.hue})}</div><div class="et"><span class="ek">${esc(TH.label)}</span><h2>${esc(TH.greet)}</h2>${TH.local?`<p class="loc">${esc(TH.local)}</p>`:""}<p>${esc(TH.sub)}</p><a class="btn" href="${TH.cta[1]}">${esc(TH.cta[0])}</a></div></section>`;
 }
 function applyTheme(){
   let forced = null; try{ forced = localStorage.getItem("deyya.theme"); }catch(_){}
@@ -857,7 +1004,8 @@ function applyTheme(){
   if (TH){ root.style.setProperty("--lime",TH.c[0]); root.style.setProperty("--pur",TH.c[1]); root.style.setProperty("--lime-ink",TH.c[2]); }
   else ["--lime","--pur","--lime-ink"].forEach(v=>root.style.removeProperty(v));
   const s = $("evstrip");
-  if (TH){ s.hidden = false; s.innerHTML = `${esc(TH.greet)}${TH.local?` &middot; <span style="font-family:var(--fb),'Noto Sans Sinhala','Noto Sans Tamil',sans-serif">${esc(TH.local.split(" · ")[0])}</span>`:""}<a href="${TH.cta[1]}">${esc(TH.cta[0])} &rarr;</a>`; } else s.hidden = true;
+  if (TH){ s.hidden = false; s.innerHTML = `${esc(TH.greet)}${TH.local?` &middot; <span style="font-family:var(--fb),'Noto Sans Sinhala','Noto Sans Tamil',sans-serif">${esc(TH.local.split(" · ")[0])}</span>`:""}<a href="${TH.cta[1]}">${esc(TH.cta[0])} &rarr;</a>` + stripDeco(TH.key); } else s.hidden = true;
+  garland();
   startFx(TH && TH.fx, TH && TH.c);
 }
 function themeOptions(){
@@ -929,7 +1077,7 @@ function renderTicker(){
   const items = [
     ...free.map(g=>`<a class="ti2" href="#game-${g.id}"><b>FREE</b>${esc(g.title)} <span style="color:var(--mut)">${esc(g.plat)}</span>${g.endsAt?` <span>ends in <em class="cdn" data-end="${g.endsAt}"></em></span>`:""}</a>`),
     ...deals.map(g=>`<a class="ti2" href="#game-${g.id}"><b class="d">-${off(g)}%</b>${esc(g.title)} <em>${rs(g.sale)}</em></a>`),
-    ...NEWS.slice(0,3).map(n=>`<a class="ti2" href="#news-${n.id}"><b class="n">NEWS</b>${esc(n.title)}</a>`)
+    ...NEWS.slice(0,3).map(n=>`<a class="ti2" href="${n.nolink?"#news":"#news-"+n.id}"><b class="n">NEWS</b>${esc(n.title)}</a>`)
   ].join("");
   const html = `<div class="set">${items}</div><div class="set" aria-hidden="true">${items}</div>`;
   if (html !== tickHtml){ tickHtml = html; el.innerHTML = html; }
@@ -953,7 +1101,7 @@ function route(){
   if (h==="free") return {r:"free", html:freePage()};
   if (h==="news") return {r:"news", html:newsPage()};
   if (h==="categories") return {r:"categories", html:categoriesPage()};
-  if (h==="keys") return {r:"keys", html:keysPage()};
+  if (h==="keys" || h==="kfind" || h==="kgift") return {r:"keys", html:keysPage()};
   if (h==="wishlist") return {r:"wishlist", html:wishlistPage()};
   if (STATIC[h]) return {r:"static", html:staticPage(h)};
   if ((m = h.match(/^news-(\d+)$/))) return {r:"news", html:articlePage(+m[1])};
@@ -974,6 +1122,7 @@ function render(keepScroll){
   if (document.getElementById("hseg")) heroTo(hi, true);
   tick();
   if (keepScroll) scrollTo(0,y); else scrollTo(0,0);
+  if ($("kgrid")){ $("ksort").value = kst.sort; fillKeys(); }
   motion(keepScroll);
 }
 let rvObs = null;
@@ -1020,7 +1169,56 @@ function tick(){
 }
 setInterval(tick, 1000);
 
+
+/* ===== Background music (made in the browser, no audio files) ===== */
+const MUS = {on:false, ctx:null, master:null, timer:null};
+const MEL = {
+  jingle:{beat:.4, n:[[4,1],[4,1],[4,2],[4,1],[4,1],[4,2],[4,1],[7,1],[0,1.5],[2,.5],[4,4],[5,1],[5,1],[5,1.5],[5,.5],[5,1],[4,1],[4,1],[4,.5],[4,.5],[4,1],[2,1],[2,1],[4,1],[2,2],[7,2]]},
+  wish:{beat:.42, n:[[2,1],[7,1],[7,.5],[9,.5],[7,.5],[6,.5],[4,1],[4,1],[4,1],[9,1],[9,.5],[11,.5],[9,.5],[7,.5],[6,1],[2,1],[2,1],[11,1],[11,.5],[12,.5],[11,.5],[9,.5],[7,1],[4,1],[2,.5],[2,.5],[4,1],[9,1],[6,1],[7,2]]}
+};
+function ambient(){ const sc=[0,2,4,7,9,12,14,16], n=[]; let k=3; for (let i=0;i<20;i++){ k=Math.max(0,Math.min(7,k+Math.floor(Math.random()*5)-2)); n.push([sc[k],1+Math.floor(Math.random()*2)]); } return {beat:.55, n}; }
+function note(c, semi, t, dur, vol){
+  const f = 261.63 * Math.pow(2, semi/12);
+  [[f,"triangle",vol],[f*2,"sine",vol*.25]].forEach(([fr,ty,v]) => {
+    const o = c.createOscillator(), g = c.createGain(); o.type = ty; o.frequency.value = fr;
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(v, t+.02); g.gain.exponentialRampToValueAtTime(0.0001, t+dur);
+    o.connect(g); g.connect(MUS.master); o.start(t); o.stop(t+dur+.05);
+  });
+}
+function musicLoop(){
+  if (!MUS.on) return;
+  const c = MUS.ctx, xm = TH && ["christmas","newyear","winter"].includes(TH.key);
+  const m = xm ? (Math.random()<.5 ? MEL.jingle : MEL.wish) : ambient();
+  let t = c.currentTime + .1;
+  m.n.forEach(([s,b]) => { note(c, s, t, b*m.beat*.95, xm ? .5 : .32); if (!xm) note(c, s-12, t, b*m.beat*1.6, .18); t += b*m.beat; });
+  MUS.timer = setTimeout(musicLoop, (t - c.currentTime + 1.2) * 1000);
+}
+function musicStart(){
+  if (MUS.on) return;
+  const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+  MUS.ctx = new AC(); MUS.master = MUS.ctx.createGain(); MUS.master.gain.value = .12; MUS.master.connect(MUS.ctx.destination);
+  MUS.on = true; MUS.ctx.resume && MUS.ctx.resume(); musicLoop(); musicUi();
+}
+function musicStop(){
+  if (!MUS.on) return; MUS.on = false; clearTimeout(MUS.timer);
+  const c = MUS.ctx; try{ MUS.master.gain.setTargetAtTime(0, c.currentTime, .1); }catch(_){}
+  setTimeout(()=>{ try{ c.close(); }catch(_){} }, 600); musicUi();
+}
+function musicUi(){ const b = $("musicBtn"); if (b) b.setAttribute("aria-pressed", String(MUS.on)); }
+function musicInit(){
+  const b = $("musicBtn"); if (!b) return;
+  b.addEventListener("click", () => { if (MUS.on){ musicStop(); try{ localStorage.setItem("deyya.music","off"); }catch(_){} } else { musicStart(); try{ localStorage.setItem("deyya.music","on"); }catch(_){} } });
+  let pref = null; try{ pref = localStorage.getItem("deyya.music"); }catch(_){}
+  if (pref === "on") addEventListener("pointerdown", () => { if (!MUS.on && localStorage.getItem("deyya.music")==="on") musicStart(); }, {once:true});
+}
+
 /* ===== Events ===== */
+document.addEventListener("input", e => { if (e.target.id==="kq"){ kst.q = e.target.value; kst.n = 24; fillKeys(); clearTimeout(kTimer); const q = kst.q.trim(); if (q.length>=3) kTimer = setTimeout(()=>remoteSearch(q), 450); else { kst.remote = []; kst.rstate = ""; fillRemote(); } } });
+document.addEventListener("change", e => { if (e.target.id==="ksort"){ kst.sort = e.target.value; fillKeys(); } });
+document.addEventListener("click", e => {
+  const km = e.target.closest("[data-kmin]"); if (km){ kst.min = +km.dataset.kmin; kst.n = 24; fillKeys(); return; }
+  if (e.target.id==="kmore"){ kst.n += 24; fillKeys(); return; }
+});
 document.addEventListener("click", e => {
   const t = e.target;
   const w = t.closest("[data-wish]"); if (w){ e.preventDefault(); const id = +w.dataset.wish; wish = wish.includes(id) ? wish.filter(x=>x!==id) : [...wish, id]; saveWish(); render(true); return; }
@@ -1052,7 +1250,7 @@ document.addEventListener("pointerout", e => { const h = document.getElementById
   const saved = window.claude?.hot?.data; if (saved) st = {...st, ...saved};
   document.querySelectorAll("[data-cur]").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.cur===st.cur)));
   $("q").value = st.q || "";
-  await loadData(); normalise(); applyTheme(); chrome(); themeOptions(); render(false);
+  await loadData(); normalise(); applyTheme(); chrome(); themeOptions(); musicInit(); render(false);
 })();
 </script>
 </body>
