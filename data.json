@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:42:27.571Z",
+ "updated": "2026-12-18T09:54:53.642Z",
  "rate": 333,
  "games": [
   {
@@ -4502,17 +4502,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5183150/header.jpg"
   },
   {
-   "id": 2406770,
-   "title": "Bodycam",
-   "usd": 24.99,
-   "usdNormal": 33.32,
-   "off": 25,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 149,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
-  },
-  {
    "id": 4936880,
    "title": "Cell-Grinder: APOPTOSIS",
    "usd": 2.24,
@@ -4555,6 +4544,17 @@
    "genre": "Action",
    "hue": 144,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5484800/header.jpg"
+  },
+  {
+   "id": 2406770,
+   "title": "Bodycam",
+   "usd": 24.99,
+   "usdNormal": 33.32,
+   "off": 25,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 149,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
    "id": 4228840,
@@ -4760,6 +4760,16 @@
    "genre": "Action",
    "hue": 153,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4702750/header.jpg"
+  },
+  {
+   "id": 5246700,
+   "title": "Defilade",
+   "usd": 19,
+   "usdNormal": 19,
+   "off": 0,
+   "genre": "Action",
+   "hue": 130,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
    "id": 5619440,
