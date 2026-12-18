@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:04:07.531Z",
+ "updated": "2026-12-18T03:53:51.960Z",
  "rate": 333,
  "games": [
   {
@@ -145,6 +145,60 @@
    "desc": "Enjoy total freedom to fight the way you want. Explore 29 massive multiplayer maps and use loads of vehicles, weapons, and gadgets to help you turn up the heat. Every second of battle gets you closer to unlocking tons...",
    "rel": "2020-06-11",
    "url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D"
+  },
+  {
+   "id": 75,
+   "title": "Half-Life",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 3330,
+   "normal": 3330,
+   "hue": 326,
+   "rating": 4.8,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 3330,
+     "url": "https://www.cheapshark.com/redirect?dealID=G%2BXAA0GGjaN4wXzRSpEpKtspbGp%2Bz3TJoNnhJI72Bug%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/70/header.jpg",
+   "desc": "Named Game of the Year by over 50 publications, Valve's debut title blends action and adventure with award-winning technology to create a frighteningly realistic world where players must think to survive. Also includes...",
+   "rel": "1998-11-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=G%2BXAA0GGjaN4wXzRSpEpKtspbGp%2Bz3TJoNnhJI72Bug%3D"
+  },
+  {
+   "id": 220484,
+   "title": "Against the Storm",
+   "genre": "Simulation",
+   "plat": "Steam",
+   "sale": 1000,
+   "normal": 9990,
+   "hue": 251,
+   "rating": 4.75,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1000,
+     "url": "https://www.cheapshark.com/redirect?dealID=SCFDbQ%2Few8Sdwb3b5be2y8x%2F%2FB6v3msLIA4YknqJtwU%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 2000,
+     "url": "https://www.cheapshark.com/redirect?dealID=y6QgneGAKEU%2FF8ulcHhnvrrloy34YNQX7j%2BIlu0ClTs%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 2990,
+     "url": "https://www.cheapshark.com/redirect?dealID=GkQxPdIXxH9Hb7zOZuIJYLS3njgMqSRFY5DXpdXdDoo%3D"
+    }
+   ],
+   "lowest": 1000,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1336490/header.jpg",
+   "desc": "A dark fantasy city builder where you must rebuild civilization in the face of apocalyptic rains. As the Queen’s Viceroy, lead humans, beavers, lizards, foxes, and harpies to reclaim the wilderness and secure a future...",
+   "rel": "2023-12-08",
+   "url": "https://www.cheapshark.com/redirect?dealID=SCFDbQ%2Few8Sdwb3b5be2y8x%2F%2FB6v3msLIA4YknqJtwU%3D"
   },
   {
    "id": 152332,
@@ -476,6 +530,28 @@
    "url": "https://www.cheapshark.com/redirect?dealID=fwNwzWaH9FmEtHMgvo6sAC3Rh%2BYLdvHR2LPBx21jh9U%3D"
   },
   {
+   "id": 187449,
+   "title": "Battlefield V",
+   "genre": "Action",
+   "plat": "Steam",
+   "sale": 16650,
+   "normal": 16650,
+   "hue": 336,
+   "rating": 3.55,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 16650,
+     "url": "https://www.cheapshark.com/redirect?dealID=O7Yl3vwvEd6Ol0inPOrUwMbigxJLR0xB%2BnoCjQcTCP8%3D"
+    }
+   ],
+   "lowest": 830,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238810/header.jpg",
+   "desc": "This is the ultimate Battlefield V experience. Enter mankind’s greatest conflict with the complete arsenal of weapons, vehicles, and gadgets plus the best customization content of Year 1 and 2.",
+   "rel": "2020-10-22",
+   "url": "https://www.cheapshark.com/redirect?dealID=O7Yl3vwvEd6Ol0inPOrUwMbigxJLR0xB%2BnoCjQcTCP8%3D"
+  },
+  {
    "id": 153803,
    "title": "INSIDE",
    "genre": "Action",
@@ -614,92 +690,6 @@
    "desc": "Embrace unrivaled destruction in Battlefield 4™. Revel in the glorious chaos of all-out war packed with rewarding, tactical challenges in an interactive environment.",
    "rel": "2020-06-11",
    "url": "https://www.cheapshark.com/redirect?dealID=jorrBw%2B6tBsGXOvIN8XZmHUu3u3GwkMbrIugL3Qo4rE%3D"
-  },
-  {
-   "id": 152578,
-   "title": "Sid Meiers Civilization VI",
-   "genre": "Adventure",
-   "plat": "GameBillet",
-   "sale": 1680,
-   "normal": 19980,
-   "hue": 297,
-   "rating": 4.25,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 1680,
-     "url": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D"
-    },
-    {
-     "store": "Fanatical",
-     "price": 1690,
-     "url": "https://www.cheapshark.com/redirect?dealID=RLvbhHaMktvde0Lw5FAG8Ir4XFCi1ypH5yW8NSlN1%2FU%3D"
-    },
-    {
-     "store": "Gamesplanet",
-     "price": 1920,
-     "url": "https://www.cheapshark.com/redirect?dealID=w%2B5ojedM7X0TvzRbvuxsC%2FYfJqXI2J8yH%2FwEhXlSDRg%3D"
-    }
-   ],
-   "lowest": 760,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/289070/header.jpg",
-   "desc": "Expand your empire, advance your culture and go head-to-head against history’s greatest leaders. Will your civilization stand the test of time?",
-   "rel": "2016-10-20",
-   "url": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D"
-  },
-  {
-   "id": 204911,
-   "title": "Valfaris",
-   "genre": "Action",
-   "plat": "GameBillet",
-   "sale": 730,
-   "normal": 8320,
-   "hue": 328,
-   "rating": 4.25,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 730,
-     "url": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D"
-    },
-    {
-     "store": "Steam",
-     "price": 830,
-     "url": "https://www.cheapshark.com/redirect?dealID=1WnSkUl4HVy1GxtpZRKBJ5QaMwxwg%2Fyof1cdmMwAGbE%3D"
-    },
-    {
-     "store": "WinGameStore",
-     "price": 830,
-     "url": "https://www.cheapshark.com/redirect?dealID=NgYEAYo8KDLn0djGUJ4o0OxjV1glpnzRhrA5rnmrG%2F8%3D"
-    }
-   ],
-   "lowest": 700,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/600130/header.jpg",
-   "desc": "Set in a far corner of space, Valfaris is a heavy metal infused 2D action-platformer and the next game from the team behind Unity Awards finalist, Slain: Back From Hell. Brutal combat. Deadly enemies. Stunning pixel...",
-   "rel": "2019-10-10",
-   "url": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D"
-  },
-  {
-   "id": 145517,
-   "title": "Rise of the Tomb Raider",
-   "genre": "Horror",
-   "plat": "Steam",
-   "sale": 1000,
-   "normal": 9990,
-   "hue": 206,
-   "rating": 4.6,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 1000,
-     "url": "https://www.cheapshark.com/redirect?dealID=JLFqGNvtew3enSlgxRtAZBJ3GeU4Rd0XYhGePiQcaI8%3D"
-    }
-   ],
-   "lowest": 1000,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/391220/header.jpg",
-   "desc": "Rise of the Tomb Raider: 20 Year Celebration includes the base game and Season Pass featuring all-new content. Explore Croft Manor in the new “Blood Ties” story, then defend it against a zombie invasion in “Lara’s...",
-   "rel": "2016-02-09",
-   "url": "https://www.cheapshark.com/redirect?dealID=JLFqGNvtew3enSlgxRtAZBJ3GeU4Rd0XYhGePiQcaI8%3D"
   }
  ],
  "news": [
