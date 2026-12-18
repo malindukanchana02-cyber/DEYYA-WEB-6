@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T21:46:45.320Z",
- "rate": 333.13,
+ "updated": "2026-12-18T01:04:07.531Z",
+ "rate": 333,
  "games": [
   {
    "id": 100574061,
@@ -38,28 +38,28 @@
    "title": "Gray Zone Warfare",
    "genre": "Shooter",
    "plat": "GameBillet",
-   "sale": 7350,
+   "sale": 7340,
    "normal": 13320,
    "hue": 207,
    "rating": 3.7,
    "offers": [
     {
      "store": "GameBillet",
-     "price": 7350,
+     "price": 7340,
      "url": "https://www.cheapshark.com/redirect?dealID=QR0CmPEKsDGUYEhN%2B4TN4iXxFtPw05swgEV0NQ1mWM0%3D"
     },
     {
      "store": "GreenManGaming",
-     "price": 8660,
+     "price": 8650,
      "url": "https://www.cheapshark.com/redirect?dealID=nugMKgw%2BrFITk2HauITu32gSKG%2FfqavqESMi7cLKg0k%3D"
     },
     {
      "store": "Steam",
-     "price": 8660,
+     "price": 8650,
      "url": "https://www.cheapshark.com/redirect?dealID=TWtp9Qcp5CDEu0qsteGxrM0WpdAifR%2FsOMtW0yURvjo%3D"
     }
    ],
-   "lowest": 7350,
+   "lowest": 7340,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2479810/header.jpg",
    "desc": "Enter a high-stakes PvE-first open-world tactical shooter set on a quarantined Southeast Asian island torn apart by faction warfare. Deploy as an elite operator, fight solo or with your squad to carry out missions, earn...",
    "rel": "2024-04-30",
@@ -82,7 +82,7 @@
     },
     {
      "store": "IndieGala",
-     "price": 2730,
+     "price": 2720,
      "url": "https://www.cheapshark.com/redirect?dealID=3Y%2Fp3MbsSuCo%2FLOFoOL7cnlYwZl1qBKQCMsAaqZHRl8%3D"
     },
     {
@@ -114,7 +114,7 @@
     },
     {
      "store": "GOG",
-     "price": 2000,
+     "price": 1990,
      "url": "https://www.cheapshark.com/redirect?dealID=jwdaiSvD5t2xWwSWXlsejGLf56BiKCLJ8ZouICVKDzY%3D"
     }
    ],
@@ -271,7 +271,7 @@
     },
     {
      "store": "Fanatical",
-     "price": 2150,
+     "price": 2140,
      "url": "https://www.cheapshark.com/redirect?dealID=Ps4jxAAMMiR%2BcvU8QulviBQNA8Iu9Vi3KLKfXQ5KeiI%3D"
     },
     {
@@ -551,7 +551,7 @@
     },
     {
      "store": "Fanatical",
-     "price": 1800,
+     "price": 1790,
      "url": "https://www.cheapshark.com/redirect?dealID=Iv%2FGxj5CA5CLmzuFwqK5Fi1c9d%2BUR51S13mi%2BSV4A1U%3D"
     }
    ],
@@ -560,6 +560,38 @@
    "desc": "America, 1961. The assassination of Nazi General Deathshead was a short-lived victory. The Nazis maintain their stranglehold on the world. You are BJ Blazkowicz, aka “Terror-Billy,” member of the Resistance, scourge of...",
    "rel": "2017-10-26",
    "url": "https://www.cheapshark.com/redirect?dealID=87xV5nWWYreL5zsHRwL8OARvLSv%2BtjQKkqK9z04jzsc%3D"
+  },
+  {
+   "id": 228789,
+   "title": "Lacuna  A Sci-Fi Noir Adventure",
+   "genre": "Adventure",
+   "plat": "GOG",
+   "sale": 530,
+   "normal": 5320,
+   "hue": 346,
+   "rating": 4.6,
+   "offers": [
+    {
+     "store": "GOG",
+     "price": 530,
+     "url": "https://www.cheapshark.com/redirect?dealID=w5%2Fj0I5ToPSnuQErvQ7GznyqiXeL9n4TpaObgAGl6Fg%3D"
+    },
+    {
+     "store": "Steam",
+     "price": 530,
+     "url": "https://www.cheapshark.com/redirect?dealID=QynqV9Jil2aK5kn3aCSGIGetSgD8Qzx3RcC1kfC9Rvo%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 530,
+     "url": "https://www.cheapshark.com/redirect?dealID=Qxn4ZVatNDANhDTOYJJtStyhFdnFZO9ucs62xdGob%2Fk%3D"
+    }
+   ],
+   "lowest": 530,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1364100/header.jpg",
+   "desc": "A murder. A hack. A bombing. All it takes to plunge the solar system into war – unless you do something about it. Help CDI agent Neil Conrad make a string of increasingly difficult decisions in this modern dialog-driven...",
+   "rel": "2021-05-20",
+   "url": "https://www.cheapshark.com/redirect?dealID=w5%2Fj0I5ToPSnuQErvQ7GznyqiXeL9n4TpaObgAGl6Fg%3D"
   },
   {
    "id": 96380,
@@ -600,7 +632,7 @@
     },
     {
      "store": "Fanatical",
-     "price": 1700,
+     "price": 1690,
      "url": "https://www.cheapshark.com/redirect?dealID=RLvbhHaMktvde0Lw5FAG8Ir4XFCi1ypH5yW8NSlN1%2FU%3D"
     },
     {
@@ -614,6 +646,38 @@
    "desc": "Expand your empire, advance your culture and go head-to-head against history’s greatest leaders. Will your civilization stand the test of time?",
    "rel": "2016-10-20",
    "url": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D"
+  },
+  {
+   "id": 204911,
+   "title": "Valfaris",
+   "genre": "Action",
+   "plat": "GameBillet",
+   "sale": 730,
+   "normal": 8320,
+   "hue": 328,
+   "rating": 4.25,
+   "offers": [
+    {
+     "store": "GameBillet",
+     "price": 730,
+     "url": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D"
+    },
+    {
+     "store": "Steam",
+     "price": 830,
+     "url": "https://www.cheapshark.com/redirect?dealID=1WnSkUl4HVy1GxtpZRKBJ5QaMwxwg%2Fyof1cdmMwAGbE%3D"
+    },
+    {
+     "store": "WinGameStore",
+     "price": 830,
+     "url": "https://www.cheapshark.com/redirect?dealID=NgYEAYo8KDLn0djGUJ4o0OxjV1glpnzRhrA5rnmrG%2F8%3D"
+    }
+   ],
+   "lowest": 700,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/600130/header.jpg",
+   "desc": "Set in a far corner of space, Valfaris is a heavy metal infused 2D action-platformer and the next game from the team behind Unity Awards finalist, Slain: Back From Hell. Brutal combat. Deadly enemies. Stunning pixel...",
+   "rel": "2019-10-10",
+   "url": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D"
   },
   {
    "id": 145517,
@@ -636,63 +700,24 @@
    "desc": "Rise of the Tomb Raider: 20 Year Celebration includes the base game and Season Pass featuring all-new content. Explore Croft Manor in the new “Blood Ties” story, then defend it against a zombie invasion in “Lara’s...",
    "rel": "2016-02-09",
    "url": "https://www.cheapshark.com/redirect?dealID=JLFqGNvtew3enSlgxRtAZBJ3GeU4Rd0XYhGePiQcaI8%3D"
-  },
-  {
-   "id": 117,
-   "title": "Company of Heroes",
-   "genre": "Strategy",
-   "plat": "Steam",
-   "sale": 1000,
-   "normal": 4990,
-   "hue": 14,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 1000,
-     "url": "https://www.cheapshark.com/redirect?dealID=jMk%2BhjGpIo9Go5VfAYi1PHYlp%2FFpcax2ABPgj4Gj%2FPo%3D"
-    }
-   ],
-   "lowest": 660,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4560/header.jpg",
-   "desc": "Delivering a visceral WWII gaming experience, Company of Heroes redefines RTS by bringing the sacrifice of heroic soldiers, war-ravaged environments, and dynamic battlefields to life. This legacy version also grants...",
-   "rel": "2007-07-17",
-   "url": "https://www.cheapshark.com/redirect?dealID=jMk%2BhjGpIo9Go5VfAYi1PHYlp%2FFpcax2ABPgj4Gj%2FPo%3D"
-  },
-  {
-   "id": 173440,
-   "title": "SteamWorld Dig 2",
-   "genre": "Adventure",
-   "plat": "GOG",
-   "sale": 660,
-   "normal": 6660,
-   "hue": 310,
-   "rating": 4.75,
-   "offers": [
-    {
-     "store": "GOG",
-     "price": 660,
-     "url": "https://www.cheapshark.com/redirect?dealID=dKEChl4oge1iERtCeaxD2Pq7SCbFHVCAeNBMa341tV8%3D"
-    },
-    {
-     "store": "Steam",
-     "price": 660,
-     "url": "https://www.cheapshark.com/redirect?dealID=4Qck4RHBfza55qmx04vbr3QeQKr8Jc322pFaUbKOQpg%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 670,
-     "url": "https://www.cheapshark.com/redirect?dealID=IU5qrbluBFU3yWJo4oQ4YIRnmFEqon4G6jAjOEa1dCA%3D"
-    }
-   ],
-   "lowest": 330,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/571310/header.jpg",
-   "desc": "SteamWorld Dig is back! Dig deep, gain riches and unearth the terrors of the underworld in this platform mining adventure influenced by classic Metroidvania style games.",
-   "rel": "2017-09-22",
-   "url": "https://www.cheapshark.com/redirect?dealID=dKEChl4oge1iERtCeaxD2Pq7SCbFHVCAeNBMa341tV8%3D"
   }
  ],
  "news": [
+  {
+   "id": 200818163,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "6 underappreciated games to buy in the Steam Winter Sale",
+   "sum": "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart.",
+   "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
+   "src": "PC Gamer",
+   "date": "2026-12-18T00:27:20.000Z",
+   "g": {
+    "id": 300409414,
+    "genre": "Action",
+    "hue": 94
+   }
+  },
   {
    "id": 200521562,
    "cat": "NEWS",
@@ -772,15 +797,15 @@
    "id": 200818794,
    "cat": "NEWS",
    "col": "var(--lime)",
-   "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+   "title": "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
    "sum": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
    "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
    "src": "PC Gamer",
    "date": "2026-12-17T18:14:30.000Z",
    "g": {
-    "id": 300275919,
+    "id": 300582969,
     "genre": "Sports",
-    "hue": 159
+    "hue": 129
    }
   },
   {
@@ -811,21 +836,6 @@
     "id": 300513887,
     "genre": "Action",
     "hue": 167
-   }
-  },
-  {
-   "id": 200156543,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests",
-   "sum": "Sword Hero is an open world fantasy RPG inspired by the crusty Gothic series, in which you explore a weather-beaten island contested by three factions. You'll visit...",
-   "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-17T17:45:00.000Z",
-   "g": {
-    "id": 300402380,
-    "genre": "RPG",
-    "hue": 260
    }
   }
  ]
