@@ -1,3 +1,4 @@
+
 // DEYYA PC GAMES update bot. Node 18+, no dependencies.
 // Writes data.json next to index.html with free games, deals and news.
 // Sources (all public, no API keys): Epic free games, CheapShark (store prices),
@@ -99,8 +100,8 @@ async function steamDetails(appId) {
   } catch { return null; }
 }
 async function deals(rate, stores) {
-  const list = await getJson(`${CS}/deals?storeID=1&upperPrice=50&pageSize=60&steamRating=70&onSale=1`);
-  const picks = list.filter(d => +d.savings >= 25 && +d.normalPrice > 0).slice(0, 24), out = [];
+  const list = await getJson(`${CS}/deals?storeID=1&upperPrice=50&pageSize=100&steamRating=60&onSale=1`);
+  const picks = list.filter(d => +d.savings >= 15 && +d.normalPrice > 0).slice(0, 100), out = [];
   for (const d of picks) {
     try {
       await sleep(300);
@@ -133,6 +134,46 @@ async function steamFree(rate) {
   }));
 }
 
+/* ---------- Keys store list: Steam games on sale (price in USD, optional end time) ---------- */
+export function parseSpecials(j) {
+  const items = j?.specials?.items || [], out = {};
+  for (const it of items) {
+    if (!it.id || !it.discounted || !it.original_price) continue;
+    out[it.id] = { usd: it.final_price / 100, usdNormal: it.original_price / 100, endsAt: it.discount_expiration ? it.discount_expiration * 1000 : null, title: it.name };
+  }
+  return out;
+}
+export function parseExtras(j) {
+  const out = {};
+  for (const sec of ["top_sellers", "new_releases", "coming_soon"]) for (const it of j?.[sec]?.items || []) {
+    if (!it.id || !(it.final_price > 0)) continue;
+    out[it.id] = { usd: it.final_price / 100, usdNormal: (it.original_price || it.final_price) / 100, endsAt: it.discount_expiration ? it.discount_expiration * 1000 : null, title: it.name };
+  }
+  return out;
+}
+async function keysList() {
+  const map = new Map();
+  let sp = {}, ex = {}; try { const fj = await getJson("https://store.steampowered.com/api/featuredcategories?cc=us&l=english"); sp = parseSpecials(fj); ex = parseExtras(fj); } catch (e) { log("specials failed:", e.message); }
+  for (let p = 0; p < 4; p++) {
+    let list; try { list = await getJson(`${CS}/deals?storeID=1&pageSize=60&pageNumber=${p}&onSale=1&sortBy=Savings&upperPrice=70`); } catch (e) { log("keys page", p, "failed:", e.message); break; }
+    if (!list.length) break;
+    for (const d of list) {
+      if (!d.steamAppID || !(+d.normalPrice > 0) || +d.savings < 10 || map.has(d.steamAppID)) continue;
+      map.set(d.steamAppID, { usd: +d.salePrice, usdNormal: +d.normalPrice, title: d.title });
+    }
+    await sleep(400);
+  }
+  for (const [id, v] of Object.entries(ex)) if (!map.has(id)) map.set(id, v);
+  for (const [id, v] of Object.entries(sp)) map.set(id, { ...(map.get(id) || {}), ...v });
+  const out = [...map.entries()].map(([id, v]) => ({
+    id: +id, title: v.title, usd: +v.usd.toFixed(2), usdNormal: +v.usdNormal.toFixed(2), off: Math.round((1 - v.usd / v.usdNormal) * 100),
+    endsAt: v.endsAt || undefined, genre: guessGenre(v.title, "Action"), hue: hashId(v.title) % 360,
+    img: `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/header.jpg`
+  })).filter(k => k.off >= 0 && k.usd > 0).sort((a, b) => b.off - a.off).slice(0, 300);
+  if (!out.length) throw new Error("no keys");
+  return out;
+}
+
 /* ---------- News (headline + short summary + link back) ---------- */
 const FEEDS = [
   ["Rock Paper Shotgun", "https://www.rockpapershotgun.com/feed"],
@@ -158,9 +199,9 @@ async function news() {
   for (const n of all.sort((a, b) => b.date.localeCompare(a.date))) {
     const k = n.title.toLowerCase(); if (seen.has(k)) continue; seen.add(k);
     const [cat, , col] = NEWS_CATS.find(([, re]) => re.test(n.title)) || ["NEWS", null, "var(--lime)"];
-    out.push({ id: hashId(n.url, 200000000), cat, col, title: n.title, sum: n.sum || "Read the full story at the source.", url: n.url, src: n.src, date: n.date,
+    out.push({ id: hashId(n.url, 200000000), cat, col, title: n.title, sum: "", nolink: true, src: n.src, date: n.date,
       g: { id: hashId(n.title, 300000000), genre: guessGenre(n.title + " " + n.sum, "Action"), hue: hashId(n.title) % 360 } });
-    if (out.length >= 9) break;
+    if (out.length >= 15) break;
   }
   return out;
 }
@@ -176,6 +217,7 @@ async function main() {
   await run("steamFree", () => steamFree(rate));
   await run("deals", () => stores ? deals(rate, stores) : Promise.reject(new Error("no store list")));
   await run("news", news);
+  await run("keys", keysList);
 
   const prevGames = prev.games || [], keep = pred => prevGames.filter(pred);
   const epicNow = results.epic ?? keep(g => g.plat === "Epic" && (g.today || g.upcoming));
@@ -183,9 +225,10 @@ async function main() {
   const dealList = results.deals ?? keep(g => !g.today && !g.upcoming);
   const games = [...epicNow, ...sFree, ...dealList].filter((g, i, a) => a.findIndex(x => x.id === g.id) === i);
   const newsList = results.news ?? prev.news ?? [];
+  const keys = results.keys ?? prev.keys ?? [];
 
   if (!games.length && !newsList.length) { console.error("Nothing fetched and no previous data. Failing the run."); process.exit(1); }
-  await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), rate, games, news: newsList }, null, 1));
+  await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), rate, games, news: newsList, keys }, null, 1));
   log(`Wrote data.json: ${games.length} games, ${newsList.length} news, rate ${rate}`);
 }
 if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).href) await main();
