@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:53:51.960Z",
+ "updated": "2026-12-18T07:06:47.930Z",
  "rate": 333,
  "games": [
   {
@@ -151,14 +151,14 @@
    "title": "Half-Life",
    "genre": "Adventure",
    "plat": "Steam",
-   "sale": 3330,
+   "sale": 660,
    "normal": 3330,
    "hue": 326,
    "rating": 4.8,
    "offers": [
     {
      "store": "Steam",
-     "price": 3330,
+     "price": 660,
      "url": "https://www.cheapshark.com/redirect?dealID=G%2BXAA0GGjaN4wXzRSpEpKtspbGp%2Bz3TJoNnhJI72Bug%3D"
     }
    ],
@@ -534,14 +534,14 @@
    "title": "Battlefield V",
    "genre": "Action",
    "plat": "Steam",
-   "sale": 16650,
+   "sale": 830,
    "normal": 16650,
    "hue": 336,
    "rating": 3.55,
    "offers": [
     {
      "store": "Steam",
-     "price": 16650,
+     "price": 830,
      "url": "https://www.cheapshark.com/redirect?dealID=O7Yl3vwvEd6Ol0inPOrUwMbigxJLR0xB%2BnoCjQcTCP8%3D"
     }
    ],
