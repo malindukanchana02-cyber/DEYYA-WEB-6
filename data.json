@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-18T15:46:18.289Z",
+ "updated": "2026-12-18T18:56:29.890Z",
  "rate": 333,
  "games": [
-  {
-   "id": 100574061,
-   "title": "My Time at Sandrock",
-   "genre": "Adventure",
-   "plat": "Epic",
-   "sale": 0,
-   "normal": 0,
-   "hue": 231,
-   "rating": 0,
-   "today": "free",
-   "endsAt": 1797609600000,
-   "img": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
-   "desc": "My Time at Sandrock",
-   "url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock"
-  },
   {
    "id": 100407956,
    "title": "PlateUp!",
@@ -26,9 +11,8 @@
    "normal": 0,
    "hue": 32,
    "rating": 0,
-   "upcoming": true,
+   "today": "free",
    "endsAt": 1797696000000,
-   "startsAt": 1797609600000,
    "img": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
    "desc": "PlateUp!",
    "url": "https://store.epicgames.com/en-US/p/plateup-a99631"
@@ -259,9 +243,9 @@
      "url": "https://www.cheapshark.com/redirect?dealID=HhzMJAgQYGZ%2B%2BFPpBG%2BRFcuUQZJO3KXvlnyYYGwGUfU%3D"
     },
     {
-     "store": "DreamGame",
-     "price": 670,
-     "url": "https://www.cheapshark.com/redirect?dealID=Y4Ig3TxogTnj2Ny%2F18X5TjWcKlzA3%2FPBuquowYHoMtI%3D"
+     "store": "IndieGala",
+     "price": 660,
+     "url": "https://www.cheapshark.com/redirect?dealID=xy%2FYGF6%2B2Wg2FQYy29UgPvqj1%2FMm%2BzSNfLp%2FKfeykE0%3D"
     }
    ],
    "lowest": 500,
@@ -743,12 +727,17 @@
    "id": 204911,
    "title": "Valfaris",
    "genre": "Action",
-   "plat": "GameBillet",
-   "sale": 730,
+   "plat": "IndieGala",
+   "sale": 700,
    "normal": 8320,
    "hue": 328,
    "rating": 4.25,
    "offers": [
+    {
+     "store": "IndieGala",
+     "price": 700,
+     "url": "https://www.cheapshark.com/redirect?dealID=AimE3rsevIwRCkXQTWfjIEfwKcb%2Ft6G3a2IL%2Fvi5nWg%3D"
+    },
     {
      "store": "GameBillet",
      "price": 730,
@@ -758,18 +747,13 @@
      "store": "Steam",
      "price": 830,
      "url": "https://www.cheapshark.com/redirect?dealID=1WnSkUl4HVy1GxtpZRKBJ5QaMwxwg%2Fyof1cdmMwAGbE%3D"
-    },
-    {
-     "store": "WinGameStore",
-     "price": 830,
-     "url": "https://www.cheapshark.com/redirect?dealID=NgYEAYo8KDLn0djGUJ4o0OxjV1glpnzRhrA5rnmrG%2F8%3D"
     }
    ],
    "lowest": 700,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/600130/header.jpg",
    "desc": "Set in a far corner of space, Valfaris is a heavy metal infused 2D action-platformer and the next game from the team behind Unity Awards finalist, Slain: Back From Hell. Brutal combat. Deadly enemies. Stunning pixel...",
    "rel": "2019-10-10",
-   "url": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=AimE3rsevIwRCkXQTWfjIEfwKcb%2Ft6G3a2IL%2Fvi5nWg%3D"
   },
   {
    "id": 158443,
@@ -1313,12 +1297,17 @@
    "id": 223428,
    "title": "Mortal Kombat 11 Ultimate",
    "genre": "Action",
-   "plat": "Fanatical",
+   "plat": "IndieGala",
    "sale": 2490,
    "normal": 19980,
    "hue": 198,
    "rating": 4.4,
    "offers": [
+    {
+     "store": "IndieGala",
+     "price": 2490,
+     "url": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D"
+    },
     {
      "store": "Fanatical",
      "price": 2490,
@@ -1328,16 +1317,11 @@
      "store": "Steam",
      "price": 2990,
      "url": "https://www.cheapshark.com/redirect?dealID=hBzFkwXV5CCVfkjbLZexRx1fhOrxUk1Idvnte3OGtao%3D"
-    },
-    {
-     "store": "AllYouPlay",
-     "price": 3000,
-     "url": "https://www.cheapshark.com/redirect?dealID=Tp63fvlSKdwl9SwjApEsMs48VlSXVJTLHjvNHJZkW5Y%3D"
     }
    ],
    "lowest": 2330,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/518699/header.jpg",
-   "url": "https://www.cheapshark.com/redirect?dealID=CWM3LkqyGlE225Wg8nXpcZFNXfRB6iz1mqEBA%2FSgq3A%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D"
   },
   {
    "id": 193934,
@@ -1434,12 +1418,17 @@
    "id": 295869,
    "title": "FINAL FANTASY VII REBIRTH",
    "genre": "Simulation",
-   "plat": "Steam",
+   "plat": "Epic Games Store",
    "sale": 2490,
    "normal": 16650,
    "hue": 214,
    "rating": 3.9,
    "offers": [
+    {
+     "store": "Epic Games Store",
+     "price": 2490,
+     "url": "https://www.cheapshark.com/redirect?dealID=Q%2FG36SByFK5fUA9fKhyVMEJr%2B0XuKuvs%2B7hBNciv%2Fmg%3D"
+    },
     {
      "store": "Steam",
      "price": 2490,
@@ -1449,18 +1438,13 @@
      "store": "GreenManGaming",
      "price": 2500,
      "url": "https://www.cheapshark.com/redirect?dealID=4nISvW6CdcGhIWqmlMNyWGfMemSHeBQhZjbWKHrb0Dg%3D"
-    },
-    {
-     "store": "Epic Games Store",
-     "price": 16650,
-     "url": "https://www.cheapshark.com/redirect?dealID=Q%2FG36SByFK5fUA9fKhyVMEJr%2B0XuKuvs%2B7hBNciv%2Fmg%3D"
     }
    ],
    "lowest": 2490,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2909400/header.jpg",
    "desc": "The Unknown Journey Continues... After escaping the city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a vibrant, expansive world in this standalone entry of the FFVII...",
    "rel": "2025-01-23",
-   "url": "https://www.cheapshark.com/redirect?dealID=gJ60np9%2FzPD6n03wLQcUNEplVIDm%2B1%2B4ndLniZZ8PqQ%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=Q%2FG36SByFK5fUA9fKhyVMEJr%2B0XuKuvs%2B7hBNciv%2Fmg%3D"
   },
   {
    "id": 192,
@@ -1714,14 +1698,14 @@
      "url": "https://www.cheapshark.com/redirect?dealID=oWFlGWu0f3h3RNzyaO5USltu0SNCOgp5OudsVEELnKw%3D"
     },
     {
+     "store": "IndieGala",
+     "price": 1000,
+     "url": "https://www.cheapshark.com/redirect?dealID=%2BA3wmhttXxY6PKDeNjRRL6qfyAebn9KdSECJZQ5GQ60%3D"
+    },
+    {
      "store": "Steam",
      "price": 1000,
      "url": "https://www.cheapshark.com/redirect?dealID=Ppi1hduzzSTTcVfyap53KkMwyHbwS8In80ZKCDLt3I4%3D"
-    },
-    {
-     "store": "Epic Games Store",
-     "price": 1000,
-     "url": "https://www.cheapshark.com/redirect?dealID=Z4e8jYg6bGMIad%2BLS9e%2FLFvnIE9R0wUUOWaPG%2BsiaZQ%3D"
     }
    ],
    "lowest": 830,
@@ -1765,6 +1749,201 @@
  ],
  "news": [
   {
+   "id": 200368490,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-18T18:10:17.000Z",
+   "g": {
+    "id": 300127178,
+    "genre": "Action",
+    "hue": 98
+   }
+  },
+  {
+   "id": 200577729,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Vampire Survivor Dev’s New Party Game Is Free For A Limited Time",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-18T18:03:44.000Z",
+   "g": {
+    "id": 300748498,
+    "genre": "Action",
+    "hue": 58
+   }
+  },
+  {
+   "id": 200428583,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The spirit of '90s FMV games is alive and well in China",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-18T18:00:00.000Z",
+   "g": {
+    "id": 300270670,
+    "genre": "Action",
+    "hue": 310
+   }
+  },
+  {
+   "id": 200461783,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-18T17:51:53.000Z",
+   "g": {
+    "id": 300894561,
+    "genre": "Shooter",
+    "hue": 321
+   }
+  },
+  {
+   "id": 200436544,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-18T17:47:40.000Z",
+   "g": {
+    "id": 300813166,
+    "genre": "Action",
+    "hue": 286
+   }
+  },
+  {
+   "id": 200830152,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-18T17:20:22.000Z",
+   "g": {
+    "id": 300728940,
+    "genre": "Action",
+    "hue": 300
+   }
+  },
+  {
+   "id": 200023551,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-18T17:11:37.000Z",
+   "g": {
+    "id": 300561920,
+    "genre": "RPG",
+    "hue": 320
+   }
+  },
+  {
+   "id": 200674932,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-18T17:01:25.000Z",
+   "g": {
+    "id": 300519658,
+    "genre": "Action",
+    "hue": 178
+   }
+  },
+  {
+   "id": 200678744,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "The Best Co-Op Games Of 2026 According To Metacritic",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-18T17:00:30.000Z",
+   "g": {
+    "id": 300408801,
+    "genre": "Action",
+    "hue": 201
+   }
+  },
+  {
+   "id": 200276146,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-18T16:40:02.000Z",
+   "g": {
+    "id": 300795353,
+    "genre": "Action",
+    "hue": 113
+   }
+  },
+  {
+   "id": 200352549,
+   "cat": "UPCOMING",
+   "col": "#7ee0a0",
+   "title": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-18T16:37:40.000Z",
+   "g": {
+    "id": 300888945,
+    "genre": "Strategy",
+    "hue": 105
+   }
+  },
+  {
+   "id": 200069553,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-18T16:18:46.000Z",
+   "g": {
+    "id": 300850132,
+    "genre": "Action",
+    "hue": 172
+   }
+  },
+  {
+   "id": 200061492,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-18T16:11:57.000Z",
+   "g": {
+    "id": 300044404,
+    "genre": "Action",
+    "hue": 124
+   }
+  },
+  {
    "id": 200345231,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1793,204 +1972,29 @@
     "genre": "Action",
     "hue": 218
    }
-  },
-  {
-   "id": 200539921,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-18T15:27:50.000Z",
-   "g": {
-    "id": 300405917,
-    "genre": "Action",
-    "hue": 197
-   }
-  },
-  {
-   "id": 200240210,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-18T14:54:50.000Z",
-   "g": {
-    "id": 300554868,
-    "genre": "Adventure",
-    "hue": 108
-   }
-  },
-  {
-   "id": 200096047,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "007 First Light Sequel Officially Announced — “The Best Is Yet To Come,” Amazon Says",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-18T14:14:23.000Z",
-   "g": {
-    "id": 300432794,
-    "genre": "Action",
-    "hue": 74
-   }
-  },
-  {
-   "id": 200400599,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The Legend Of Zelda Movie Is Getting Its Own Nintendo Direct Next Week",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-18T14:10:34.000Z",
-   "g": {
-    "id": 300121672,
-    "genre": "Action",
-    "hue": 352
-   }
-  },
-  {
-   "id": 200153798,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-18T14:00:00.000Z",
-   "g": {
-    "id": 300420106,
-    "genre": "Action",
-    "hue": 346
-   }
-  },
-  {
-   "id": 200284846,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-18T13:28:00.000Z",
-   "g": {
-    "id": 300141509,
-    "genre": "RPG",
-    "hue": 29
-   }
-  },
-  {
-   "id": 200528338,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T13:27:54.000Z",
-   "g": {
-    "id": 300520212,
-    "genre": "Action",
-    "hue": 12
-   }
-  },
-  {
-   "id": 200822600,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-18T13:27:06.000Z",
-   "g": {
-    "id": 300364444,
-    "genre": "Simulation",
-    "hue": 124
-   }
-  },
-  {
-   "id": 200796589,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T12:39:00.000Z",
-   "g": {
-    "id": 300648713,
-    "genre": "Action",
-    "hue": 353
-   }
-  },
-  {
-   "id": 200030110,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-18T12:15:00.000Z",
-   "g": {
-    "id": 300797167,
-    "genre": "Action",
-    "hue": 127
-   }
-  },
-  {
-   "id": 200598015,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Star Wars: Galactic Racer let me finally live my dream of driving intergalactic junk heaps",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-18T12:00:20.000Z",
-   "g": {
-    "id": 300886340,
-    "genre": "Action",
-    "hue": 20
-   }
-  },
-  {
-   "id": 200729975,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T11:45:34.000Z",
-   "g": {
-    "id": 300166030,
-    "genre": "Action",
-    "hue": 70
-   }
-  },
-  {
-   "id": 200489606,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T11:33:20.000Z",
-   "g": {
-    "id": 300797560,
-    "genre": "Action",
-    "hue": 160
-   }
   }
  ],
  "keys": [
+  {
+   "id": 3122100,
+   "title": "The Ritual",
+   "usd": 0.98,
+   "usdNormal": 39.98,
+   "off": 98,
+   "genre": "Action",
+   "hue": 50,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3122100/header.jpg"
+  },
+  {
+   "id": 2907650,
+   "title": "Battlegrounds : The Pirate King",
+   "usd": 0.98,
+   "usdNormal": 39.98,
+   "off": 98,
+   "genre": "Action",
+   "hue": 125,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2907650/header.jpg"
+  },
   {
    "id": 553520,
    "title": "Trainz Railroad Simulator 2019",
@@ -2000,6 +2004,26 @@
    "genre": "Simulation",
    "hue": 122,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/553520/header.jpg"
+  },
+  {
+   "id": 2898840,
+   "title": "A Diamond Display",
+   "usd": 9.05,
+   "usdNormal": 201.64,
+   "off": 96,
+   "genre": "Action",
+   "hue": 23,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2898840/header.jpg"
+  },
+  {
+   "id": 1330370,
+   "title": "One Shell Straight to Hell",
+   "usd": 1.9,
+   "usdNormal": 39.98,
+   "off": 95,
+   "genre": "Action",
+   "hue": 102,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1330370/header.jpg"
   },
   {
    "id": 549100,
@@ -2030,6 +2054,26 @@
    "genre": "Action",
    "hue": 204,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2608120/header.jpg"
+  },
+  {
+   "id": 2264300,
+   "title": "FULLYBROKEN: WAY HOME - A Roguelike Shooter",
+   "usd": 1.23,
+   "usdNormal": 24.98,
+   "off": 95,
+   "genre": "Shooter",
+   "hue": 312,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2264300/header.jpg"
+  },
+  {
+   "id": 3728830,
+   "title": "Quiz Kingdom: Elementary Math Kids RPG",
+   "usd": 1.38,
+   "usdNormal": 27.98,
+   "off": 95,
+   "genre": "RPG",
+   "hue": 344,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3728830/header.jpg"
   },
   {
    "id": 1987550,
@@ -2080,16 +2124,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -2482,16 +2516,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1897430/header.jpg"
   },
   {
-   "id": 3122100,
-   "title": "The Ritual",
-   "usd": 0.99,
-   "usdNormal": 19.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 50,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3122100/header.jpg"
-  },
-  {
    "id": 2216700,
    "title": "Decks Of Power",
    "usd": 0.99,
@@ -2500,16 +2524,6 @@
    "genre": "Action",
    "hue": 202,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2216700/header.jpg"
-  },
-  {
-   "id": 2907650,
-   "title": "Battlegrounds : The Pirate King",
-   "usd": 0.99,
-   "usdNormal": 19.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 125,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2907650/header.jpg"
   },
   {
    "id": 1218320,
@@ -2540,6 +2554,16 @@
    "genre": "Action",
    "hue": 328,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1703640/header.jpg"
+  },
+  {
+   "id": 2599320,
+   "title": "Battlegrounds : At Enemy Gates",
+   "usd": 0.99,
+   "usdNormal": 19.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 197,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2599320/header.jpg"
   },
   {
    "id": 468490,
@@ -4352,46 +4376,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703230/header.jpg"
   },
   {
-   "id": 3079400,
-   "title": "3D PUZZLE - Abandoned Prison",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 197,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3079400/header.jpg"
-  },
-  {
-   "id": 3079410,
-   "title": "3D PUZZLE - Sun Temple",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 7,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3079410/header.jpg"
-  },
-  {
-   "id": 3120290,
-   "title": "3D PUZZLE - Courtyard",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 127,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120290/header.jpg"
-  },
-  {
-   "id": 3120300,
-   "title": "3D PUZZLE - Pizza Shop 1",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 69,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120300/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4436,17 +4420,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 3065180,
-   "title": "Dolls: The Hunt",
-   "usd": 5.39,
-   "usdNormal": 8.99,
-   "off": 40,
-   "endsAt": 1798826433000,
-   "genre": "Action",
-   "hue": 16,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3065180/header.jpg"
-  },
-  {
    "id": 4507500,
    "title": "Socks Pair Up",
    "usd": 2.99,
@@ -4456,6 +4429,17 @@
    "genre": "Action",
    "hue": 184,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4507500/header.jpg"
+  },
+  {
+   "id": 4892750,
+   "title": "Santa's Escape",
+   "usd": 1.19,
+   "usdNormal": 1.99,
+   "off": 40,
+   "endsAt": 1798826406000,
+   "genre": "Action",
+   "hue": 304,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4892750/header.jpg"
   },
   {
    "id": 5041590,
@@ -4469,26 +4453,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5041590/header.jpg"
   },
   {
-   "id": 5663650,
-   "title": "Idle World: Trucks",
-   "usd": 4.19,
-   "usdNormal": 6.99,
+   "id": 5667570,
+   "title": "Block Bash",
+   "usd": 0.59,
+   "usdNormal": 0.99,
    "off": 40,
-   "endsAt": 1798221631000,
+   "endsAt": 1798826444000,
    "genre": "Action",
-   "hue": 320,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5663650/header.jpg"
-  },
-  {
-   "id": 5785520,
-   "title": "Isekai: Waifu Overlord - New Year DLC",
-   "usd": 29.99,
-   "usdNormal": 49.99,
-   "off": 40,
-   "endsAt": 1798826438000,
-   "genre": "Action",
-   "hue": 282,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5785520/header.jpg"
+   "hue": 279,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5667570/header.jpg"
   },
   {
    "id": 1086940,
@@ -4524,6 +4497,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5329090/header.jpg"
   },
   {
+   "id": 2075800,
+   "title": "STAR WARS Zero Company™",
+   "usd": 34.99,
+   "usdNormal": 49.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 286,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2075800/header.jpg"
+  },
+  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4533,6 +4517,39 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
+  },
+  {
+   "id": 5454350,
+   "title": "Mallet Knights: The Puck of Destiny.",
+   "usd": 9.74,
+   "usdNormal": 12.99,
+   "off": 25,
+   "endsAt": 1798221653000,
+   "genre": "Action",
+   "hue": 200,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5454350/header.jpg"
+  },
+  {
+   "id": 3976150,
+   "title": "Sonki's Lagoon",
+   "usd": 6.39,
+   "usdNormal": 7.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 320,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3976150/header.jpg"
+  },
+  {
+   "id": 5392270,
+   "title": "Swish and Flick: Tidy Up Together",
+   "usd": 6.39,
+   "usdNormal": 7.99,
+   "off": 20,
+   "endsAt": 1798826441000,
+   "genre": "Action",
+   "hue": 163,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5392270/header.jpg"
   },
   {
    "id": 5613610,
@@ -4557,17 +4574,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5623500/header.jpg"
   },
   {
-   "id": 5709890,
-   "title": "Gamble Taker",
-   "usd": 5.59,
-   "usdNormal": 6.99,
-   "off": 20,
-   "endsAt": 1798221653000,
-   "genre": "Action",
-   "hue": 203,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5709890/header.jpg"
-  },
-  {
    "id": 1799840,
    "title": "Queen's Domain",
    "usd": 15.99,
@@ -4590,15 +4596,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
   },
   {
-   "id": 5275590,
-   "title": "Dirt Town",
-   "usd": 19.99,
-   "usdNormal": 24.99,
-   "off": 20,
-   "endsAt": 1797616835000,
+   "id": 4772980,
+   "title": "Dragon Up! Together",
+   "usd": 4.97,
+   "usdNormal": 5.99,
+   "off": 17,
+   "endsAt": 1798221655000,
    "genre": "Action",
-   "hue": 219,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5275590/header.jpg"
+   "hue": 89,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4772980/header.jpg"
+  },
+  {
+   "id": 3399660,
+   "title": "Ant Mill Inc",
+   "usd": 8.49,
+   "usdNormal": 9.99,
+   "off": 15,
+   "endsAt": 1798221643000,
+   "genre": "Action",
+   "hue": 299,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3399660/header.jpg"
   },
   {
    "id": 4452120,
@@ -4612,15 +4629,70 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4452120/header.jpg"
   },
   {
-   "id": 4993790,
-   "title": "Lonely Dung Beetle",
-   "usd": 2.54,
-   "usdNormal": 2.99,
+   "id": 5059220,
+   "title": "LOTH",
+   "usd": 4.25,
+   "usdNormal": 5,
    "off": 15,
-   "endsAt": 1798826426000,
+   "endsAt": 1798221647000,
    "genre": "Action",
-   "hue": 264,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4993790/header.jpg"
+   "hue": 191,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5059220/header.jpg"
+  },
+  {
+   "id": 5288270,
+   "title": "Mightmancer",
+   "usd": 16.14,
+   "usdNormal": 18.99,
+   "off": 15,
+   "endsAt": 1798826416000,
+   "genre": "Action",
+   "hue": 253,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5288270/header.jpg"
+  },
+  {
+   "id": 5356890,
+   "title": "Bloom & Dine",
+   "usd": 5.94,
+   "usdNormal": 6.99,
+   "off": 15,
+   "endsAt": 1798221628000,
+   "genre": "Action",
+   "hue": 219,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5356890/header.jpg"
+  },
+  {
+   "id": 5503500,
+   "title": "Rage Trip",
+   "usd": 3.39,
+   "usdNormal": 3.99,
+   "off": 15,
+   "endsAt": 1798826407000,
+   "genre": "Action",
+   "hue": 104,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5503500/header.jpg"
+  },
+  {
+   "id": 5624970,
+   "title": "Worm Harvest",
+   "usd": 7.64,
+   "usdNormal": 8.99,
+   "off": 15,
+   "endsAt": 1798221621000,
+   "genre": "Action",
+   "hue": 172,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5624970/header.jpg"
+  },
+  {
+   "id": 1999830,
+   "title": "Pin City",
+   "usd": 13.49,
+   "usdNormal": 14.99,
+   "off": 10,
+   "endsAt": 1798826409000,
+   "genre": "Simulation",
+   "hue": 142,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1999830/header.jpg"
   },
   {
    "id": 3155670,
@@ -4634,59 +4706,48 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3155670/header.jpg"
   },
   {
-   "id": 4777450,
-   "title": " Cooperate! Angel idol! 連動!天使偶像!",
-   "usd": 1.79,
-   "usdNormal": 1.99,
+   "id": 3484960,
+   "title": "Ultakia",
+   "usd": 17.99,
+   "usdNormal": 19.99,
    "off": 10,
-   "endsAt": 1798826430000,
+   "endsAt": 1798221633000,
    "genre": "Action",
-   "hue": 16,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4777450/header.jpg"
+   "hue": 247,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3484960/header.jpg"
   },
   {
-   "id": 5065610,
-   "title": "Echoes of Eternity 2",
-   "usd": 6.29,
-   "usdNormal": 6.99,
-   "off": 10,
-   "endsAt": 1798826427000,
-   "genre": "Action",
-   "hue": 258,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5065610/header.jpg"
-  },
-  {
-   "id": 5506080,
-   "title": "Fantasy League Simulator",
+   "id": 5042640,
+   "title": "Butt Brawl: Survival",
    "usd": 4.49,
    "usdNormal": 4.99,
    "off": 10,
-   "endsAt": 1798221604000,
-   "genre": "Simulation",
-   "hue": 285,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5506080/header.jpg"
+   "endsAt": 1798221613000,
+   "genre": "Action",
+   "hue": 93,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5042640/header.jpg"
   },
   {
-   "id": 5602280,
-   "title": "Songstride",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 5651700,
+   "title": "Dwarf Explorers",
+   "usd": 8.09,
+   "usdNormal": 8.99,
    "off": 10,
-   "endsAt": 1798826435000,
+   "endsAt": 1798221607000,
    "genre": "Action",
-   "hue": 190,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5602280/header.jpg"
+   "hue": 38,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5651700/header.jpg"
   },
   {
-   "id": 5619600,
-   "title": "Die Neue Krone – Aufstieg zum Kaiser",
-   "usd": 8.99,
-   "usdNormal": 9.99,
+   "id": 5668070,
+   "title": "Feierabend",
+   "usd": 6.3,
+   "usdNormal": 7,
    "off": 10,
-   "endsAt": 1798221600000,
+   "endsAt": 1798221610000,
    "genre": "Action",
-   "hue": 348,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5619600/header.jpg"
+   "hue": 275,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5668070/header.jpg"
   },
   {
    "id": 1675200,
@@ -4697,16 +4758,6 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
-  },
-  {
-   "id": 4054200,
-   "title": "Deliverance Protocol: Ironrot",
-   "usd": 7.99,
-   "usdNormal": 7.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 293,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4054200/header.jpg"
   },
   {
    "id": 4165890,
@@ -4729,26 +4780,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 4636180,
-   "title": "Cook Cook Village ~!",
-   "usd": 8,
-   "usdNormal": 8,
-   "off": 0,
-   "genre": "Action",
-   "hue": 135,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4636180/header.jpg"
-  },
-  {
-   "id": 4707890,
-   "title": "Loop Valley",
-   "usd": 5.99,
-   "usdNormal": 5.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 267,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4707890/header.jpg"
-  },
-  {
    "id": 4931650,
    "title": "Empirestead",
    "usd": 12.99,
@@ -4767,6 +4798,16 @@
    "genre": "Action",
    "hue": 186,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4935200/header.jpg"
+  },
+  {
+   "id": 5049920,
+   "title": "Guns & Gargoyles",
+   "usd": 12,
+   "usdNormal": 12,
+   "off": 0,
+   "genre": "Action",
+   "hue": 218,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5049920/header.jpg"
   },
   {
    "id": 5186180,
@@ -4789,44 +4830,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
-   "id": 5294180,
-   "title": "Hollywood Hacker",
-   "usd": 6.99,
-   "usdNormal": 6.99,
+   "id": 5354810,
+   "title": "FARLINE",
+   "usd": 5,
+   "usdNormal": 5,
    "off": 0,
    "genre": "Action",
-   "hue": 271,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5294180/header.jpg"
-  },
-  {
-   "id": 5670190,
-   "title": "Hatchback Havoc",
-   "usd": 1.99,
-   "usdNormal": 1.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 104,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5670190/header.jpg"
-  },
-  {
-   "id": 5711280,
-   "title": "Vampire Party",
-   "usd": 1.99,
-   "usdNormal": 1.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 132,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5711280/header.jpg"
-  },
-  {
-   "id": 5775060,
-   "title": "Line & Lure: The Highlands",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 63,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5775060/header.jpg"
+   "hue": 19,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5354810/header.jpg"
   }
  ]
 }
