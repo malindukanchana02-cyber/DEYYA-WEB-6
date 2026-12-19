@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:57:20.821Z",
+ "updated": "2026-12-19T09:44:57.218Z",
  "rate": 333.18,
  "games": [
   {
@@ -1331,14 +1331,14 @@
      "url": "https://www.cheapshark.com/redirect?dealID=z933V0e72mT%2BSu66Mql25DCUsCqnlmsnJLFole9koG0%3D"
     },
     {
+     "store": "GameBillet",
+     "price": 2600,
+     "url": "https://www.cheapshark.com/redirect?dealID=PAqUCi4k2xkSEmaE5J1TVkrOZ32GoJJv1AXsvYOB3qU%3D"
+    },
+    {
      "store": "GreenManGaming",
      "price": 2610,
      "url": "https://www.cheapshark.com/redirect?dealID=r3flmGUTqhRxUTDmXx%2BLwjm62Vjv13jLQMRd32iPPnk%3D"
-    },
-    {
-     "store": "Fanatical",
-     "price": 2800,
-     "url": "https://www.cheapshark.com/redirect?dealID=075Xhxmf5tLyyJGnCmsoVOFj21xXy5uUXhlDGR5bMT8%3D"
     }
    ],
    "lowest": 2000,
@@ -1729,6 +1729,21 @@
  ],
  "news": [
   {
+   "id": 200179424,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "What are we all playing this weekend?",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-19T08:00:00.000Z",
+   "g": {
+    "id": 300290239,
+    "genre": "Action",
+    "hue": 79
+   }
+  },
+  {
    "id": 200609016,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1937,21 +1952,6 @@
     "genre": "Action",
     "hue": 113
    }
-  },
-  {
-   "id": 200352549,
-   "cat": "UPCOMING",
-   "col": "#7ee0a0",
-   "title": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-18T16:37:40.000Z",
-   "g": {
-    "id": 300888945,
-    "genre": "Strategy",
-    "hue": 105
-   }
   }
  ],
  "keys": [
@@ -2154,16 +2154,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4356,6 +4346,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4378,15 +4378,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 2215430,
-   "title": "Ghost of Tsushima DIRECTOR'S CUT",
-   "usd": 29.99,
-   "usdNormal": 59.99,
-   "off": 50,
+   "id": 266410,
+   "title": "iRacing",
+   "usd": 4.63,
+   "usdNormal": 11.59,
+   "off": 60,
    "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 152,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2215430/header.jpg"
+   "genre": "Racing",
+   "hue": 79,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
   },
   {
    "id": 3764200,
@@ -4409,6 +4409,17 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4799200/header.jpg"
+  },
+  {
+   "id": 5286470,
+   "title": "Unending Empires",
+   "usd": 5.99,
+   "usdNormal": 9.99,
+   "off": 40,
+   "endsAt": 1798221602000,
+   "genre": "Action",
+   "hue": 279,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5286470/header.jpg"
   },
   {
    "id": 5657820,
@@ -4455,17 +4466,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4386140/header.jpg"
   },
   {
-   "id": 4435490,
-   "title": "Call of Duty®: Modern Warfare® 4",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
    "id": 2288340,
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
@@ -4477,15 +4477,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
-   "id": 3156770,
-   "title": "Witchfire",
-   "usd": 27.99,
-   "usdNormal": 39.99,
-   "off": 30,
-   "endsAt": 1799085600000,
+   "id": 5215890,
+   "title": "Run Man: Wash the Dish",
+   "usd": 2.24,
+   "usdNormal": 2.99,
+   "off": 25,
+   "endsAt": 1798826419000,
    "genre": "Action",
-   "hue": 165,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
+   "hue": 167,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5215890/header.jpg"
   },
   {
    "id": 2406770,
@@ -4508,6 +4508,17 @@
    "genre": "Action",
    "hue": 294,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4293020/header.jpg"
+  },
+  {
+   "id": 4496780,
+   "title": "Ling Player",
+   "usd": 2.39,
+   "usdNormal": 2.99,
+   "off": 20,
+   "endsAt": 1798826450000,
+   "genre": "Action",
+   "hue": 3,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4496780/header.jpg"
   },
   {
    "id": 4548520,
@@ -4554,26 +4565,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5341900/header.jpg"
   },
   {
-   "id": 5644060,
-   "title": "Lost Wallet",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1798826400000,
+   "id": 4468700,
+   "title": "Basecoat: Mini Painting Studio",
+   "usd": 29.74,
+   "usdNormal": 34.99,
+   "off": 15,
+   "endsAt": 1798826401000,
    "genre": "Action",
-   "hue": 21,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5644060/header.jpg"
-  },
-  {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "usd": 15.99,
-   "usdNormal": 19.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
+   "hue": 271,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4468700/header.jpg"
   },
   {
    "id": 4845370,
@@ -4585,17 +4585,6 @@
    "genre": "Action",
    "hue": 101,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4845370/header.jpg"
-  },
-  {
-   "id": 5622990,
-   "title": "Soulbanner",
-   "usd": 5.94,
-   "usdNormal": 6.99,
-   "off": 15,
-   "endsAt": 1798221659000,
-   "genre": "Action",
-   "hue": 31,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5622990/header.jpg"
   },
   {
    "id": 5061380,
@@ -4620,17 +4609,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5163240/header.jpg"
   },
   {
-   "id": 5402750,
-   "title": "Number Bound",
-   "usd": 8.99,
-   "usdNormal": 9.99,
-   "off": 10,
-   "endsAt": 1798221609000,
-   "genre": "Action",
-   "hue": 319,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5402750/header.jpg"
-  },
-  {
    "id": 5607410,
    "title": "CRACK TOSS!™",
    "usd": 2.69,
@@ -4642,37 +4620,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5607410/header.jpg"
   },
   {
-   "id": 5631920,
-   "title": "Wild Isle: Seasons of Adventure",
-   "usd": 11.69,
+   "id": 1202520,
+   "title": "Fallout 1st",
+   "usd": 12.99,
    "usdNormal": 12.99,
-   "off": 10,
-   "endsAt": 1798221636000,
-   "genre": "Adventure",
-   "hue": 126,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5631920/header.jpg"
-  },
-  {
-   "id": 5640230,
-   "title": "Royal Risk",
-   "usd": 8.09,
-   "usdNormal": 8.99,
-   "off": 10,
-   "endsAt": 1798221605000,
+   "off": 0,
    "genre": "Action",
-   "hue": 104,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5640230/header.jpg"
-  },
-  {
-   "id": 5663130,
-   "title": "Boot Loot",
-   "usd": 4.49,
-   "usdNormal": 4.99,
-   "off": 10,
-   "endsAt": 1798826415000,
-   "genre": "Action",
-   "hue": 30,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5663130/header.jpg"
+   "hue": 269,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202520/header.jpg"
   },
   {
    "id": 1675200,
@@ -4683,16 +4638,6 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
-  },
-  {
-   "id": 2633050,
-   "title": "My Little Kitty",
-   "usd": 0.99,
-   "usdNormal": 0.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 197,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2633050/header.jpg"
   },
   {
    "id": 4165890,
@@ -4745,6 +4690,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5220810/header.jpg"
   },
   {
+   "id": 5251550,
+   "title": "Dwarf Forge",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 113,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5251550/header.jpg"
+  },
+  {
    "id": 5478000,
    "title": "The Somnus Fracture",
    "usd": 5.99,
@@ -4755,14 +4710,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5478000/header.jpg"
   },
   {
-   "id": 5489350,
-   "title": "Galaxy Unwritten",
-   "usd": 19.99,
-   "usdNormal": 19.99,
+   "id": 5506540,
+   "title": "Don't Get Fired!",
+   "usd": 9.99,
+   "usdNormal": 9.99,
    "off": 0,
    "genre": "Action",
-   "hue": 262,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5489350/header.jpg"
+   "hue": 45,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5506540/header.jpg"
+  },
+  {
+   "id": 5658570,
+   "title": "Mandem Wars",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 313,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5658570/header.jpg"
   },
   {
    "id": 5662890,
