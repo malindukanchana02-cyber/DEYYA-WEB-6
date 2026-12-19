@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:41:43.229Z",
+ "updated": "2026-12-19T18:48:10.661Z",
  "rate": 333.18,
  "games": [
   {
@@ -19,21 +19,6 @@
    "url": "https://store.epicgames.com/en-US/p/[]"
   },
   {
-   "id": 100407956,
-   "title": "PlateUp!",
-   "genre": "Adventure",
-   "plat": "Epic",
-   "sale": 0,
-   "normal": 0,
-   "hue": 32,
-   "rating": 0,
-   "today": "free",
-   "endsAt": 1797696000000,
-   "img": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
-   "desc": "PlateUp!",
-   "url": "https://store.epicgames.com/en-US/p/plateup-a99631"
-  },
-  {
    "id": 100234011,
    "title": "1000xRESIST",
    "genre": "Adventure",
@@ -42,9 +27,8 @@
    "normal": 0,
    "hue": 43,
    "rating": 0,
-   "upcoming": true,
+   "today": "free",
    "endsAt": 1797782400000,
-   "startsAt": 1797696000000,
    "img": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
    "desc": "1000xRESIST",
    "url": "https://store.epicgames.com/en-US/p/1000xresist-fd0537"
@@ -57,7 +41,7 @@
    "sale": 7080,
    "normal": 14320,
    "hue": 317,
-   "rating": 4.6,
+   "rating": 4.65,
    "offers": [
     {
      "store": "Fanatical",
@@ -1745,6 +1729,126 @@
  ],
  "news": [
   {
+   "id": 200434999,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T18:43:29.000Z",
+   "g": {
+    "id": 300457140,
+    "genre": "RPG",
+    "hue": 300
+   }
+  },
+  {
+   "id": 200231313,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T18:00:00.000Z",
+   "g": {
+    "id": 300266793,
+    "genre": "Action",
+    "hue": 33
+   }
+  },
+  {
+   "id": 200575700,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T18:00:00.000Z",
+   "g": {
+    "id": 300033744,
+    "genre": "Horror",
+    "hue": 264
+   }
+  },
+  {
+   "id": 200344381,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T18:00:00.000Z",
+   "g": {
+    "id": 300754480,
+    "genre": "Action",
+    "hue": 280
+   }
+  },
+  {
+   "id": 200029619,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-19T17:55:10.000Z",
+   "g": {
+    "id": 300388566,
+    "genre": "Horror",
+    "hue": 126
+   }
+  },
+  {
+   "id": 200892859,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T17:00:00.000Z",
+   "g": {
+    "id": 300662126,
+    "genre": "RPG",
+    "hue": 86
+   }
+  },
+  {
+   "id": 200288728,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-19T16:52:00.000Z",
+   "g": {
+    "id": 300677573,
+    "genre": "Action",
+    "hue": 53
+   }
+  },
+  {
+   "id": 200371481,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "My Christmas list of dream MMOs that'll probably never happen",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T16:00:00.000Z",
+   "g": {
+    "id": 300840109,
+    "genre": "Action",
+    "hue": 229
+   }
+  },
+  {
    "id": 200454109,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1847,126 +1951,6 @@
     "id": 300345421,
     "genre": "Simulation",
     "hue": 181
-   }
-  },
-  {
-   "id": 200018856,
-   "cat": "REVIEW",
-   "col": "#b58aff",
-   "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T22:18:01.000Z",
-   "g": {
-    "id": 300619915,
-    "genre": "Action",
-    "hue": 355
-   }
-  },
-  {
-   "id": 200580577,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T20:04:21.000Z",
-   "g": {
-    "id": 300649492,
-    "genre": "Action",
-    "hue": 52
-   }
-  },
-  {
-   "id": 200421327,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-18T19:07:55.000Z",
-   "g": {
-    "id": 300578956,
-    "genre": "Action",
-    "hue": 76
-   }
-  },
-  {
-   "id": 200368490,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T18:10:17.000Z",
-   "g": {
-    "id": 300127178,
-    "genre": "Action",
-    "hue": 98
-   }
-  },
-  {
-   "id": 200577729,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-18T18:03:44.000Z",
-   "g": {
-    "id": 300633173,
-    "genre": "Action",
-    "hue": 293
-   }
-  },
-  {
-   "id": 200428583,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The spirit of '90s FMV games is alive and well in China",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T18:00:00.000Z",
-   "g": {
-    "id": 300270670,
-    "genre": "Action",
-    "hue": 310
-   }
-  },
-  {
-   "id": 200461783,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T17:51:53.000Z",
-   "g": {
-    "id": 300894561,
-    "genre": "Shooter",
-    "hue": 321
-   }
-  },
-  {
-   "id": 200436544,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-18T17:47:40.000Z",
-   "g": {
-    "id": 300813166,
-    "genre": "Action",
-    "hue": 286
    }
   }
  ],
@@ -2170,6 +2154,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4362,16 +4356,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4394,17 +4378,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 3768760,
-   "title": "007 First Light",
-   "usd": 34.99,
-   "usdNormal": 69.99,
-   "off": 50,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 213,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/header.jpg"
-  },
-  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4416,15 +4389,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 5286470,
-   "title": "Unending Empires",
-   "usd": 5.99,
-   "usdNormal": 9.99,
+   "id": 5657800,
+   "title": "FateTrigger",
+   "usd": 1.8,
+   "usdNormal": 3,
    "off": 40,
-   "endsAt": 1798221602000,
+   "endsAt": 1798826438000,
    "genre": "Action",
-   "hue": 279,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5286470/header.jpg"
+   "hue": 60,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5657800/header.jpg"
   },
   {
    "id": 5671300,
@@ -4482,17 +4455,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
   },
   {
-   "id": 5215890,
-   "title": "Run Man: Wash the Dish",
-   "usd": 2.24,
-   "usdNormal": 2.99,
-   "off": 25,
-   "endsAt": 1798826419000,
-   "genre": "Action",
-   "hue": 167,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5215890/header.jpg"
-  },
-  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4504,15 +4466,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 4293020,
-   "title": "Cousin's Playtime",
-   "usd": 5.59,
-   "usdNormal": 6.99,
-   "off": 20,
-   "endsAt": 1798826403000,
+   "id": 5215890,
+   "title": "Run Man: Wash the Dish",
+   "usd": 2.24,
+   "usdNormal": 2.99,
+   "off": 25,
+   "endsAt": 1798826419000,
    "genre": "Action",
-   "hue": 294,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4293020/header.jpg"
+   "hue": 167,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5215890/header.jpg"
   },
   {
    "id": 4496780,
@@ -4537,15 +4499,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5289010/header.jpg"
   },
   {
-   "id": 5305270,
-   "title": "Letters from the Springs",
-   "usd": 10.39,
-   "usdNormal": 12.99,
+   "id": 5670480,
+   "title": "Voxel Sprite Studio",
+   "usd": 7.99,
+   "usdNormal": 9.99,
    "off": 20,
-   "endsAt": 1798221622000,
+   "endsAt": 1798221640000,
    "genre": "Action",
-   "hue": 316,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5305270/header.jpg"
+   "hue": 287,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5670480/header.jpg"
+  },
+  {
+   "id": 1203620,
+   "title": "Enshrouded",
+   "usd": 31.99,
+   "usdNormal": 39.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
   },
   {
    "id": 1799840,
@@ -4658,6 +4631,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5607410/header.jpg"
   },
   {
+   "id": 5636340,
+   "title": "Life Ruckus",
+   "usd": 3.59,
+   "usdNormal": 3.99,
+   "off": 10,
+   "endsAt": 1798912843000,
+   "genre": "Action",
+   "hue": 21,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5636340/header.jpg"
+  },
+  {
    "id": 5670490,
    "title": "The Battle of Santa Claus",
    "usd": 13.49,
@@ -4677,16 +4661,6 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
-  },
-  {
-   "id": 4165870,
-   "title": "Steam Controller",
-   "usd": 99,
-   "usdNormal": 99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 100,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
   },
   {
    "id": 4165890,
@@ -4759,24 +4733,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5260470/header.jpg"
   },
   {
-   "id": 5337860,
-   "title": "NO HALLUCINATION",
-   "usd": 5.99,
-   "usdNormal": 5.99,
+   "id": 5337380,
+   "title": "Fin and Flora",
+   "usd": 4.99,
+   "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 354,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5337860/header.jpg"
-  },
-  {
-   "id": 5478000,
-   "title": "The Somnus Fracture",
-   "usd": 5.99,
-   "usdNormal": 5.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 136,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5478000/header.jpg"
+   "hue": 346,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5337380/header.jpg"
   },
   {
    "id": 5658570,
