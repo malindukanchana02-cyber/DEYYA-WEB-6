@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:48:59.717Z",
+ "updated": "2026-12-19T06:57:20.821Z",
  "rate": 333.18,
  "games": [
   {
@@ -1375,33 +1375,6 @@
    "url": "https://www.cheapshark.com/redirect?dealID=JCiMdI4Li1YHrmY7%2Fc0m7W4iOBCnBb7GTqSaTEoymeI%3D"
   },
   {
-   "id": 332562,
-   "title": "The Witcher 3: Wild Hunt  Remastered",
-   "genre": "RPG",
-   "plat": "GOG",
-   "sale": 6660,
-   "normal": 16660,
-   "hue": 255,
-   "rating": 4.8,
-   "offers": [
-    {
-     "store": "GOG",
-     "price": 6660,
-     "url": "https://www.cheapshark.com/redirect?dealID=OR%2BVz0QIAULaNU5tjUdvoTs3iqGm6lodrS%2BXzXvxPXg%3D"
-    },
-    {
-     "store": "Steam",
-     "price": 6660,
-     "url": "https://www.cheapshark.com/redirect?dealID=euqnWBWrNuYJRZcmBvRsrfFRGIoPWUgNODLCgSA%2BDTY%3D"
-    }
-   ],
-   "lowest": 2360,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
-   "desc": "The Witcher 3: Wild Hunt — Remastered modernizes the acclaimed role-playing game with a range of upgrades and enhancements. Become monster slayer for hire Geralt of Rivia and journey across a dark fantasy open world in...",
-   "rel": "2015-05-18",
-   "url": "https://www.cheapshark.com/redirect?dealID=OR%2BVz0QIAULaNU5tjUdvoTs3iqGm6lodrS%2BXzXvxPXg%3D"
-  },
-  {
    "id": 223428,
    "title": "Mortal Kombat 11 Ultimate",
    "genre": "Action",
@@ -1430,6 +1403,33 @@
    "lowest": 2330,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/518699/header.jpg",
    "url": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D"
+  },
+  {
+   "id": 332562,
+   "title": "The Witcher 3: Wild Hunt  Remastered",
+   "genre": "RPG",
+   "plat": "GOG",
+   "sale": 6660,
+   "normal": 16660,
+   "hue": 255,
+   "rating": 4.8,
+   "offers": [
+    {
+     "store": "GOG",
+     "price": 6660,
+     "url": "https://www.cheapshark.com/redirect?dealID=OR%2BVz0QIAULaNU5tjUdvoTs3iqGm6lodrS%2BXzXvxPXg%3D"
+    },
+    {
+     "store": "Steam",
+     "price": 6660,
+     "url": "https://www.cheapshark.com/redirect?dealID=euqnWBWrNuYJRZcmBvRsrfFRGIoPWUgNODLCgSA%2BDTY%3D"
+    }
+   ],
+   "lowest": 2360,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
+   "desc": "The Witcher 3: Wild Hunt — Remastered modernizes the acclaimed role-playing game with a range of upgrades and enhancements. Become monster slayer for hire Geralt of Rivia and journey across a dark fantasy open world in...",
+   "rel": "2015-05-18",
+   "url": "https://www.cheapshark.com/redirect?dealID=OR%2BVz0QIAULaNU5tjUdvoTs3iqGm6lodrS%2BXzXvxPXg%3D"
   },
   {
    "id": 193934,
@@ -1732,15 +1732,15 @@
    "id": 200609016,
    "cat": "NEWS",
    "col": "var(--lime)",
-   "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+   "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
    "sum": "",
    "nolink": true,
    "src": "PC Gamer",
    "date": "2026-12-19T00:11:02.000Z",
    "g": {
-    "id": 300262847,
+    "id": 300345421,
     "genre": "Simulation",
-    "hue": 47
+    "hue": 181
    }
   },
   {
@@ -2154,6 +2154,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4346,16 +4356,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4378,6 +4378,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
+   "id": 2215430,
+   "title": "Ghost of Tsushima DIRECTOR'S CUT",
+   "usd": 29.99,
+   "usdNormal": 59.99,
+   "off": 50,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 152,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2215430/header.jpg"
+  },
+  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4389,17 +4400,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 4542520,
-   "title": "Motelia",
-   "usd": 1.99,
-   "usdNormal": 3.32,
-   "off": 40,
-   "endsAt": 1798826418000,
-   "genre": "Action",
-   "hue": 9,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4542520/header.jpg"
-  },
-  {
    "id": 4799200,
    "title": "Neophyte Protocol",
    "usd": 4.79,
@@ -4409,6 +4409,17 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4799200/header.jpg"
+  },
+  {
+   "id": 5657820,
+   "title": "101 Dogs Hidden in Cancun",
+   "usd": 0.59,
+   "usdNormal": 0.99,
+   "off": 40,
+   "endsAt": 1798826428000,
+   "genre": "Action",
+   "hue": 84,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5657820/header.jpg"
   },
   {
    "id": 1086940,
@@ -4444,6 +4455,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4386140/header.jpg"
   },
   {
+   "id": 4435490,
+   "title": "Call of Duty®: Modern Warfare® 4",
+   "usd": 48.99,
+   "usdNormal": 69.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
+  },
+  {
    "id": 2288340,
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
@@ -4466,17 +4488,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
   },
   {
-   "id": 4078430,
-   "title": "STAR WARS: Galactic Racer™",
-   "usd": 41.99,
-   "usdNormal": 59.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 272,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4078430/header.jpg"
-  },
-  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4486,6 +4497,17 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
+  },
+  {
+   "id": 4293020,
+   "title": "Cousin's Playtime",
+   "usd": 5.59,
+   "usdNormal": 6.99,
+   "off": 20,
+   "endsAt": 1798826403000,
+   "genre": "Action",
+   "hue": 294,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4293020/header.jpg"
   },
   {
    "id": 4548520,
@@ -4508,6 +4530,28 @@
    "genre": "Action",
    "hue": 81,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5289010/header.jpg"
+  },
+  {
+   "id": 5305270,
+   "title": "Letters from the Springs",
+   "usd": 10.39,
+   "usdNormal": 12.99,
+   "off": 20,
+   "endsAt": 1798221622000,
+   "genre": "Action",
+   "hue": 316,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5305270/header.jpg"
+  },
+  {
+   "id": 5341900,
+   "title": "Click Army",
+   "usd": 3.19,
+   "usdNormal": 3.99,
+   "off": 20,
+   "endsAt": 1798826443000,
+   "genre": "Action",
+   "hue": 213,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5341900/header.jpg"
   },
   {
    "id": 5644060,
@@ -4543,17 +4587,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4845370/header.jpg"
   },
   {
-   "id": 5356890,
-   "title": "Bloom & Dine",
-   "usd": 5.94,
-   "usdNormal": 6.99,
-   "off": 15,
-   "endsAt": 1798221628000,
-   "genre": "Action",
-   "hue": 219,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5356890/header.jpg"
-  },
-  {
    "id": 5622990,
    "title": "Soulbanner",
    "usd": 5.94,
@@ -4565,26 +4598,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5622990/header.jpg"
   },
   {
-   "id": 5624970,
-   "title": "Worm Harvest",
-   "usd": 7.64,
-   "usdNormal": 8.99,
-   "off": 15,
-   "endsAt": 1798221621000,
+   "id": 5061380,
+   "title": "New Dawn Protocol",
+   "usd": 26.99,
+   "usdNormal": 29.99,
+   "off": 10,
+   "endsAt": 1798826454000,
    "genre": "Action",
-   "hue": 172,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5624970/header.jpg"
+   "hue": 28,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5061380/header.jpg"
   },
   {
-   "id": 1999830,
-   "title": "Pin City",
-   "usd": 13.49,
-   "usdNormal": 14.99,
+   "id": 5163240,
+   "title": "TrackBlitz",
+   "usd": 7.19,
+   "usdNormal": 7.99,
    "off": 10,
-   "endsAt": 1798826409000,
-   "genre": "Simulation",
-   "hue": 142,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1999830/header.jpg"
+   "endsAt": 1798221655000,
+   "genre": "Action",
+   "hue": 338,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5163240/header.jpg"
   },
   {
    "id": 5402750,
@@ -4598,26 +4631,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5402750/header.jpg"
   },
   {
-   "id": 5625660,
-   "title": "Hollow Barrage",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 5607410,
+   "title": "CRACK TOSS!™",
+   "usd": 2.69,
+   "usdNormal": 2.99,
    "off": 10,
-   "endsAt": 1798221621000,
+   "endsAt": 1798826427000,
    "genre": "Action",
-   "hue": 39,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5625660/header.jpg"
-  },
-  {
-   "id": 5626810,
-   "title": "Boombots",
-   "usd": 4.49,
-   "usdNormal": 4.99,
-   "off": 10,
-   "endsAt": 1798221602000,
-   "genre": "Action",
-   "hue": 151,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5626810/header.jpg"
+   "hue": 266,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5607410/header.jpg"
   },
   {
    "id": 5631920,
@@ -4631,17 +4653,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5631920/header.jpg"
   },
   {
-   "id": 5639400,
-   "title": "The Lost Counter",
-   "usd": 4.49,
-   "usdNormal": 4.99,
-   "off": 10,
-   "endsAt": 1798221604000,
-   "genre": "Action",
-   "hue": 31,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5639400/header.jpg"
-  },
-  {
    "id": 5640230,
    "title": "Royal Risk",
    "usd": 8.09,
@@ -4653,26 +4664,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5640230/header.jpg"
   },
   {
-   "id": 5667170,
-   "title": "Käpt’n Krabbenkopp Eine Handvoll Seemannsgarn",
-   "usd": 13.49,
-   "usdNormal": 14.99,
+   "id": 5663130,
+   "title": "Boot Loot",
+   "usd": 4.49,
+   "usdNormal": 4.99,
    "off": 10,
-   "endsAt": 1798221601000,
+   "endsAt": 1798826415000,
    "genre": "Action",
-   "hue": 60,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5667170/header.jpg"
-  },
-  {
-   "id": 5671510,
-   "title": "Brawlmancer",
-   "usd": 6.29,
-   "usdNormal": 6.99,
-   "off": 10,
-   "endsAt": 1798221601000,
-   "genre": "Action",
-   "hue": 236,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5671510/header.jpg"
+   "hue": 30,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5663130/header.jpg"
   },
   {
    "id": 1675200,
@@ -4725,6 +4725,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4534500/header.jpg"
   },
   {
+   "id": 5047000,
+   "title": "Carrot Count Sheep",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 285,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5047000/header.jpg"
+  },
+  {
    "id": 5220810,
    "title": "Beatspan",
    "usd": 19.99,
@@ -4733,16 +4743,6 @@
    "genre": "Action",
    "hue": 40,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5220810/header.jpg"
-  },
-  {
-   "id": 5246700,
-   "title": "Defilade",
-   "usd": 19,
-   "usdNormal": 19,
-   "off": 0,
-   "genre": "Action",
-   "hue": 130,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
    "id": 5478000,
@@ -4773,6 +4773,16 @@
    "genre": "Action",
    "hue": 99,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5662890/header.jpg"
+  },
+  {
+   "id": 5678720,
+   "title": "魔境王",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 52,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5678720/header.jpg"
   }
  ]
 }
