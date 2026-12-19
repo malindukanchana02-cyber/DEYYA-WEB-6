@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T21:43:49.659Z",
- "rate": 333,
+ "updated": "2026-12-19T01:03:40.177Z",
+ "rate": 333.18,
  "games": [
   {
    "id": 100407956,
@@ -38,14 +38,14 @@
    "title": "Waltz and Jam",
    "genre": "Adventure",
    "plat": "Fanatical",
-   "sale": 7070,
-   "normal": 14310,
+   "sale": 7080,
+   "normal": 14320,
    "hue": 317,
    "rating": 4.6,
    "offers": [
     {
      "store": "Fanatical",
-     "price": 7070,
+     "price": 7080,
      "url": "https://www.cheapshark.com/redirect?dealID=XrMkZnuThIEha%2FBg1A%2B7ME98vcOhCkRmuED%2BTEafmfQ%3D"
     },
     {
@@ -54,7 +54,7 @@
      "url": "https://www.cheapshark.com/redirect?dealID=hKHWcOEZrD4DLe0gVt%2Bqh0q6I8HuZXAyZJ9KXVCUOBE%3D"
     }
    ],
-   "lowest": 6900,
+   "lowest": 6910,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2686570/header.jpg",
    "desc": "Waltz and Jam is a single-player action-adventure platformer following the adventures of Waltz, a pure soul, and Jam, his lovable dog companion. It is set in an afterlife born from a unique reimagination of the Seven...",
    "rel": "2026-12-02",
@@ -92,28 +92,28 @@
    "title": "Gray Zone Warfare",
    "genre": "Shooter",
    "plat": "GameBillet",
-   "sale": 7340,
+   "sale": 7350,
    "normal": 13320,
    "hue": 207,
    "rating": 3.7,
    "offers": [
     {
      "store": "GameBillet",
-     "price": 7340,
+     "price": 7350,
      "url": "https://www.cheapshark.com/redirect?dealID=QR0CmPEKsDGUYEhN%2B4TN4iXxFtPw05swgEV0NQ1mWM0%3D"
     },
     {
      "store": "GreenManGaming",
-     "price": 8650,
+     "price": 8660,
      "url": "https://www.cheapshark.com/redirect?dealID=nugMKgw%2BrFITk2HauITu32gSKG%2FfqavqESMi7cLKg0k%3D"
     },
     {
      "store": "Steam",
-     "price": 8650,
+     "price": 8660,
      "url": "https://www.cheapshark.com/redirect?dealID=TWtp9Qcp5CDEu0qsteGxrM0WpdAifR%2FsOMtW0yURvjo%3D"
     }
    ],
-   "lowest": 7340,
+   "lowest": 7350,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2479810/header.jpg",
    "desc": "Enter a high-stakes PvE-first open-world tactical shooter set on a quarantined Southeast Asian island torn apart by faction warfare. Deploy as an elite operator, fight solo or with your squad to carry out missions, earn...",
    "rel": "2024-04-30",
@@ -158,12 +158,12 @@
     },
     {
      "store": "IndieGala",
-     "price": 2720,
+     "price": 2730,
      "url": "https://www.cheapshark.com/redirect?dealID=3Y%2Fp3MbsSuCo%2FLOFoOL7cnlYwZl1qBKQCMsAaqZHRl8%3D"
     },
     {
      "store": "GreenManGaming",
-     "price": 2760,
+     "price": 2770,
      "url": "https://www.cheapshark.com/redirect?dealID=yH4q9vjfXHzCoklo17NcmhyjszB1yCsJkdj6wNWmJSo%3D"
     }
    ],
@@ -190,7 +190,7 @@
     },
     {
      "store": "GOG",
-     "price": 1990,
+     "price": 2000,
      "url": "https://www.cheapshark.com/redirect?dealID=jwdaiSvD5t2xWwSWXlsejGLf56BiKCLJ8ZouICVKDzY%3D"
     }
    ],
@@ -266,7 +266,7 @@
     },
     {
      "store": "GOG",
-     "price": 2990,
+     "price": 3000,
      "url": "https://www.cheapshark.com/redirect?dealID=GkQxPdIXxH9Hb7zOZuIJYLS3njgMqSRFY5DXpdXdDoo%3D"
     }
    ],
@@ -433,7 +433,7 @@
     },
     {
      "store": "Fanatical",
-     "price": 2140,
+     "price": 2150,
      "url": "https://www.cheapshark.com/redirect?dealID=Ps4jxAAMMiR%2BcvU8QulviBQNA8Iu9Vi3KLKfXQ5KeiI%3D"
     },
     {
@@ -579,7 +579,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 300,
-   "normal": 2990,
+   "normal": 3000,
    "hue": 337,
    "rating": 3.9,
    "offers": [
@@ -595,7 +595,7 @@
     },
     {
      "store": "GreenManGaming",
-     "price": 2990,
+     "price": 3000,
      "url": "https://www.cheapshark.com/redirect?dealID=sR5HktniFHAX4Kvkn3gR70%2BzY0hJ%2FyNiYeAvph%2FjkLg%3D"
     }
    ],
@@ -643,7 +643,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 830,
-   "normal": 16650,
+   "normal": 16660,
    "hue": 336,
    "rating": 3.55,
    "offers": [
@@ -665,7 +665,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 830,
-   "normal": 8320,
+   "normal": 8330,
    "hue": 84,
    "rating": 4.8,
    "offers": [
@@ -719,7 +719,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 1600,
-   "normal": 19980,
+   "normal": 19990,
    "hue": 284,
    "rating": 3.9,
    "offers": [
@@ -735,7 +735,7 @@
     },
     {
      "store": "Fanatical",
-     "price": 1790,
+     "price": 1800,
      "url": "https://www.cheapshark.com/redirect?dealID=Iv%2FGxj5CA5CLmzuFwqK5Fi1c9d%2BUR51S13mi%2BSV4A1U%3D"
     }
    ],
@@ -751,7 +751,7 @@
    "genre": "Adventure",
    "plat": "GOG",
    "sale": 530,
-   "normal": 5320,
+   "normal": 5330,
    "hue": 346,
    "rating": 4.6,
    "offers": [
@@ -805,7 +805,7 @@
    "genre": "Adventure",
    "plat": "GameBillet",
    "sale": 1680,
-   "normal": 19980,
+   "normal": 19990,
    "hue": 297,
    "rating": 4.25,
    "offers": [
@@ -816,7 +816,7 @@
     },
     {
      "store": "Fanatical",
-     "price": 1690,
+     "price": 1700,
      "url": "https://www.cheapshark.com/redirect?dealID=RLvbhHaMktvde0Lw5FAG8Ir4XFCi1ypH5yW8NSlN1%2FU%3D"
     },
     {
@@ -837,7 +837,7 @@
    "genre": "Action",
    "plat": "IndieGala",
    "sale": 700,
-   "normal": 8320,
+   "normal": 8330,
    "hue": 328,
    "rating": 4.25,
    "offers": [
@@ -1062,18 +1062,18 @@
    "title": "Dead Space",
    "genre": "Horror",
    "plat": "Steam",
-   "sale": 1990,
-   "normal": 19980,
+   "sale": 2000,
+   "normal": 19990,
    "hue": 202,
    "rating": 4.45,
    "offers": [
     {
      "store": "Steam",
-     "price": 1990,
+     "price": 2000,
      "url": "https://www.cheapshark.com/redirect?dealID=NzJzHgicjW1oluhWnkaHFCrkXSCErxxb2C6nWU2drY8%3D"
     }
    ],
-   "lowest": 1990,
+   "lowest": 2000,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1693980/header.jpg",
    "desc": "The sci-fi survival-horror classic returns, completely rebuilt to offer an even more immersive experience — including visual, audio, and gameplay improvements — while staying faithful to the original game’s thrilling...",
    "rel": "2023-01-27",
@@ -1085,7 +1085,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 830,
-   "normal": 8320,
+   "normal": 8330,
    "hue": 97,
    "rating": 4.55,
    "offers": [
@@ -1197,7 +1197,7 @@
     },
     {
      "store": "Gamesplanet",
-     "price": 1990,
+     "price": 2000,
      "url": "https://www.cheapshark.com/redirect?dealID=BWn%2FIsIDzRVbTi%2FGYaW14LxjPjpiHBxxIfeotmUvU0M%3D"
     }
    ],
@@ -1213,7 +1213,7 @@
    "genre": "Action",
    "plat": "GameBillet",
    "sale": 1370,
-   "normal": 16650,
+   "normal": 16660,
    "hue": 292,
    "rating": 4.25,
    "offers": [
@@ -1298,14 +1298,14 @@
    "title": "Mass Effect Legendary Edition",
    "genre": "RPG",
    "plat": "Steam",
-   "sale": 1990,
-   "normal": 19980,
+   "sale": 2000,
+   "normal": 19990,
    "hue": 102,
    "rating": 4.55,
    "offers": [
     {
      "store": "Steam",
-     "price": 1990,
+     "price": 2000,
      "url": "https://www.cheapshark.com/redirect?dealID=y3FMzZnEmRe2zOrsfxcD3uHBpntwe%2BE64Ug0enLeGlU%3D"
     }
    ],
@@ -1320,14 +1320,14 @@
    "title": "Total War: WARHAMMER III",
    "genre": "Horror",
    "plat": "Steam",
-   "sale": 1990,
-   "normal": 19980,
+   "sale": 2000,
+   "normal": 19990,
    "hue": 197,
    "rating": 3.6,
    "offers": [
     {
      "store": "Steam",
-     "price": 1990,
+     "price": 2000,
      "url": "https://www.cheapshark.com/redirect?dealID=z933V0e72mT%2BSu66Mql25DCUsCqnlmsnJLFole9koG0%3D"
     },
     {
@@ -1337,11 +1337,11 @@
     },
     {
      "store": "Fanatical",
-     "price": 2790,
+     "price": 2800,
      "url": "https://www.cheapshark.com/redirect?dealID=075Xhxmf5tLyyJGnCmsoVOFj21xXy5uUXhlDGR5bMT8%3D"
     }
    ],
-   "lowest": 1990,
+   "lowest": 2000,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1142710/header.jpg",
    "desc": "The cataclysmic conclusion to the Total War: WARHAMMER trilogy is here. Rally your forces and step into the Realm of Chaos, a dimension of mind-bending horror where the very fate of the world will be decided. Will you...",
    "rel": "2022-02-16",
@@ -1380,7 +1380,7 @@
    "genre": "RPG",
    "plat": "GOG",
    "sale": 6660,
-   "normal": 16650,
+   "normal": 16660,
    "hue": 255,
    "rating": 4.8,
    "offers": [
@@ -1406,24 +1406,24 @@
    "title": "Mortal Kombat 11 Ultimate",
    "genre": "Action",
    "plat": "IndieGala",
-   "sale": 2490,
-   "normal": 19980,
+   "sale": 2500,
+   "normal": 19990,
    "hue": 198,
    "rating": 4.4,
    "offers": [
     {
      "store": "IndieGala",
-     "price": 2490,
+     "price": 2500,
      "url": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D"
     },
     {
      "store": "Fanatical",
-     "price": 2490,
+     "price": 2500,
      "url": "https://www.cheapshark.com/redirect?dealID=CWM3LkqyGlE225Wg8nXpcZFNXfRB6iz1mqEBA%2FSgq3A%3D"
     },
     {
      "store": "Steam",
-     "price": 2990,
+     "price": 3000,
      "url": "https://www.cheapshark.com/redirect?dealID=hBzFkwXV5CCVfkjbLZexRx1fhOrxUk1Idvnte3OGtao%3D"
     }
    ],
@@ -1527,19 +1527,19 @@
    "title": "FINAL FANTASY VII REBIRTH",
    "genre": "Simulation",
    "plat": "Epic Games Store",
-   "sale": 2490,
-   "normal": 16650,
+   "sale": 2500,
+   "normal": 16660,
    "hue": 214,
    "rating": 3.9,
    "offers": [
     {
      "store": "Epic Games Store",
-     "price": 2490,
+     "price": 2500,
      "url": "https://www.cheapshark.com/redirect?dealID=Q%2FG36SByFK5fUA9fKhyVMEJr%2B0XuKuvs%2B7hBNciv%2Fmg%3D"
     },
     {
      "store": "Steam",
-     "price": 2490,
+     "price": 2500,
      "url": "https://www.cheapshark.com/redirect?dealID=gJ60np9%2FzPD6n03wLQcUNEplVIDm%2B1%2B4ndLniZZ8PqQ%3D"
     },
     {
@@ -1548,7 +1548,7 @@
      "url": "https://www.cheapshark.com/redirect?dealID=4nISvW6CdcGhIWqmlMNyWGfMemSHeBQhZjbWKHrb0Dg%3D"
     }
    ],
-   "lowest": 2490,
+   "lowest": 2500,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2909400/header.jpg",
    "desc": "The Unknown Journey Continues... After escaping the city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a vibrant, expansive world in this standalone entry of the FFVII...",
    "rel": "2025-01-23",
@@ -1587,7 +1587,7 @@
    "genre": "Shooter",
    "plat": "Steam",
    "sale": 410,
-   "normal": 8320,
+   "normal": 8330,
    "hue": 118,
    "rating": 4.05,
    "offers": [
@@ -1705,7 +1705,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 830,
-   "normal": 8320,
+   "normal": 8330,
    "hue": 29,
    "rating": 4.7,
    "offers": [
@@ -1716,7 +1716,7 @@
     },
     {
      "store": "GOG",
-     "price": 8320,
+     "price": 8330,
      "url": "https://www.cheapshark.com/redirect?dealID=tOm5DCetGb4VgWO9DkBubgnLZajB9LPS9hOuFHWCq9k%3D"
     }
    ],
@@ -1728,6 +1728,36 @@
   }
  ],
  "news": [
+  {
+   "id": 200609016,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T00:11:02.000Z",
+   "g": {
+    "id": 300262847,
+    "genre": "Simulation",
+    "hue": 47
+   }
+  },
+  {
+   "id": 200018856,
+   "cat": "REVIEW",
+   "col": "#b58aff",
+   "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-18T22:18:01.000Z",
+   "g": {
+    "id": 300619915,
+    "genre": "Action",
+    "hue": 355
+   }
+  },
   {
    "id": 200580577,
    "cat": "NEWS",
@@ -1922,36 +1952,6 @@
     "genre": "Strategy",
     "hue": 105
    }
-  },
-  {
-   "id": 200069553,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-18T16:18:46.000Z",
-   "g": {
-    "id": 300850132,
-    "genre": "Action",
-    "hue": 172
-   }
-  },
-  {
-   "id": 200061492,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T16:11:57.000Z",
-   "g": {
-    "id": 300044404,
-    "genre": "Action",
-    "hue": 124
-   }
   }
  ],
  "keys": [
@@ -2096,6 +2096,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3728830/header.jpg"
   },
   {
+   "id": 995070,
+   "title": "Rise Eterna",
+   "usd": 1.48,
+   "usdNormal": 29.98,
+   "off": 95,
+   "genre": "Action",
+   "hue": 86,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/995070/header.jpg"
+  },
+  {
    "id": 1987550,
    "title": "Via Mortis",
    "usd": 0.74,
@@ -2144,6 +2154,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -3776,16 +3796,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1922360/header.jpg"
   },
   {
-   "id": 286380,
-   "title": "Strata",
-   "usd": 2.49,
-   "usdNormal": 49.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 293,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/286380/header.jpg"
-  },
-  {
    "id": 1238810,
    "title": "Battlefield V",
    "usd": 2.49,
@@ -4346,16 +4356,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4411,28 +4411,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4542520/header.jpg"
   },
   {
-   "id": 4892750,
-   "title": "Santa's Escape",
-   "usd": 1.19,
-   "usdNormal": 1.99,
-   "off": 40,
-   "endsAt": 1798826406000,
-   "genre": "Action",
-   "hue": 304,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4892750/header.jpg"
-  },
-  {
-   "id": 5667570,
-   "title": "Block Bash",
-   "usd": 0.59,
-   "usdNormal": 0.99,
-   "off": 40,
-   "endsAt": 1798826444000,
-   "genre": "Action",
-   "hue": 279,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5667570/header.jpg"
-  },
-  {
    "id": 1086940,
    "title": "Baldur's Gate 3",
    "usd": 38.99,
@@ -4455,6 +4433,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
+   "id": 4435490,
+   "title": "Call of Duty®: Modern Warfare® 4",
+   "usd": 48.99,
+   "usdNormal": 69.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
+  },
+  {
    "id": 2075800,
    "title": "STAR WARS Zero Company™",
    "usd": 34.99,
@@ -4466,15 +4455,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2075800/header.jpg"
   },
   {
-   "id": 5454350,
-   "title": "Mallet Knights: The Puck of Destiny.",
-   "usd": 9.74,
-   "usdNormal": 12.99,
-   "off": 25,
-   "endsAt": 1798221653000,
+   "id": 4078430,
+   "title": "STAR WARS: Galactic Racer™",
+   "usd": 41.99,
+   "usdNormal": 59.99,
+   "off": 30,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 200,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5454350/header.jpg"
+   "hue": 272,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4078430/header.jpg"
   },
   {
    "id": 2406770,
@@ -4488,15 +4477,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 3976150,
-   "title": "Sonki's Lagoon",
+   "id": 3435940,
+   "title": "Clumsy Witch",
    "usd": 6.39,
    "usdNormal": 7.99,
    "off": 20,
-   "endsAt": 1799085600000,
+   "endsAt": 1798826401000,
    "genre": "Action",
-   "hue": 320,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3976150/header.jpg"
+   "hue": 286,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3435940/header.jpg"
+  },
+  {
+   "id": 4548520,
+   "title": "Neon Syntax",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1798221657000,
+   "genre": "Action",
+   "hue": 77,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4548520/header.jpg"
   },
   {
    "id": 5041810,
@@ -4510,26 +4510,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5041810/header.jpg"
   },
   {
-   "id": 5389730,
-   "title": "Tamer Tactics",
-   "usd": 7.99,
-   "usdNormal": 9.99,
+   "id": 5341900,
+   "title": "Click Army",
+   "usd": 3.19,
+   "usdNormal": 3.99,
    "off": 20,
-   "endsAt": 1798826419000,
-   "genre": "Strategy",
-   "hue": 168,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5389730/header.jpg"
+   "endsAt": 1798826443000,
+   "genre": "Action",
+   "hue": 213,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5341900/header.jpg"
   },
   {
-   "id": 5392270,
-   "title": "Swish and Flick: Tidy Up Together",
-   "usd": 6.39,
-   "usdNormal": 7.99,
+   "id": 5572440,
+   "title": "Lord of War",
+   "usd": 3.19,
+   "usdNormal": 3.99,
    "off": 20,
-   "endsAt": 1798826441000,
+   "endsAt": 1798826432000,
    "genre": "Action",
-   "hue": 163,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5392270/header.jpg"
+   "hue": 66,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5572440/header.jpg"
   },
   {
    "id": 5644060,
@@ -4554,17 +4554,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 3321460,
-   "title": "Crimson Desert Enhanced",
-   "usd": 55.99,
-   "usdNormal": 69.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 80,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
-  },
-  {
    "id": 3399660,
    "title": "Ant Mill Inc",
    "usd": 8.49,
@@ -4574,6 +4563,17 @@
    "genre": "Action",
    "hue": 299,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3399660/header.jpg"
+  },
+  {
+   "id": 4845370,
+   "title": "STICKBIT",
+   "usd": 6.79,
+   "usdNormal": 7.99,
+   "off": 15,
+   "endsAt": 1798221613000,
+   "genre": "Action",
+   "hue": 101,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4845370/header.jpg"
   },
   {
    "id": 5356890,
@@ -4642,17 +4642,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1999830/header.jpg"
   },
   {
-   "id": 5042640,
-   "title": "Butt Brawl: Survival",
-   "usd": 4.49,
-   "usdNormal": 4.99,
-   "off": 10,
-   "endsAt": 1798221613000,
-   "genre": "Action",
-   "hue": 93,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5042640/header.jpg"
-  },
-  {
    "id": 5402750,
    "title": "Number Bound",
    "usd": 8.99,
@@ -4662,6 +4651,28 @@
    "genre": "Action",
    "hue": 319,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5402750/header.jpg"
+  },
+  {
+   "id": 5625660,
+   "title": "Hollow Barrage",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1798221621000,
+   "genre": "Action",
+   "hue": 39,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5625660/header.jpg"
+  },
+  {
+   "id": 5626810,
+   "title": "Boombots",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1798221602000,
+   "genre": "Action",
+   "hue": 151,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5626810/header.jpg"
   },
   {
    "id": 5631920,
@@ -4684,17 +4695,6 @@
    "genre": "Action",
    "hue": 104,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5640230/header.jpg"
-  },
-  {
-   "id": 5651700,
-   "title": "Dwarf Explorers",
-   "usd": 8.09,
-   "usdNormal": 8.99,
-   "off": 10,
-   "endsAt": 1798221607000,
-   "genre": "Action",
-   "hue": 38,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5651700/header.jpg"
   },
   {
    "id": 5667170,
@@ -4729,14 +4729,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
-   "id": 1693220,
-   "title": "N-Studio",
-   "usd": 39.99,
-   "usdNormal": 39.99,
+   "id": 2633050,
+   "title": "My Little Kitty",
+   "usd": 0.99,
+   "usdNormal": 0.99,
    "off": 0,
    "genre": "Action",
-   "hue": 21,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1693220/header.jpg"
+   "hue": 197,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2633050/header.jpg"
   },
   {
    "id": 4165870,
@@ -4759,16 +4759,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
   },
   {
-   "id": 4165910,
-   "title": "Steam Machine",
-   "usd": 1049,
-   "usdNormal": 1049,
-   "off": 0,
-   "genre": "Action",
-   "hue": 71,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
-  },
-  {
    "id": 5220810,
    "title": "Beatspan",
    "usd": 19.99,
@@ -4779,14 +4769,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5220810/header.jpg"
   },
   {
-   "id": 5354810,
-   "title": "FARLINE",
-   "usd": 5,
-   "usdNormal": 5,
+   "id": 5246700,
+   "title": "Defilade",
+   "usd": 19,
+   "usdNormal": 19,
    "off": 0,
    "genre": "Action",
-   "hue": 19,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5354810/header.jpg"
+   "hue": 130,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
    "id": 5489350,
@@ -4797,6 +4787,16 @@
    "genre": "Action",
    "hue": 262,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5489350/header.jpg"
+  },
+  {
+   "id": 5662890,
+   "title": "Last Seed",
+   "usd": 10.99,
+   "usdNormal": 10.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 99,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5662890/header.jpg"
   }
  ]
 }
