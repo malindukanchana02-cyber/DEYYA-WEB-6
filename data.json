@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:03:40.177Z",
+ "updated": "2026-12-19T03:48:59.717Z",
  "rate": 333.18,
  "games": [
   {
@@ -61,6 +61,28 @@
    "url": "https://www.cheapshark.com/redirect?dealID=XrMkZnuThIEha%2FBg1A%2B7ME98vcOhCkRmuED%2BTEafmfQ%3D"
   },
   {
+   "id": 342756,
+   "title": "Hoodies Squad: Alcoholypse",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 4180,
+   "normal": 12650,
+   "hue": 140,
+   "rating": 3.4,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 4180,
+     "url": "https://www.cheapshark.com/redirect?dealID=yBxLOJwsFYqBjKTd8RTl4Fkk43Hbe4%2FczotUNaRuSn8%3D"
+    }
+   ],
+   "lowest": 4240,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2845310/header.jpg",
+   "desc": "In Grochów, something strange is causing the residents to behave abnormally. Three inseparable buddies must restore balance by discovering the causes of this confusion and heading deep into the mysterious Alcoholypse....",
+   "rel": "2026-12-16",
+   "url": "https://www.cheapshark.com/redirect?dealID=yBxLOJwsFYqBjKTd8RTl4Fkk43Hbe4%2FczotUNaRuSn8%3D"
+  },
+  {
    "id": 342462,
    "title": "The Serena Villa Files",
    "genre": "Action",
@@ -118,28 +140,6 @@
    "desc": "Enter a high-stakes PvE-first open-world tactical shooter set on a quarantined Southeast Asian island torn apart by faction warfare. Deploy as an elite operator, fight solo or with your squad to carry out missions, earn...",
    "rel": "2024-04-30",
    "url": "https://www.cheapshark.com/redirect?dealID=QR0CmPEKsDGUYEhN%2B4TN4iXxFtPw05swgEV0NQ1mWM0%3D"
-  },
-  {
-   "id": 342756,
-   "title": "Hoodies Squad: Alcoholypse",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 4180,
-   "normal": 12650,
-   "hue": 140,
-   "rating": 3.4,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 4180,
-     "url": "https://www.cheapshark.com/redirect?dealID=yBxLOJwsFYqBjKTd8RTl4Fkk43Hbe4%2FczotUNaRuSn8%3D"
-    }
-   ],
-   "lowest": 4240,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2845310/header.jpg",
-   "desc": "In Grochów, something strange is causing the residents to behave abnormally. Three inseparable buddies must restore balance by discovering the causes of this confusion and heading deep into the mysterious Alcoholypse....",
-   "rel": "2026-12-16",
-   "url": "https://www.cheapshark.com/redirect?dealID=yBxLOJwsFYqBjKTd8RTl4Fkk43Hbe4%2FczotUNaRuSn8%3D"
   },
   {
    "id": 227942,
@@ -2154,16 +2154,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4356,6 +4346,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4376,17 +4376,6 @@
    "genre": "Action",
    "hue": 219,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
-  },
-  {
-   "id": 3768760,
-   "title": "007 First Light",
-   "usd": 34.99,
-   "usdNormal": 69.99,
-   "off": 50,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 213,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/header.jpg"
   },
   {
    "id": 3764200,
@@ -4411,6 +4400,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4542520/header.jpg"
   },
   {
+   "id": 4799200,
+   "title": "Neophyte Protocol",
+   "usd": 4.79,
+   "usdNormal": 7.99,
+   "off": 40,
+   "endsAt": 1798826400000,
+   "genre": "Action",
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4799200/header.jpg"
+  },
+  {
    "id": 1086940,
    "title": "Baldur's Gate 3",
    "usd": 38.99,
@@ -4433,26 +4433,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 4435490,
-   "title": "Call of Duty®: Modern Warfare® 4",
+   "id": 4386140,
+   "title": "Arrow Hell",
+   "usd": 1.97,
+   "usdNormal": 2.99,
+   "off": 34,
+   "endsAt": 1798221615000,
+   "genre": "Action",
+   "hue": 100,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4386140/header.jpg"
+  },
+  {
+   "id": 2288340,
+   "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
    "usdNormal": 69.99,
    "off": 30,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
+   "hue": 318,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
-   "id": 2075800,
-   "title": "STAR WARS Zero Company™",
-   "usd": 34.99,
-   "usdNormal": 49.99,
+   "id": 3156770,
+   "title": "Witchfire",
+   "usd": 27.99,
+   "usdNormal": 39.99,
    "off": 30,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 286,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2075800/header.jpg"
+   "hue": 165,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
   },
   {
    "id": 4078430,
@@ -4477,17 +4488,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 3435940,
-   "title": "Clumsy Witch",
-   "usd": 6.39,
-   "usdNormal": 7.99,
-   "off": 20,
-   "endsAt": 1798826401000,
-   "genre": "Action",
-   "hue": 286,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3435940/header.jpg"
-  },
-  {
    "id": 4548520,
    "title": "Neon Syntax",
    "usd": 3.99,
@@ -4499,37 +4499,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4548520/header.jpg"
   },
   {
-   "id": 5041810,
-   "title": "My Naughty Secretary: Private Overtime",
-   "usd": 7.99,
-   "usdNormal": 9.99,
+   "id": 5289010,
+   "title": "Awaiting Orders: Machi",
+   "usd": 4.79,
+   "usdNormal": 5.99,
    "off": 20,
-   "endsAt": 1798826444000,
+   "endsAt": 1798221605000,
    "genre": "Action",
-   "hue": 176,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5041810/header.jpg"
-  },
-  {
-   "id": 5341900,
-   "title": "Click Army",
-   "usd": 3.19,
-   "usdNormal": 3.99,
-   "off": 20,
-   "endsAt": 1798826443000,
-   "genre": "Action",
-   "hue": 213,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5341900/header.jpg"
-  },
-  {
-   "id": 5572440,
-   "title": "Lord of War",
-   "usd": 3.19,
-   "usdNormal": 3.99,
-   "off": 20,
-   "endsAt": 1798826432000,
-   "genre": "Action",
-   "hue": 66,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5572440/header.jpg"
+   "hue": 81,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5289010/header.jpg"
   },
   {
    "id": 5644060,
@@ -4554,17 +4532,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 3399660,
-   "title": "Ant Mill Inc",
-   "usd": 8.49,
-   "usdNormal": 9.99,
-   "off": 15,
-   "endsAt": 1798221643000,
-   "genre": "Action",
-   "hue": 299,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3399660/header.jpg"
-  },
-  {
    "id": 4845370,
    "title": "STICKBIT",
    "usd": 6.79,
@@ -4585,28 +4552,6 @@
    "genre": "Action",
    "hue": 219,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5356890/header.jpg"
-  },
-  {
-   "id": 5417090,
-   "title": "Finders and Keepers",
-   "usd": 5.1,
-   "usdNormal": 6,
-   "off": 15,
-   "endsAt": 1798221639000,
-   "genre": "Action",
-   "hue": 37,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5417090/header.jpg"
-  },
-  {
-   "id": 5503500,
-   "title": "Rage Trip",
-   "usd": 3.39,
-   "usdNormal": 3.99,
-   "off": 15,
-   "endsAt": 1798826407000,
-   "genre": "Action",
-   "hue": 104,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5503500/header.jpg"
   },
   {
    "id": 5622990,
@@ -4686,6 +4631,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5631920/header.jpg"
   },
   {
+   "id": 5639400,
+   "title": "The Lost Counter",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1798221604000,
+   "genre": "Action",
+   "hue": 31,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5639400/header.jpg"
+  },
+  {
    "id": 5640230,
    "title": "Royal Risk",
    "usd": 8.09,
@@ -4739,16 +4695,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2633050/header.jpg"
   },
   {
-   "id": 4165870,
-   "title": "Steam Controller",
-   "usd": 99,
-   "usdNormal": 99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 100,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
-  },
-  {
    "id": 4165890,
    "title": "Steam Frame",
    "usd": 1059,
@@ -4757,6 +4703,26 @@
    "genre": "Action",
    "hue": 333,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
+  },
+  {
+   "id": 4165910,
+   "title": "Steam Machine",
+   "usd": 1049,
+   "usdNormal": 1049,
+   "off": 0,
+   "genre": "Action",
+   "hue": 71,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
+  },
+  {
+   "id": 4534500,
+   "title": "GTFOH",
+   "usd": 2,
+   "usdNormal": 2,
+   "off": 0,
+   "genre": "Action",
+   "hue": 346,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4534500/header.jpg"
   },
   {
    "id": 5220810,
@@ -4777,6 +4743,16 @@
    "genre": "Action",
    "hue": 130,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
+  },
+  {
+   "id": 5478000,
+   "title": "The Somnus Fracture",
+   "usd": 5.99,
+   "usdNormal": 5.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 136,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5478000/header.jpg"
   },
   {
    "id": 5489350,
