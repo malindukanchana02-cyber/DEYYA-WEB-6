@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:48:10.661Z",
+ "updated": "2026-12-19T21:40:33.559Z",
  "rate": 333.18,
  "games": [
   {
@@ -1729,6 +1729,51 @@
  ],
  "news": [
   {
+   "id": 200876244,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-19T21:33:00.000Z",
+   "g": {
+    "id": 300766806,
+    "genre": "Racing",
+    "hue": 6
+   }
+  },
+  {
+   "id": 200585493,
+   "cat": "UPCOMING",
+   "col": "#7ee0a0",
+   "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T20:09:16.000Z",
+   "g": {
+    "id": 300592933,
+    "genre": "Adventure",
+    "hue": 13
+   }
+  },
+  {
+   "id": 200071867,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-19T18:54:00.000Z",
+   "g": {
+    "id": 300084612,
+    "genre": "Action",
+    "hue": 12
+   }
+  },
+  {
    "id": 200434999,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1906,51 +1951,6 @@
     "id": 300536544,
     "genre": "Action",
     "hue": 144
-   }
-  },
-  {
-   "id": 200323400,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T11:00:27.000Z",
-   "g": {
-    "id": 300776582,
-    "genre": "Action",
-    "hue": 62
-   }
-  },
-  {
-   "id": 200179424,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "What are we all playing this weekend?",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-19T08:00:00.000Z",
-   "g": {
-    "id": 300290239,
-    "genre": "Action",
-    "hue": 79
-   }
-  },
-  {
-   "id": 200609016,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T00:11:02.000Z",
-   "g": {
-    "id": 300345421,
-    "genre": "Simulation",
-    "hue": 181
    }
   }
  ],
@@ -2154,16 +2154,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4356,6 +4346,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4376,6 +4376,17 @@
    "genre": "Action",
    "hue": 219,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
+  },
+  {
+   "id": 3768760,
+   "title": "007 First Light",
+   "usd": 34.99,
+   "usdNormal": 69.99,
+   "off": 50,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 213,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/header.jpg"
   },
   {
    "id": 3764200,
@@ -4433,6 +4444,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
+   "id": 4435490,
+   "title": "Call of Duty®: Modern Warfare® 4",
+   "usd": 48.99,
+   "usdNormal": 69.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
+  },
+  {
    "id": 2075800,
    "title": "STAR WARS Zero Company™",
    "usd": 34.99,
@@ -4466,15 +4488,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 5215890,
-   "title": "Run Man: Wash the Dish",
+   "id": 5209780,
+   "title": "Vinaigrette 3",
    "usd": 2.24,
    "usdNormal": 2.99,
    "off": 25,
-   "endsAt": 1798826419000,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 167,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5215890/header.jpg"
+   "hue": 121,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5209780/header.jpg"
   },
   {
    "id": 4496780,
@@ -4488,39 +4510,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4496780/header.jpg"
   },
   {
-   "id": 5289010,
-   "title": "Awaiting Orders: Machi",
-   "usd": 4.79,
-   "usdNormal": 5.99,
-   "off": 20,
-   "endsAt": 1798221605000,
-   "genre": "Action",
-   "hue": 81,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5289010/header.jpg"
-  },
-  {
-   "id": 5670480,
-   "title": "Voxel Sprite Studio",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1798221640000,
-   "genre": "Action",
-   "hue": 287,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5670480/header.jpg"
-  },
-  {
-   "id": 1203620,
-   "title": "Enshrouded",
-   "usd": 31.99,
-   "usdNormal": 39.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 33,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
-  },
-  {
    "id": 1799840,
    "title": "Queen's Domain",
    "usd": 15.99,
@@ -4532,15 +4521,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 2968500,
-   "title": "剑箫行",
-   "usd": 1.69,
-   "usdNormal": 1.99,
+   "id": 2661880,
+   "title": "T-Ghoul :: Dorobou Yameta Youkei Poppu!",
+   "usd": 8.49,
+   "usdNormal": 9.99,
    "off": 15,
-   "endsAt": 1798221620000,
+   "endsAt": 1798308026000,
    "genre": "Action",
-   "hue": 114,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2968500/header.jpg"
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2661880/header.jpg"
   },
   {
    "id": 4468700,
@@ -4663,6 +4652,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
+   "id": 4033420,
+   "title": "Chucho",
+   "usd": 1.99,
+   "usdNormal": 1.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 242,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4033420/header.jpg"
+  },
+  {
    "id": 4165890,
    "title": "Steam Frame",
    "usd": 1059,
@@ -4681,36 +4680,6 @@
    "genre": "Action",
    "hue": 71,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
-  },
-  {
-   "id": 4534500,
-   "title": "GTFOH",
-   "usd": 2,
-   "usdNormal": 2,
-   "off": 0,
-   "genre": "Action",
-   "hue": 346,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4534500/header.jpg"
-  },
-  {
-   "id": 5047000,
-   "title": "Carrot Count Sheep",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 285,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5047000/header.jpg"
-  },
-  {
-   "id": 5246700,
-   "title": "Defilade",
-   "usd": 19,
-   "usdNormal": 19,
-   "off": 0,
-   "genre": "Action",
-   "hue": 130,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
    "id": 5251550,
@@ -4741,6 +4710,16 @@
    "genre": "Action",
    "hue": 346,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5337380/header.jpg"
+  },
+  {
+   "id": 5562960,
+   "title": "Hibridya - Conteúdo adicional para o Capítulo 2",
+   "usd": 0.99,
+   "usdNormal": 0.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 249,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5562960/header.jpg"
   },
   {
    "id": 5658570,
