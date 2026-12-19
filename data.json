@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:44:57.218Z",
+ "updated": "2026-12-19T12:53:52.485Z",
  "rate": 333.18,
  "games": [
   {
@@ -868,14 +868,14 @@
    "title": "Shadow Tactics: Blades of the Shogun",
    "genre": "Strategy",
    "plat": "GameBillet",
-   "sale": 1050,
+   "sale": 950,
    "normal": 13320,
    "hue": 170,
    "rating": 4.7,
    "offers": [
     {
      "store": "GameBillet",
-     "price": 1050,
+     "price": 950,
      "url": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D"
     },
     {
@@ -1147,12 +1147,17 @@
    "id": 96246,
    "title": "Prison Architect",
    "genre": "Strategy",
-   "plat": "GreenManGaming",
-   "sale": 850,
+   "plat": "GameBillet",
+   "sale": 840,
    "normal": 9990,
    "hue": 304,
    "rating": 4.4,
    "offers": [
+    {
+     "store": "GameBillet",
+     "price": 840,
+     "url": "https://www.cheapshark.com/redirect?dealID=8iT7YayV%2BVkYbIrHIbAQpdRhg0BzDjrIzwOZ3bZQ5wQ%3D"
+    },
     {
      "store": "GreenManGaming",
      "price": 850,
@@ -1162,18 +1167,13 @@
      "store": "Fanatical",
      "price": 950,
      "url": "https://www.cheapshark.com/redirect?dealID=NXRrTzwJXdfg%2F74azYMnCzomMNd1FeKKpMmS1JBSlHE%3D"
-    },
-    {
-     "store": "Steam",
-     "price": 1000,
-     "url": "https://www.cheapshark.com/redirect?dealID=dJu%2F9ZZqaUj7w3LKkdORdn3qBkI9KiMDeXn%2FNKnXScg%3D"
     }
    ],
-   "lowest": 850,
+   "lowest": 840,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/233450/header.jpg",
    "desc": "Only the world’s most ruthless Warden can contain the world’s most ruthless inmates. Design and develop your personalized penitentiary in Prison Architect.",
    "rel": "2015-10-06",
-   "url": "https://www.cheapshark.com/redirect?dealID=vEKlqdFJ4eyWbeMoP7T%2Fusiv5SX6PVlhIITMSs1bNMQ%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=8iT7YayV%2BVkYbIrHIbAQpdRhg0BzDjrIzwOZ3bZQ5wQ%3D"
   },
   {
    "id": 180,
@@ -1435,12 +1435,17 @@
    "id": 193934,
    "title": "Alan Wake",
    "genre": "Action",
-   "plat": "Steam",
-   "sale": 500,
+   "plat": "GameBillet",
+   "sale": 400,
    "normal": 4990,
    "hue": 204,
    "rating": 4.4,
    "offers": [
+    {
+     "store": "GameBillet",
+     "price": 400,
+     "url": "https://www.cheapshark.com/redirect?dealID=1Lglhss2idRNmdqu1kRqJddplRkQD4j%2BKFLv%2BefD8YU%3D"
+    },
     {
      "store": "Steam",
      "price": 500,
@@ -1450,18 +1455,13 @@
      "store": "GreenManGaming",
      "price": 2500,
      "url": "https://www.cheapshark.com/redirect?dealID=taPszCv8NiJbxKKNqfWsA5wc4WklFykCp7yUf9DURbA%3D"
-    },
-    {
-     "store": "GameBillet",
-     "price": 2500,
-     "url": "https://www.cheapshark.com/redirect?dealID=1Lglhss2idRNmdqu1kRqJddplRkQD4j%2BKFLv%2BefD8YU%3D"
     }
    ],
    "lowest": 330,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/108710/header.jpg",
    "desc": "A Dark Presence stalks the small town of Bright Falls, pushing Alan Wake to the brink of sanity in his fight to unravel the mystery and save his love.",
    "rel": "2012-02-16",
-   "url": "https://www.cheapshark.com/redirect?dealID=xNnM2EBxJHwUuUHr7FdQxUGDVw7QGPGY1GX3ttyNrhg%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=1Lglhss2idRNmdqu1kRqJddplRkQD4j%2BKFLv%2BefD8YU%3D"
   },
   {
    "id": 203387,
@@ -1617,12 +1617,17 @@
    "id": 219615,
    "title": "Control Ultimate Edition",
    "genre": "Adventure",
-   "plat": "IndieGala",
-   "sale": 1330,
+   "plat": "GameBillet",
+   "sale": 1120,
    "normal": 13320,
    "hue": 314,
    "rating": 4.4,
    "offers": [
+    {
+     "store": "GameBillet",
+     "price": 1120,
+     "url": "https://www.cheapshark.com/redirect?dealID=OONiF331%2FY%2FJ5L0WI0QS%2F59RqU%2BK7AdIrv7UOnDvQXs%3D"
+    },
     {
      "store": "IndieGala",
      "price": 1330,
@@ -1632,18 +1637,13 @@
      "store": "Steam",
      "price": 1330,
      "url": "https://www.cheapshark.com/redirect?dealID=feQSLZIzxKb6QDHbvEx8M35I%2BUwY5gZLIxaBgqHaC6s%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 1330,
-     "url": "https://www.cheapshark.com/redirect?dealID=X80x0vyi5g383MAq0hMHuh9QQ6KPzvODtlvX6XoePUc%3D"
     }
    ],
-   "lowest": 1140,
+   "lowest": 1120,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/870780/header.jpg",
    "desc": "Winner of over 80 awards, CONTROL is a visually stunning third-person action-adventure that will keep you on the edge of your seat.",
    "rel": "2020-08-27",
-   "url": "https://www.cheapshark.com/redirect?dealID=3nwmTz2vKsMa1K9HDN1POYUQ5GdFqjhqvVh1K3D4qRM%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=OONiF331%2FY%2FJ5L0WI0QS%2F59RqU%2BK7AdIrv7UOnDvQXs%3D"
   },
   {
    "id": 429,
@@ -1728,6 +1728,66 @@
   }
  ],
  "news": [
+  {
+   "id": 200145140,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T12:16:41.000Z",
+   "g": {
+    "id": 300465831,
+    "genre": "Action",
+    "hue": 351
+   }
+  },
+  {
+   "id": 200199127,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Marathon's bold design and lore outshines even Bungie's legendary gunplay",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-19T12:00:00.000Z",
+   "g": {
+    "id": 300832419,
+    "genre": "Action",
+    "hue": 99
+   }
+  },
+  {
+   "id": 200673586,
+   "cat": "UPCOMING",
+   "col": "#7ee0a0",
+   "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-19T11:28:15.000Z",
+   "g": {
+    "id": 300536544,
+    "genre": "Action",
+    "hue": 144
+   }
+  },
+  {
+   "id": 200323400,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T11:00:27.000Z",
+   "g": {
+    "id": 300776582,
+    "genre": "Action",
+    "hue": 62
+   }
+  },
   {
    "id": 200179424,
    "cat": "NEWS",
@@ -1891,66 +1951,6 @@
     "id": 300728940,
     "genre": "Action",
     "hue": 300
-   }
-  },
-  {
-   "id": 200023551,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-18T17:11:37.000Z",
-   "g": {
-    "id": 300561920,
-    "genre": "RPG",
-    "hue": 320
-   }
-  },
-  {
-   "id": 200674932,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-18T17:01:25.000Z",
-   "g": {
-    "id": 300519658,
-    "genre": "Action",
-    "hue": 178
-   }
-  },
-  {
-   "id": 200678744,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "The Best Co-Op Games Of 2026 According To Metacritic",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-18T17:00:30.000Z",
-   "g": {
-    "id": 300408801,
-    "genre": "Action",
-    "hue": 201
-   }
-  },
-  {
-   "id": 200276146,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-18T16:40:02.000Z",
-   "g": {
-    "id": 300795353,
-    "genre": "Action",
-    "hue": 113
    }
   }
  ],
@@ -2154,6 +2154,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4346,16 +4356,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4378,15 +4378,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 266410,
-   "title": "iRacing",
-   "usd": 4.63,
-   "usdNormal": 11.59,
-   "off": 60,
+   "id": 814380,
+   "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "usd": 29.99,
+   "usdNormal": 59.99,
+   "off": 50,
    "endsAt": 1799085600000,
-   "genre": "Racing",
-   "hue": 79,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
+   "genre": "Action",
+   "hue": 150,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg"
+  },
+  {
+   "id": 2215430,
+   "title": "Ghost of Tsushima DIRECTOR'S CUT",
+   "usd": 29.99,
+   "usdNormal": 59.99,
+   "off": 50,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 152,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2215430/header.jpg"
   },
   {
    "id": 3764200,
@@ -4466,26 +4477,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4386140/header.jpg"
   },
   {
-   "id": 2288340,
-   "title": "ACE COMBAT 8: WINGS OF THEVE",
-   "usd": 48.99,
-   "usdNormal": 69.99,
+   "id": 3156770,
+   "title": "Witchfire",
+   "usd": 27.99,
+   "usdNormal": 39.99,
    "off": 30,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
-  },
-  {
-   "id": 5215890,
-   "title": "Run Man: Wash the Dish",
-   "usd": 2.24,
-   "usdNormal": 2.99,
-   "off": 25,
-   "endsAt": 1798826419000,
-   "genre": "Action",
-   "hue": 167,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5215890/header.jpg"
+   "hue": 165,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
   },
   {
    "id": 2406770,
@@ -4497,6 +4497,17 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
+  },
+  {
+   "id": 5215890,
+   "title": "Run Man: Wash the Dish",
+   "usd": 2.24,
+   "usdNormal": 2.99,
+   "off": 25,
+   "endsAt": 1798826419000,
+   "genre": "Action",
+   "hue": 167,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5215890/header.jpg"
   },
   {
    "id": 4293020,
@@ -4554,15 +4565,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5305270/header.jpg"
   },
   {
-   "id": 5341900,
-   "title": "Click Army",
-   "usd": 3.19,
-   "usdNormal": 3.99,
+   "id": 1799840,
+   "title": "Queen's Domain",
+   "usd": 15.99,
+   "usdNormal": 19.99,
    "off": 20,
-   "endsAt": 1798826443000,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 213,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5341900/header.jpg"
+   "hue": 166,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
+  },
+  {
+   "id": 2968500,
+   "title": "剑箫行",
+   "usd": 1.69,
+   "usdNormal": 1.99,
+   "off": 15,
+   "endsAt": 1798221620000,
+   "genre": "Action",
+   "hue": 114,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2968500/header.jpg"
   },
   {
    "id": 4468700,
@@ -4574,17 +4596,6 @@
    "genre": "Action",
    "hue": 271,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4468700/header.jpg"
-  },
-  {
-   "id": 4845370,
-   "title": "STICKBIT",
-   "usd": 6.79,
-   "usdNormal": 7.99,
-   "off": 15,
-   "endsAt": 1798221613000,
-   "genre": "Action",
-   "hue": 101,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4845370/header.jpg"
   },
   {
    "id": 5061380,
@@ -4609,6 +4620,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5163240/header.jpg"
   },
   {
+   "id": 5427820,
+   "title": "Cargo Boats",
+   "usd": 8.99,
+   "usdNormal": 9.99,
+   "off": 10,
+   "endsAt": 1798221601000,
+   "genre": "Action",
+   "hue": 119,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5427820/header.jpg"
+  },
+  {
    "id": 5607410,
    "title": "CRACK TOSS!™",
    "usd": 2.69,
@@ -4618,16 +4640,6 @@
    "genre": "Action",
    "hue": 266,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5607410/header.jpg"
-  },
-  {
-   "id": 1202520,
-   "title": "Fallout 1st",
-   "usd": 12.99,
-   "usdNormal": 12.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 269,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202520/header.jpg"
   },
   {
    "id": 1675200,
@@ -4680,14 +4692,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5047000/header.jpg"
   },
   {
-   "id": 5220810,
-   "title": "Beatspan",
-   "usd": 19.99,
-   "usdNormal": 19.99,
+   "id": 5246700,
+   "title": "Defilade",
+   "usd": 19,
+   "usdNormal": 19,
    "off": 0,
    "genre": "Action",
-   "hue": 40,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5220810/header.jpg"
+   "hue": 130,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
    "id": 5251550,
@@ -4698,6 +4710,16 @@
    "genre": "Action",
    "hue": 113,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5251550/header.jpg"
+  },
+  {
+   "id": 5337860,
+   "title": "NO HALLUCINATION",
+   "usd": 5.99,
+   "usdNormal": 5.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 354,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5337860/header.jpg"
   },
   {
    "id": 5478000,
@@ -4720,6 +4742,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5506540/header.jpg"
   },
   {
+   "id": 5577230,
+   "title": "The Long Way",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 10,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5577230/header.jpg"
+  },
+  {
    "id": 5658570,
    "title": "Mandem Wars",
    "usd": 4.99,
@@ -4728,26 +4760,6 @@
    "genre": "Action",
    "hue": 313,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5658570/header.jpg"
-  },
-  {
-   "id": 5662890,
-   "title": "Last Seed",
-   "usd": 10.99,
-   "usdNormal": 10.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 99,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5662890/header.jpg"
-  },
-  {
-   "id": 5678720,
-   "title": "魔境王",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 52,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5678720/header.jpg"
   }
  ]
 }
