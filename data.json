@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T21:40:33.559Z",
- "rate": 333.18,
+ "updated": "2026-12-20T01:01:02.981Z",
+ "rate": 333.16,
  "games": [
   {
    "id": 100327926,
@@ -1729,6 +1729,81 @@
  ],
  "news": [
   {
+   "id": 200533332,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-20T00:19:38.000Z",
+   "g": {
+    "id": 300295501,
+    "genre": "Action",
+    "hue": 301
+   }
+  },
+  {
+   "id": 200272228,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-19T22:55:00.000Z",
+   "g": {
+    "id": 300279557,
+    "genre": "Action",
+    "hue": 197
+   }
+  },
+  {
+   "id": 200339005,
+   "cat": "UPCOMING",
+   "col": "#7ee0a0",
+   "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T22:50:57.000Z",
+   "g": {
+    "id": 300833623,
+    "genre": "Action",
+    "hue": 223
+   }
+  },
+  {
+   "id": 200870469,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T22:41:42.000Z",
+   "g": {
+    "id": 300625322,
+    "genre": "Action",
+    "hue": 2
+   }
+  },
+  {
+   "id": 200069814,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T22:41:17.000Z",
+   "g": {
+    "id": 300402880,
+    "genre": "Adventure",
+    "hue": 40
+   }
+  },
+  {
    "id": 200876244,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1804,21 +1879,6 @@
    }
   },
   {
-   "id": 200575700,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T18:00:00.000Z",
-   "g": {
-    "id": 300033744,
-    "genre": "Horror",
-    "hue": 264
-   }
-  },
-  {
    "id": 200344381,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1831,6 +1891,21 @@
     "id": 300754480,
     "genre": "Action",
     "hue": 280
+   }
+  },
+  {
+   "id": 200575700,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T18:00:00.000Z",
+   "g": {
+    "id": 300033744,
+    "genre": "Horror",
+    "hue": 264
    }
   },
   {
@@ -1876,81 +1951,6 @@
     "id": 300677573,
     "genre": "Action",
     "hue": 53
-   }
-  },
-  {
-   "id": 200371481,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "My Christmas list of dream MMOs that'll probably never happen",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T16:00:00.000Z",
-   "g": {
-    "id": 300840109,
-    "genre": "Action",
-    "hue": 229
-   }
-  },
-  {
-   "id": 200454109,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T13:52:23.000Z",
-   "g": {
-    "id": 300415381,
-    "genre": "Action",
-    "hue": 301
-   }
-  },
-  {
-   "id": 200145140,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T12:16:41.000Z",
-   "g": {
-    "id": 300465831,
-    "genre": "Action",
-    "hue": 351
-   }
-  },
-  {
-   "id": 200199127,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Marathon's bold design and lore outshines even Bungie's legendary gunplay",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-19T12:00:00.000Z",
-   "g": {
-    "id": 300832419,
-    "genre": "Action",
-    "hue": 99
-   }
-  },
-  {
-   "id": 200673586,
-   "cat": "UPCOMING",
-   "col": "#7ee0a0",
-   "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-19T11:28:15.000Z",
-   "g": {
-    "id": 300536544,
-    "genre": "Action",
-    "hue": 144
    }
   }
  ],
@@ -2154,6 +2154,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4346,16 +4356,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4400,26 +4400,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 5657800,
-   "title": "FateTrigger",
-   "usd": 1.8,
-   "usdNormal": 3,
+   "id": 5692010,
+   "title": "Fantasy Abyss 2",
+   "usd": 26.4,
+   "usdNormal": 44,
    "off": 40,
-   "endsAt": 1798826438000,
+   "endsAt": 1798912849000,
    "genre": "Action",
-   "hue": 60,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5657800/header.jpg"
-  },
-  {
-   "id": 5671300,
-   "title": "Meme City Mayhem",
-   "usd": 0.59,
-   "usdNormal": 0.99,
-   "off": 40,
-   "endsAt": 1798912820000,
-   "genre": "Simulation",
-   "hue": 104,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5671300/header.jpg"
+   "hue": 0,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5692010/header.jpg"
   },
   {
    "id": 1086940,
@@ -4455,15 +4444,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
-   "id": 2075800,
-   "title": "STAR WARS Zero Company™",
-   "usd": 34.99,
-   "usdNormal": 49.99,
+   "id": 5387270,
+   "title": "Pirates' Spat",
+   "usd": 4.19,
+   "usdNormal": 5.99,
+   "off": 30,
+   "endsAt": 1798567209000,
+   "genre": "Action",
+   "hue": 139,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5387270/header.jpg"
+  },
+  {
+   "id": 2288340,
+   "title": "ACE COMBAT 8: WINGS OF THEVE",
+   "usd": 48.99,
+   "usdNormal": 69.99,
    "off": 30,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 286,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2075800/header.jpg"
+   "hue": 318,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
    "id": 3156770,
@@ -4499,15 +4499,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5209780/header.jpg"
   },
   {
-   "id": 4496780,
-   "title": "Ling Player",
-   "usd": 2.39,
-   "usdNormal": 2.99,
+   "id": 5630840,
+   "title": "Don't Forget Your Belongings",
+   "usd": 1.59,
+   "usdNormal": 1.99,
    "off": 20,
-   "endsAt": 1798826450000,
+   "endsAt": 1798308016000,
    "genre": "Action",
-   "hue": 3,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4496780/header.jpg"
+   "hue": 106,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5630840/header.jpg"
+  },
+  {
+   "id": 5656080,
+   "title": "Salvage Wars",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1798308034000,
+   "genre": "Action",
+   "hue": 276,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5656080/header.jpg"
+  },
+  {
+   "id": 5686440,
+   "title": "MischKartell",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1798912820000,
+   "genre": "Racing",
+   "hue": 201,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5686440/header.jpg"
   },
   {
    "id": 1799840,
@@ -4532,17 +4554,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2661880/header.jpg"
   },
   {
-   "id": 4468700,
-   "title": "Basecoat: Mini Painting Studio",
-   "usd": 29.74,
-   "usdNormal": 34.99,
-   "off": 15,
-   "endsAt": 1798826401000,
-   "genre": "Action",
-   "hue": 271,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4468700/header.jpg"
-  },
-  {
    "id": 5658460,
    "title": "Not Sunk Yet!",
    "usd": 8.49,
@@ -4565,17 +4576,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5767180/header.jpg"
   },
   {
-   "id": 5061380,
-   "title": "New Dawn Protocol",
-   "usd": 26.99,
-   "usdNormal": 29.99,
-   "off": 10,
-   "endsAt": 1798826454000,
-   "genre": "Action",
-   "hue": 28,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5061380/header.jpg"
-  },
-  {
    "id": 5125370,
    "title": "Doodle Academy",
    "usd": 5.39,
@@ -4587,17 +4587,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5125370/header.jpg"
   },
   {
-   "id": 5427820,
-   "title": "Cargo Boats",
-   "usd": 8.99,
-   "usdNormal": 9.99,
-   "off": 10,
-   "endsAt": 1798221601000,
-   "genre": "Action",
-   "hue": 119,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5427820/header.jpg"
-  },
-  {
    "id": 5454370,
    "title": "Rubblebound",
    "usd": 4.49,
@@ -4607,17 +4596,6 @@
    "genre": "Action",
    "hue": 42,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5454370/header.jpg"
-  },
-  {
-   "id": 5607410,
-   "title": "CRACK TOSS!™",
-   "usd": 2.69,
-   "usdNormal": 2.99,
-   "off": 10,
-   "endsAt": 1798826427000,
-   "genre": "Action",
-   "hue": 266,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5607410/header.jpg"
   },
   {
    "id": 5636340,
@@ -4662,6 +4640,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4033420/header.jpg"
   },
   {
+   "id": 4055330,
+   "title": "Brain Candy",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 211,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4055330/header.jpg"
+  },
+  {
    "id": 4165890,
    "title": "Steam Frame",
    "usd": 1059,
@@ -4682,14 +4670,44 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 5251550,
-   "title": "Dwarf Forge",
-   "usd": 4.99,
-   "usdNormal": 4.99,
+   "id": 4201310,
+   "title": "Rudravati: Curse of Bhankilla",
+   "usd": 6.99,
+   "usdNormal": 6.99,
    "off": 0,
    "genre": "Action",
-   "hue": 113,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5251550/header.jpg"
+   "hue": 139,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4201310/header.jpg"
+  },
+  {
+   "id": 4970180,
+   "title": "HeroNet",
+   "usd": 7.99,
+   "usdNormal": 7.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 3,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4970180/header.jpg"
+  },
+  {
+   "id": 5071850,
+   "title": "Tavern Game Night",
+   "usd": 7.99,
+   "usdNormal": 7.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 66,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5071850/header.jpg"
+  },
+  {
+   "id": 5077170,
+   "title": "Goblin Dodge",
+   "usd": 1.99,
+   "usdNormal": 1.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 110,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5077170/header.jpg"
   },
   {
    "id": 5260470,
@@ -4712,6 +4730,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5337380/header.jpg"
   },
   {
+   "id": 5394630,
+   "title": "Destiny Hinges: A Spring-Time Fever-Dream Unwound. As Hope is Obfuscated, and Meaning is Satirized, Tragedy is Transformed Into a Burst of.",
+   "usd": 5.55,
+   "usdNormal": 5.55,
+   "off": 0,
+   "genre": "Action",
+   "hue": 296,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5394630/header.jpg"
+  },
+  {
    "id": 5562960,
    "title": "Hibridya - Conteúdo adicional para o Capítulo 2",
    "usd": 0.99,
@@ -4720,16 +4748,6 @@
    "genre": "Action",
    "hue": 249,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5562960/header.jpg"
-  },
-  {
-   "id": 5658570,
-   "title": "Mandem Wars",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 313,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5658570/header.jpg"
   }
  ]
 }
