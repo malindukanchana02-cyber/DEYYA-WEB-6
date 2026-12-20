@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:55:45.546Z",
+ "updated": "2026-12-20T21:55:17.160Z",
  "rate": 333.16,
  "games": [
   {
@@ -68,7 +68,7 @@
    "sale": 4180,
    "normal": 12650,
    "hue": 140,
-   "rating": 3.45,
+   "rating": 3.5,
    "offers": [
     {
      "store": "Steam",
@@ -303,14 +303,14 @@
    "title": "Rhell: Warped Worlds and Troubled Times",
    "genre": "RPG",
    "plat": "GameBillet",
-   "sale": 2290,
+   "sale": 2340,
    "normal": 11650,
    "hue": 359,
    "rating": 4.7,
    "offers": [
     {
      "store": "GameBillet",
-     "price": 2290,
+     "price": 2340,
      "url": "https://www.cheapshark.com/redirect?dealID=k5V1Nl7PI4yQqr1rUUKWD2xM3bh3Sr24j2HHo%2BXsQPw%3D"
     },
     {
@@ -447,6 +447,38 @@
    "desc": "Create, discover, and download new player-created maps, scenarios, interfaces, and more!",
    "rel": "2010-09-21",
    "url": "https://www.cheapshark.com/redirect?dealID=SGRhfWxOc7YoCvRw4DGIk%2F5CkMJePGm9uhnbY8lh7rg%3D"
+  },
+  {
+   "id": 146786,
+   "title": "Bulb Boy",
+   "genre": "Horror",
+   "plat": "Steam",
+   "sale": 300,
+   "normal": 3000,
+   "hue": 197,
+   "rating": 4.45,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 300,
+     "url": "https://www.cheapshark.com/redirect?dealID=LPczpAHwTLjRLu1Ra1OOPHZXhyZwArQtkODNCvrt4Q8%3D"
+    },
+    {
+     "store": "GameBillet",
+     "price": 2520,
+     "url": "https://www.cheapshark.com/redirect?dealID=tkusUiWS4bYhqf9r111g4rrrM15Msv%2FUrZ6yYb1avKI%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 2950,
+     "url": "https://www.cheapshark.com/redirect?dealID=OqoaH402Qn8hoMlYD6rEDx8yrL7yDFUGOzw12unC4Lw%3D"
+    }
+   ],
+   "lowest": 240,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/390290/header.jpg",
+   "desc": "One gloomy night, Bulb Boy wakes suddenly from a frightening nightmare to discover that evil has overshadowed the Bulbhouse. His family has disappeared and there are horrid monsters lurking in the shadows. Gather the...",
+   "rel": "2015-10-29",
+   "url": "https://www.cheapshark.com/redirect?dealID=LPczpAHwTLjRLu1Ra1OOPHZXhyZwArQtkODNCvrt4Q8%3D"
   },
   {
    "id": 36,
@@ -1698,49 +1730,67 @@
    "desc": "A conspiracy is welling deep within the stone walls of an ancient castle.The keep’s master is leading its denizens to construct a revolutionary new device made to move the world forward onto a new path of evolution.",
    "rel": "2016-10-31",
    "url": "https://www.cheapshark.com/redirect?dealID=3FFfnBUmi2PARfcIDAWMtXQ4YusXHZ0OB7CV04d4wgc%3D"
-  },
-  {
-   "id": 102642,
-   "title": "Grim Dawn",
-   "genre": "RPG",
-   "plat": "Steam",
-   "sale": 830,
-   "normal": 8330,
-   "hue": 29,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 830,
-     "url": "https://www.cheapshark.com/redirect?dealID=%2BvURJX%2FPIgxP3pVDtO5AtytvWi9HKRVwZqUrjlL00IQ%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 8330,
-     "url": "https://www.cheapshark.com/redirect?dealID=tOm5DCetGb4VgWO9DkBubgnLZajB9LPS9hOuFHWCq9k%3D"
-    }
-   ],
-   "lowest": 830,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/219990/header.jpg",
-   "desc": "Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting...",
-   "rel": "2016-02-25",
-   "url": "https://www.cheapshark.com/redirect?dealID=%2BvURJX%2FPIgxP3pVDtO5AtytvWi9HKRVwZqUrjlL00IQ%3D"
   }
  ],
  "news": [
   {
-   "id": 200438564,
-   "cat": "REVIEW",
-   "col": "#b58aff",
-   "title": "The Witcher review (2007)",
+   "id": 200080853,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-20T21:27:12.000Z",
+   "g": {
+    "id": 300523763,
+    "genre": "Action",
+    "hue": 323
+   }
+  },
+  {
+   "id": 200701816,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-20T20:41:10.000Z",
+   "g": {
+    "id": 300643393,
+    "genre": "Action",
+    "hue": 73
+   }
+  },
+  {
+   "id": 200294844,
+   "cat": "UPCOMING",
+   "col": "#7ee0a0",
+   "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-20T19:59:36.000Z",
+   "g": {
+    "id": 300814902,
+    "genre": "Action",
+    "hue": 222
+   }
+  },
+  {
+   "id": 200839721,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
    "sum": "",
    "nolink": true,
    "src": "PC Gamer",
    "date": "2026-12-20T18:00:00.000Z",
    "g": {
-    "id": 300140553,
-    "genre": "Action",
-    "hue": 153
+    "id": 300083452,
+    "genre": "Horror",
+    "hue": 292
    }
   },
   {
@@ -1759,6 +1809,21 @@
    }
   },
   {
+   "id": 200438564,
+   "cat": "REVIEW",
+   "col": "#b58aff",
+   "title": "The Witcher review (2007)",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-20T18:00:00.000Z",
+   "g": {
+    "id": 300140553,
+    "genre": "Action",
+    "hue": 153
+   }
+  },
+  {
    "id": 200726199,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1771,21 +1836,6 @@
     "id": 300064307,
     "genre": "Action",
     "hue": 227
-   }
-  },
-  {
-   "id": 200839721,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T18:00:00.000Z",
-   "g": {
-    "id": 300083452,
-    "genre": "Horror",
-    "hue": 292
    }
   },
   {
@@ -1906,51 +1956,6 @@
     "id": 300295501,
     "genre": "Action",
     "hue": 301
-   }
-  },
-  {
-   "id": 200272228,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-19T22:55:00.000Z",
-   "g": {
-    "id": 300279557,
-    "genre": "Action",
-    "hue": 197
-   }
-  },
-  {
-   "id": 200339005,
-   "cat": "UPCOMING",
-   "col": "#7ee0a0",
-   "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T22:50:57.000Z",
-   "g": {
-    "id": 300833623,
-    "genre": "Action",
-    "hue": 223
-   }
-  },
-  {
-   "id": 200870469,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T22:41:42.000Z",
-   "g": {
-    "id": 300625322,
-    "genre": "Action",
-    "hue": 2
    }
   }
  ],
@@ -2154,6 +2159,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4346,16 +4361,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4378,17 +4383,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 3768760,
-   "title": "007 First Light",
-   "usd": 34.99,
-   "usdNormal": 69.99,
-   "off": 50,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 213,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/header.jpg"
-  },
-  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4400,37 +4394,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 4138540,
-   "title": "Stuck in a Trench",
-   "usd": 5.99,
-   "usdNormal": 9.99,
-   "off": 40,
-   "endsAt": 1798308010000,
-   "genre": "Action",
-   "hue": 250,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4138540/header.jpg"
-  },
-  {
-   "id": 4630030,
-   "title": "PieceMonsters",
-   "usd": 2.99,
-   "usdNormal": 4.99,
-   "off": 40,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 7,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4630030/header.jpg"
-  },
-  {
-   "id": 4658470,
-   "title": "Goldfish Simulator",
+   "id": 5199430,
+   "title": "PLOW",
    "usd": 1.19,
    "usdNormal": 1.99,
    "off": 40,
-   "endsAt": 1798912808000,
-   "genre": "Simulation",
-   "hue": 4,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4658470/header.jpg"
+   "endsAt": 1798999259000,
+   "genre": "Action",
+   "hue": 52,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5199430/header.jpg"
   },
   {
    "id": 5267460,
@@ -4442,6 +4414,17 @@
    "genre": "Action",
    "hue": 174,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5267460/header.jpg"
+  },
+  {
+   "id": 5518300,
+   "title": "Bladestone: A Tale of Sword & Sorcery",
+   "usd": 7.79,
+   "usdNormal": 12.99,
+   "off": 40,
+   "endsAt": 1798394404000,
+   "genre": "Action",
+   "hue": 289,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5518300/header.jpg"
   },
   {
    "id": 1086940,
@@ -4464,17 +4447,6 @@
    "genre": "Action",
    "hue": 178,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
-  },
-  {
-   "id": 4435490,
-   "title": "Call of Duty®: Modern Warfare® 4",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
    "id": 2288340,
@@ -4519,6 +4491,17 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
+  },
+  {
+   "id": 4090280,
+   "title": "Feral Prince",
+   "usd": 10.39,
+   "usdNormal": 12.99,
+   "off": 20,
+   "endsAt": 1798999217000,
+   "genre": "Action",
+   "hue": 27,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4090280/header.jpg"
   },
   {
    "id": 5057770,
@@ -4598,37 +4581,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5677900/header.jpg"
   },
   {
-   "id": 5686440,
-   "title": "MischKartell",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1798912820000,
-   "genre": "Racing",
-   "hue": 201,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5686440/header.jpg"
-  },
-  {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "usd": 15.99,
-   "usdNormal": 19.99,
+   "id": 1203620,
+   "title": "Enshrouded",
+   "usd": 31.99,
+   "usdNormal": 39.99,
    "off": 20,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
   },
   {
-   "id": 5666520,
-   "title": "StarBurst Incremental",
-   "usd": 7.64,
+   "id": 5335510,
+   "title": "Moon Sweepers",
+   "usd": 7.19,
    "usdNormal": 8.99,
-   "off": 15,
-   "endsAt": 1798308037000,
+   "off": 20,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 144,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5666520/header.jpg"
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
    "id": 5673600,
@@ -4718,6 +4690,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
+   "id": 3778460,
+   "title": "Bastion Chess",
+   "usd": 2.99,
+   "usdNormal": 2.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 32,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3778460/header.jpg"
+  },
+  {
+   "id": 4165870,
+   "title": "Steam Controller",
+   "usd": 99,
+   "usdNormal": 99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 100,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
+  },
+  {
    "id": 4165890,
    "title": "Steam Frame",
    "usd": 1059,
@@ -4738,24 +4730,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 4652050,
-   "title": "Gunshot Arcade",
-   "usd": 4.99,
-   "usdNormal": 4.99,
+   "id": 4782600,
+   "title": "Grindbound",
+   "usd": 1.99,
+   "usdNormal": 1.99,
    "off": 0,
    "genre": "Action",
-   "hue": 30,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4652050/header.jpg"
+   "hue": 290,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4782600/header.jpg"
   },
   {
-   "id": 5071850,
-   "title": "Tavern Game Night",
-   "usd": 7.99,
-   "usdNormal": 7.99,
+   "id": 5393340,
+   "title": "Pack Goblin",
+   "usd": 3.99,
+   "usdNormal": 3.99,
    "off": 0,
    "genre": "Action",
-   "hue": 66,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5071850/header.jpg"
+   "hue": 318,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5393340/header.jpg"
   },
   {
    "id": 5404700,
