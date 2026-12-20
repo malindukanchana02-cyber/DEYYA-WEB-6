@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:48:50.870Z",
+ "updated": "2026-12-20T06:58:46.593Z",
  "rate": 333.16,
  "games": [
   {
@@ -1879,21 +1879,6 @@
    }
   },
   {
-   "id": 200575700,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T18:00:00.000Z",
-   "g": {
-    "id": 300033744,
-    "genre": "Horror",
-    "hue": 264
-   }
-  },
-  {
    "id": 200344381,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1906,6 +1891,21 @@
     "id": 300754480,
     "genre": "Action",
     "hue": 280
+   }
+  },
+  {
+   "id": 200575700,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T18:00:00.000Z",
+   "g": {
+    "id": 300033744,
+    "genre": "Horror",
+    "hue": 264
    }
   },
   {
@@ -2154,16 +2154,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4356,6 +4346,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4442,17 +4442,6 @@
    "genre": "Action",
    "hue": 178,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
-  },
-  {
-   "id": 4435490,
-   "title": "Call of Duty®: Modern Warfare® 4",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
    "id": 5387270,
@@ -4609,17 +4598,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5125370/header.jpg"
   },
   {
-   "id": 5636340,
-   "title": "Life Ruckus",
-   "usd": 3.59,
-   "usdNormal": 3.99,
-   "off": 10,
-   "endsAt": 1798912843000,
-   "genre": "Action",
-   "hue": 21,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5636340/header.jpg"
-  },
-  {
    "id": 5670490,
    "title": "The Battle of Santa Claus",
    "usd": 13.49,
@@ -4691,6 +4669,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4201310/header.jpg"
   },
   {
+   "id": 4652050,
+   "title": "Gunshot Arcade",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 30,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4652050/header.jpg"
+  },
+  {
    "id": 4970180,
    "title": "HeroNet",
    "usd": 7.99,
@@ -4719,6 +4707,16 @@
    "genre": "Action",
    "hue": 110,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5077170/header.jpg"
+  },
+  {
+   "id": 5246700,
+   "title": "Defilade",
+   "usd": 19,
+   "usdNormal": 19,
+   "off": 0,
+   "genre": "Action",
+   "hue": 130,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
    "id": 5260470,
