@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:58:46.593Z",
+ "updated": "2026-12-20T09:43:15.616Z",
  "rate": 333.16,
  "games": [
   {
@@ -303,14 +303,14 @@
    "title": "Rhell: Warped Worlds and Troubled Times",
    "genre": "RPG",
    "plat": "GameBillet",
-   "sale": 2340,
+   "sale": 2290,
    "normal": 11650,
    "hue": 359,
    "rating": 4.7,
    "offers": [
     {
      "store": "GameBillet",
-     "price": 2340,
+     "price": 2290,
      "url": "https://www.cheapshark.com/redirect?dealID=k5V1Nl7PI4yQqr1rUUKWD2xM3bh3Sr24j2HHo%2BXsQPw%3D"
     },
     {
@@ -1864,21 +1864,6 @@
    }
   },
   {
-   "id": 200231313,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T18:00:00.000Z",
-   "g": {
-    "id": 300266793,
-    "genre": "Action",
-    "hue": 33
-   }
-  },
-  {
    "id": 200344381,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1906,6 +1891,21 @@
     "id": 300033744,
     "genre": "Horror",
     "hue": 264
+   }
+  },
+  {
+   "id": 200231313,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T18:00:00.000Z",
+   "g": {
+    "id": 300266793,
+    "genre": "Action",
+    "hue": 33
    }
   },
   {
@@ -2154,6 +2154,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4346,16 +4356,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4376,6 +4376,17 @@
    "genre": "Action",
    "hue": 219,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
+  },
+  {
+   "id": 3768760,
+   "title": "007 First Light",
+   "usd": 34.99,
+   "usdNormal": 69.99,
+   "off": 50,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 213,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/header.jpg"
   },
   {
    "id": 3764200,
@@ -4411,15 +4422,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4630030/header.jpg"
   },
   {
-   "id": 5692010,
-   "title": "Fantasy Abyss 2",
-   "usd": 26.4,
-   "usdNormal": 44,
+   "id": 5530250,
+   "title": "Ho Ho Hang On!",
+   "usd": 1.19,
+   "usdNormal": 1.99,
    "off": 40,
-   "endsAt": 1798912849000,
+   "endsAt": 1798912834000,
    "genre": "Action",
-   "hue": 0,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5692010/header.jpg"
+   "hue": 20,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5530250/header.jpg"
   },
   {
    "id": 1086940,
@@ -4442,6 +4453,17 @@
    "genre": "Action",
    "hue": 178,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
+  },
+  {
+   "id": 4435490,
+   "title": "Call of Duty®: Modern Warfare® 4",
+   "usd": 48.99,
+   "usdNormal": 69.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
    "id": 5387270,
@@ -4499,6 +4521,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5209780/header.jpg"
   },
   {
+   "id": 5482030,
+   "title": "Everlamp",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1798912823000,
+   "genre": "Action",
+   "hue": 286,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5482030/header.jpg"
+  },
+  {
    "id": 5630840,
    "title": "Don't Forget Your Belongings",
    "usd": 1.59,
@@ -4530,17 +4563,6 @@
    "genre": "Action",
    "hue": 166,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
-  },
-  {
-   "id": 5335510,
-   "title": "Moon Sweepers",
-   "usd": 7.19,
-   "usdNormal": 8.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 281,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
    "id": 1375140,
@@ -4587,17 +4609,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5767180/header.jpg"
   },
   {
-   "id": 5125370,
-   "title": "Doodle Academy",
-   "usd": 5.39,
-   "usdNormal": 5.99,
-   "off": 10,
-   "endsAt": 1798912858000,
-   "genre": "Action",
-   "hue": 221,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5125370/header.jpg"
-  },
-  {
    "id": 5670490,
    "title": "The Battle of Santa Claus",
    "usd": 13.49,
@@ -4607,6 +4618,28 @@
    "genre": "Action",
    "hue": 3,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5670490/header.jpg"
+  },
+  {
+   "id": 5672410,
+   "title": "Plug the strip",
+   "usd": 1.79,
+   "usdNormal": 1.99,
+   "off": 10,
+   "endsAt": 1798394413000,
+   "genre": "Action",
+   "hue": 231,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5672410/header.jpg"
+  },
+  {
+   "id": 5687000,
+   "title": "Folding to you",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1798308053000,
+   "genre": "Action",
+   "hue": 257,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5687000/header.jpg"
   },
   {
    "id": 1675200,
@@ -4707,26 +4740,6 @@
    "genre": "Action",
    "hue": 110,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5077170/header.jpg"
-  },
-  {
-   "id": 5246700,
-   "title": "Defilade",
-   "usd": 19,
-   "usdNormal": 19,
-   "off": 0,
-   "genre": "Action",
-   "hue": 130,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
-  },
-  {
-   "id": 5260470,
-   "title": "Astral Core",
-   "usd": 6.99,
-   "usdNormal": 6.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 92,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5260470/header.jpg"
   },
   {
    "id": 5337380,
