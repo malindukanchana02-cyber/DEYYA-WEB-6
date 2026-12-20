@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:01:02.981Z",
+ "updated": "2026-12-20T03:48:50.870Z",
  "rate": 333.16,
  "games": [
   {
@@ -643,7 +643,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 830,
-   "normal": 16660,
+   "normal": 16650,
    "hue": 336,
    "rating": 3.55,
    "offers": [
@@ -1213,7 +1213,7 @@
    "genre": "Action",
    "plat": "GameBillet",
    "sale": 1370,
-   "normal": 16660,
+   "normal": 16650,
    "hue": 292,
    "rating": 4.25,
    "offers": [
@@ -1410,7 +1410,7 @@
    "genre": "RPG",
    "plat": "GOG",
    "sale": 6660,
-   "normal": 16660,
+   "normal": 16650,
    "hue": 255,
    "rating": 4.8,
    "offers": [
@@ -1528,7 +1528,7 @@
    "genre": "Simulation",
    "plat": "Epic Games Store",
    "sale": 2500,
-   "normal": 16660,
+   "normal": 16650,
    "hue": 214,
    "rating": 3.9,
    "offers": [
@@ -1879,21 +1879,6 @@
    }
   },
   {
-   "id": 200344381,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-19T18:00:00.000Z",
-   "g": {
-    "id": 300754480,
-    "genre": "Action",
-    "hue": 280
-   }
-  },
-  {
    "id": 200575700,
    "cat": "GUIDE",
    "col": "#ffb347",
@@ -1906,6 +1891,21 @@
     "id": 300033744,
     "genre": "Horror",
     "hue": 264
+   }
+  },
+  {
+   "id": 200344381,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-19T18:00:00.000Z",
+   "g": {
+    "id": 300754480,
+    "genre": "Action",
+    "hue": 280
    }
   },
   {
@@ -4378,17 +4378,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 3768760,
-   "title": "007 First Light",
-   "usd": 34.99,
-   "usdNormal": 69.99,
-   "off": 50,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 213,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/header.jpg"
-  },
-  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4398,6 +4387,28 @@
    "genre": "Action",
    "hue": 246,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
+  },
+  {
+   "id": 4138540,
+   "title": "Stuck in a Trench",
+   "usd": 5.99,
+   "usdNormal": 9.99,
+   "off": 40,
+   "endsAt": 1798308010000,
+   "genre": "Action",
+   "hue": 250,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4138540/header.jpg"
+  },
+  {
+   "id": 4630030,
+   "title": "PieceMonsters",
+   "usd": 2.99,
+   "usdNormal": 4.99,
+   "off": 40,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 7,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4630030/header.jpg"
   },
   {
    "id": 5692010,
@@ -4521,17 +4532,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5656080/header.jpg"
   },
   {
-   "id": 5686440,
-   "title": "MischKartell",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1798912820000,
-   "genre": "Racing",
-   "hue": 201,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5686440/header.jpg"
-  },
-  {
    "id": 1799840,
    "title": "Queen's Domain",
    "usd": 15.99,
@@ -4543,15 +4543,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 2661880,
-   "title": "T-Ghoul :: Dorobou Yameta Youkei Poppu!",
-   "usd": 8.49,
-   "usdNormal": 9.99,
-   "off": 15,
-   "endsAt": 1798308026000,
+   "id": 5335510,
+   "title": "Moon Sweepers",
+   "usd": 7.19,
+   "usdNormal": 8.99,
+   "off": 20,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2661880/header.jpg"
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
+  },
+  {
+   "id": 1375140,
+   "title": "The BridgeMancer",
+   "usd": 6.79,
+   "usdNormal": 7.99,
+   "off": 15,
+   "endsAt": 1798912843000,
+   "genre": "Action",
+   "hue": 118,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1375140/header.jpg"
   },
   {
    "id": 5658460,
@@ -4563,6 +4574,17 @@
    "genre": "Action",
    "hue": 109,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5658460/header.jpg"
+  },
+  {
+   "id": 5666520,
+   "title": "StarBurst Incremental",
+   "usd": 7.64,
+   "usdNormal": 8.99,
+   "off": 15,
+   "endsAt": 1798308037000,
+   "genre": "Action",
+   "hue": 144,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5666520/header.jpg"
   },
   {
    "id": 5767180,
@@ -4585,17 +4607,6 @@
    "genre": "Action",
    "hue": 221,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5125370/header.jpg"
-  },
-  {
-   "id": 5454370,
-   "title": "Rubblebound",
-   "usd": 4.49,
-   "usdNormal": 4.99,
-   "off": 10,
-   "endsAt": 1798308013000,
-   "genre": "Action",
-   "hue": 42,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5454370/header.jpg"
   },
   {
    "id": 5636340,
