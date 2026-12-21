@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:36:25.884Z",
+ "updated": "2026-12-21T04:01:37.626Z",
  "rate": 332.99,
  "games": [
   {
@@ -1809,18 +1809,18 @@
    }
   },
   {
-   "id": 200615658,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "What's your top videogame track of 2026?",
+   "id": 200438564,
+   "cat": "REVIEW",
+   "col": "#b58aff",
+   "title": "The Witcher review (2007)",
    "sum": "",
    "nolink": true,
    "src": "PC Gamer",
    "date": "2026-12-20T18:00:00.000Z",
    "g": {
-    "id": 300730884,
+    "id": 300140553,
     "genre": "Action",
-    "hue": 84
+    "hue": 153
    }
   },
   {
@@ -1839,6 +1839,21 @@
    }
   },
   {
+   "id": 200615658,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "What's your top videogame track of 2026?",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-20T18:00:00.000Z",
+   "g": {
+    "id": 300730884,
+    "genre": "Action",
+    "hue": 84
+   }
+  },
+  {
    "id": 200839721,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1851,21 +1866,6 @@
     "id": 300083452,
     "genre": "Horror",
     "hue": 292
-   }
-  },
-  {
-   "id": 200438564,
-   "cat": "REVIEW",
-   "col": "#b58aff",
-   "title": "The Witcher review (2007)",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T18:00:00.000Z",
-   "g": {
-    "id": 300140553,
-    "genre": "Action",
-    "hue": 153
    }
   },
   {
@@ -2159,6 +2159,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4351,16 +4361,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4438,6 +4438,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5579140/header.jpg"
   },
   {
+   "id": 5659050,
+   "title": "SawedoffMysteries: Hidden Objects in Copper Gulch",
+   "usd": 1.79,
+   "usdNormal": 2.99,
+   "off": 40,
+   "endsAt": 1798394434000,
+   "genre": "Action",
+   "hue": 217,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5659050/header.jpg"
+  },
+  {
    "id": 1086940,
    "title": "Baldur's Gate 3",
    "usd": 38.99,
@@ -4458,6 +4469,17 @@
    "genre": "Action",
    "hue": 178,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
+  },
+  {
+   "id": 5640890,
+   "title": "Pen the Fat!",
+   "usd": 4.54,
+   "usdNormal": 6.99,
+   "off": 35,
+   "endsAt": 1798394423000,
+   "genre": "Action",
+   "hue": 278,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5640890/header.jpg"
   },
   {
    "id": 4435490,
@@ -4515,17 +4537,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 4090280,
-   "title": "Feral Prince",
-   "usd": 10.39,
-   "usdNormal": 12.99,
-   "off": 20,
-   "endsAt": 1798999217000,
-   "genre": "Action",
-   "hue": 27,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4090280/header.jpg"
-  },
-  {
    "id": 4828800,
    "title": "Alice's Desktop Adventure",
    "usd": 3.19,
@@ -4535,6 +4546,17 @@
    "genre": "Adventure",
    "hue": 48,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4828800/header.jpg"
+  },
+  {
+   "id": 4838120,
+   "title": "KOUSAI TOSHI",
+   "usd": 15.99,
+   "usdNormal": 19.99,
+   "off": 20,
+   "endsAt": 1798999223000,
+   "genre": "Action",
+   "hue": 19,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4838120/header.jpg"
   },
   {
    "id": 5057770,
@@ -4636,17 +4658,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673600/header.jpg"
   },
   {
-   "id": 3742700,
-   "title": "TheDowsing / ダウジング",
-   "usd": 3.59,
-   "usdNormal": 3.99,
-   "off": 10,
-   "endsAt": 1798999234000,
-   "genre": "Action",
-   "hue": 64,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3742700/header.jpg"
-  },
-  {
    "id": 4148090,
    "title": "SpaceRabbit",
    "usd": 4.49,
@@ -4658,15 +4669,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4148090/header.jpg"
   },
   {
-   "id": 5466790,
-   "title": "HappyBirthdayOnline",
-   "usd": 0.89,
-   "usdNormal": 0.99,
+   "id": 5423040,
+   "title": "Ashes of the Swarm",
+   "usd": 4.49,
+   "usdNormal": 4.99,
    "off": 10,
-   "endsAt": 1798999203000,
+   "endsAt": 1798394433000,
    "genre": "Action",
-   "hue": 192,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5466790/header.jpg"
+   "hue": 148,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5423040/header.jpg"
   },
   {
    "id": 5608760,
@@ -4689,17 +4700,6 @@
    "genre": "Action",
    "hue": 337,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5618800/header.jpg"
-  },
-  {
-   "id": 5672410,
-   "title": "Plug the strip",
-   "usd": 1.79,
-   "usdNormal": 1.99,
-   "off": 10,
-   "endsAt": 1798394413000,
-   "genre": "Action",
-   "hue": 231,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5672410/header.jpg"
   },
   {
    "id": 1675200,
