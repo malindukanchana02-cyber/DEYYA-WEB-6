@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-21T13:09:26.527Z",
+ "updated": "2026-12-21T15:56:42.537Z",
  "rate": 332.99,
  "games": [
+  {
+   "id": 100158445,
+   "title": "Mystery Game 7 - Holiday Sale 2026",
+   "genre": "Adventure",
+   "plat": "Epic",
+   "sale": 0,
+   "normal": 0,
+   "hue": 138,
+   "rating": 0,
+   "upcoming": true,
+   "endsAt": 1798041600000,
+   "startsAt": 1797955200000,
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "desc": "Mystery Game 7 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/p/[]"
+  },
   {
    "id": 100327926,
    "title": "Graveyard Keeper",
@@ -19,19 +35,19 @@
   },
   {
    "id": 100152811,
-   "title": "Mystery Game 6 - Holiday Sale 2026",
+   "title": "Demonic Mahjong",
    "genre": "Adventure",
    "plat": "Epic",
    "sale": 0,
    "normal": 0,
-   "hue": 81,
+   "hue": 175,
    "rating": 0,
    "upcoming": true,
    "endsAt": 1797955200000,
    "startsAt": 1797868800000,
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-   "desc": "Mystery Game 6 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/p/[]"
+   "img": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+   "desc": "Demonic Mahjong",
+   "url": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d"
   },
   {
    "id": 340618,
@@ -1744,6 +1760,186 @@
  ],
  "news": [
   {
+   "id": 200551467,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T15:51:38.000Z",
+   "g": {
+    "id": 300139249,
+    "genre": "Action",
+    "hue": 289
+   }
+  },
+  {
+   "id": 200192167,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-21T15:41:19.000Z",
+   "g": {
+    "id": 300291308,
+    "genre": "Action",
+    "hue": 68
+   }
+  },
+  {
+   "id": 200522500,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T15:35:22.000Z",
+   "g": {
+    "id": 300631396,
+    "genre": "Action",
+    "hue": 316
+   }
+  },
+  {
+   "id": 200098292,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T15:29:37.000Z",
+   "g": {
+    "id": 300471773,
+    "genre": "Action",
+    "hue": 173
+   }
+  },
+  {
+   "id": 200860225,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "SoulCalibur Turns 30, And All Fans Got Was A Reminder That “The Legend Will Never Die”",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-21T15:21:29.000Z",
+   "g": {
+    "id": 300823668,
+    "genre": "Action",
+    "hue": 348
+   }
+  },
+  {
+   "id": 200043976,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Just try to resist pressing the button in seaside physics simulation Sandcastle that summons up a tidal wave to wipe out all your carefully built fortresses",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-21T15:00:00.000Z",
+   "g": {
+    "id": 300203850,
+    "genre": "Simulation",
+    "hue": 90
+   }
+  },
+  {
+   "id": 200264293,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "GTA 6 Has Given A “Spark To The Whole Industry” Of What’s Possible, BioShock Creator Says",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-21T14:37:13.000Z",
+   "g": {
+    "id": 300590631,
+    "genre": "Action",
+    "hue": 231
+   }
+  },
+  {
+   "id": 200046297,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T14:19:41.000Z",
+   "g": {
+    "id": 300398163,
+    "genre": "Racing",
+    "hue": 3
+   }
+  },
+  {
+   "id": 200736648,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T14:17:21.000Z",
+   "g": {
+    "id": 300058218,
+    "genre": "Action",
+    "hue": 258
+   }
+  },
+  {
+   "id": 200111268,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Christmas is days away, but it's time to play Skeal right now",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-21T14:12:50.000Z",
+   "g": {
+    "id": 300816967,
+    "genre": "Action",
+    "hue": 127
+   }
+  },
+  {
+   "id": 200884578,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "PlayStation Deletes Tweet About Physical Games After Getting Mega-Ratioed",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-21T14:03:22.000Z",
+   "g": {
+    "id": 300567421,
+    "genre": "Action",
+    "hue": 61
+   }
+  },
+  {
+   "id": 200599412,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Fortnite Characters Are Dominating The Box Office Thanks To Avengers: Doomsday And Dune",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-21T13:33:04.000Z",
+   "g": {
+    "id": 300352749,
+    "genre": "Action",
+    "hue": 309
+   }
+  },
+  {
    "id": 200076980,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1786,186 +1982,6 @@
     "id": 300791297,
     "genre": "Shooter",
     "hue": 17
-   }
-  },
-  {
-   "id": 200666996,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "Zero Parades is this year's best videogame bazaar",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-21T12:00:00.000Z",
-   "g": {
-    "id": 300543745,
-    "genre": "RPG",
-    "hue": 145
-   }
-  },
-  {
-   "id": 200087364,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T11:52:37.000Z",
-   "g": {
-    "id": 300446096,
-    "genre": "Action",
-    "hue": 56
-   }
-  },
-  {
-   "id": 200816724,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T11:30:39.000Z",
-   "g": {
-    "id": 300436453,
-    "genre": "Action",
-    "hue": 133
-   }
-  },
-  {
-   "id": 200524042,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-21T10:36:38.000Z",
-   "g": {
-    "id": 300194026,
-    "genre": "Action",
-    "hue": 346
-   }
-  },
-  {
-   "id": 200378952,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-21T10:31:50.000Z",
-   "g": {
-    "id": 300547634,
-    "genre": "RPG",
-    "hue": 74
-   }
-  },
-  {
-   "id": 200340619,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T10:00:00.000Z",
-   "g": {
-    "id": 300084900,
-    "genre": "Action",
-    "hue": 300
-   }
-  },
-  {
-   "id": 200444998,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T01:05:14.000Z",
-   "g": {
-    "id": 300305924,
-    "genre": "Action",
-    "hue": 284
-   }
-  },
-  {
-   "id": 200575299,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T22:13:44.000Z",
-   "g": {
-    "id": 300893680,
-    "genre": "Action",
-    "hue": 160
-   }
-  },
-  {
-   "id": 200080853,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T21:27:12.000Z",
-   "g": {
-    "id": 300523763,
-    "genre": "Action",
-    "hue": 323
-   }
-  },
-  {
-   "id": 200701816,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T20:41:10.000Z",
-   "g": {
-    "id": 300643393,
-    "genre": "Action",
-    "hue": 73
-   }
-  },
-  {
-   "id": 200294844,
-   "cat": "UPCOMING",
-   "col": "#7ee0a0",
-   "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T19:59:36.000Z",
-   "g": {
-    "id": 300814902,
-    "genre": "Action",
-    "hue": 222
-   }
-  },
-  {
-   "id": 200438564,
-   "cat": "REVIEW",
-   "col": "#b58aff",
-   "title": "The Witcher review (2007)",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T18:00:00.000Z",
-   "g": {
-    "id": 300140553,
-    "genre": "Action",
-    "hue": 153
    }
   }
  ],
@@ -2169,16 +2185,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4371,6 +4377,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4470,17 +4486,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 5407040,
-   "title": "Family X Project",
-   "usd": 17.5,
-   "usdNormal": 25,
-   "off": 30,
-   "endsAt": 1798999213000,
-   "genre": "Action",
-   "hue": 69,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5407040/header.jpg"
-  },
-  {
    "id": 2288340,
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
@@ -4536,15 +4541,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 4211920,
-   "title": "Risky Renovations",
-   "usd": 7.99,
-   "usdNormal": 9.99,
+   "id": 3944310,
+   "title": "ByteCrawler",
+   "usd": 3.99,
+   "usdNormal": 4.99,
    "off": 20,
-   "endsAt": 1798999213000,
+   "endsAt": 1799085611000,
    "genre": "Action",
-   "hue": 186,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4211920/header.jpg"
+   "hue": 300,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3944310/header.jpg"
   },
   {
    "id": 4751230,
@@ -4558,15 +4563,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4751230/header.jpg"
   },
   {
-   "id": 5319080,
-   "title": "Iron Trails",
-   "usd": 23.99,
-   "usdNormal": 29.99,
+   "id": 5186840,
+   "title": "Boat Trip",
+   "usd": 6.39,
+   "usdNormal": 7.99,
    "off": 20,
-   "endsAt": 1798740005000,
+   "endsAt": 1798480841000,
    "genre": "Action",
-   "hue": 141,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5319080/header.jpg"
+   "hue": 349,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5186840/header.jpg"
+  },
+  {
+   "id": 5535290,
+   "title": "RINO RUSH 2",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1799085617000,
+   "genre": "Action",
+   "hue": 106,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5535290/header.jpg"
   },
   {
    "id": 5572590,
@@ -4580,28 +4596,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5572590/header.jpg"
   },
   {
-   "id": 5607960,
-   "title": "The Road to Dawn",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1798394418000,
-   "genre": "Action",
-   "hue": 152,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5607960/header.jpg"
-  },
-  {
-   "id": 5794720,
-   "title": "Peel These Walls",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1799085611000,
-   "genre": "Action",
-   "hue": 248,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794720/header.jpg"
-  },
-  {
    "id": 1799840,
    "title": "Queen's Domain",
    "usd": 15.99,
@@ -4613,15 +4607,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 5652860,
-   "title": "Delve & Ditch",
-   "usd": 9.95,
-   "usdNormal": 11.99,
-   "off": 17,
-   "endsAt": 1798999257000,
+   "id": 4767850,
+   "title": "Deathless Oath",
+   "usd": 8.49,
+   "usdNormal": 9.99,
+   "off": 15,
+   "endsAt": 1798480815000,
    "genre": "Action",
-   "hue": 4,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5652860/header.jpg"
+   "hue": 97,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4767850/header.jpg"
   },
   {
    "id": 5018930,
@@ -4635,15 +4629,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5018930/header.jpg"
   },
   {
-   "id": 5614840,
-   "title": "Salva's Ludo",
+   "id": 5497210,
+   "title": "Leaf Sorter Revolution",
    "usd": 5.94,
    "usdNormal": 6.99,
    "off": 15,
-   "endsAt": 1798999248000,
+   "endsAt": 1798480848000,
    "genre": "Action",
-   "hue": 215,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5614840/header.jpg"
+   "hue": 308,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5497210/header.jpg"
   },
   {
    "id": 5628190,
@@ -4655,6 +4649,17 @@
    "genre": "Action",
    "hue": 261,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5628190/header.jpg"
+  },
+  {
+   "id": 5655890,
+   "title": "Void Bounty",
+   "usd": 5.09,
+   "usdNormal": 5.99,
+   "off": 15,
+   "endsAt": 1798480805000,
+   "genre": "Action",
+   "hue": 47,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5655890/header.jpg"
   },
   {
    "id": 5668580,
@@ -4679,6 +4684,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3648820/header.jpg"
   },
   {
+   "id": 4651290,
+   "title": "Parasomnia Verum 2",
+   "usd": 6.29,
+   "usdNormal": 6.99,
+   "off": 10,
+   "endsAt": 1799085645000,
+   "genre": "Action",
+   "hue": 2,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4651290/header.jpg"
+  },
+  {
    "id": 5391910,
    "title": "Project 14",
    "usd": 15.21,
@@ -4688,17 +4704,6 @@
    "genre": "Action",
    "hue": 322,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5391910/header.jpg"
-  },
-  {
-   "id": 5494590,
-   "title": "Anef Liffa : Tree of Hope",
-   "usd": 8.09,
-   "usdNormal": 8.99,
-   "off": 10,
-   "endsAt": 1798480815000,
-   "genre": "Action",
-   "hue": 31,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5494590/header.jpg"
   },
   {
    "id": 5661450,
@@ -4720,6 +4725,16 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
+  },
+  {
+   "id": 3882070,
+   "title": "Nomad Sculpt",
+   "usd": 34.99,
+   "usdNormal": 34.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 52,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3882070/header.jpg"
   },
   {
    "id": 4165870,
@@ -4762,6 +4777,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4542210/header.jpg"
   },
   {
+   "id": 4950460,
+   "title": "The Dark Signal ",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 221,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4950460/header.jpg"
+  },
+  {
    "id": 5246700,
    "title": "Defilade",
    "usd": 19,
@@ -4782,34 +4807,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5427970/header.jpg"
   },
   {
-   "id": 5456350,
-   "title": "Galactic Games",
-   "usd": 2.99,
-   "usdNormal": 2.99,
+   "id": 5531030,
+   "title": "Austin 2",
+   "usd": 1,
+   "usdNormal": 1,
    "off": 0,
    "genre": "Action",
-   "hue": 19,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5456350/header.jpg"
+   "hue": 44,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5531030/header.jpg"
   },
   {
-   "id": 5609130,
-   "title": "殺手坦克 TK KILLER",
-   "usd": 4.99,
-   "usdNormal": 4.99,
+   "id": 5678440,
+   "title": "Snowy Day",
+   "usd": 5.99,
+   "usdNormal": 5.99,
    "off": 0,
    "genre": "Action",
-   "hue": 266,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5609130/header.jpg"
-  },
-  {
-   "id": 5654620,
-   "title": "SHITU",
-   "usd": 7.99,
-   "usdNormal": 7.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 157,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5654620/header.jpg"
+   "hue": 2,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5678440/header.jpg"
   }
  ]
 }
