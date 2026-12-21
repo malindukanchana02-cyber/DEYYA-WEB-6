@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:01:37.626Z",
+ "updated": "2026-12-21T07:32:25.134Z",
  "rate": 332.99,
  "games": [
   {
@@ -297,38 +297,6 @@
    "desc": "Battlefield™ 1 takes you back to The Great War, WW1, where new technology and worldwide conflict changed the face of warfare forever.",
    "rel": "2020-06-11",
    "url": "https://www.cheapshark.com/redirect?dealID=ICV0L0NmwniVHpc4NjfQsDO5gRILOIkqPz05jfxFtCM%3D"
-  },
-  {
-   "id": 315249,
-   "title": "Rhell: Warped Worlds and Troubled Times",
-   "genre": "RPG",
-   "plat": "GameBillet",
-   "sale": 2340,
-   "normal": 11650,
-   "hue": 359,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 2340,
-     "url": "https://www.cheapshark.com/redirect?dealID=k5V1Nl7PI4yQqr1rUUKWD2xM3bh3Sr24j2HHo%2BXsQPw%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 2370,
-     "url": "https://www.cheapshark.com/redirect?dealID=3L68EO5oO8IpJ7%2FSiPokrMEUl4oW0EmVoFktcPw12%2Bg%3D"
-    },
-    {
-     "store": "Steam",
-     "price": 2450,
-     "url": "https://www.cheapshark.com/redirect?dealID=XeLBHQ9Wd0BtRYlHcC8Xd%2BzS%2BHHVBjBmhfOFhX3K1U0%3D"
-    }
-   ],
-   "lowest": 1950,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3247030/header.jpg",
-   "desc": "Create unique spells by combining magical runes to solve puzzles your way. Transform objects, manipulate time, and discover the mysteries of a world where everyone has vanished, leaving only 12 people behind. Every...",
-   "rel": "2026-03-12",
-   "url": "https://www.cheapshark.com/redirect?dealID=k5V1Nl7PI4yQqr1rUUKWD2xM3bh3Sr24j2HHo%2BXsQPw%3D"
   },
   {
    "id": 102249,
@@ -1809,18 +1777,18 @@
    }
   },
   {
-   "id": 200438564,
-   "cat": "REVIEW",
-   "col": "#b58aff",
-   "title": "The Witcher review (2007)",
+   "id": 200615658,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "What's your top videogame track of 2026?",
    "sum": "",
    "nolink": true,
    "src": "PC Gamer",
    "date": "2026-12-20T18:00:00.000Z",
    "g": {
-    "id": 300140553,
+    "id": 300730884,
     "genre": "Action",
-    "hue": 153
+    "hue": 84
    }
   },
   {
@@ -1839,21 +1807,6 @@
    }
   },
   {
-   "id": 200615658,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "What's your top videogame track of 2026?",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T18:00:00.000Z",
-   "g": {
-    "id": 300730884,
-    "genre": "Action",
-    "hue": 84
-   }
-  },
-  {
    "id": 200839721,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1866,6 +1819,21 @@
     "id": 300083452,
     "genre": "Horror",
     "hue": 292
+   }
+  },
+  {
+   "id": 200438564,
+   "cat": "REVIEW",
+   "col": "#b58aff",
+   "title": "The Witcher review (2007)",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-20T18:00:00.000Z",
+   "g": {
+    "id": 300140553,
+    "genre": "Action",
+    "hue": 153
    }
   },
   {
@@ -4493,6 +4461,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
+   "id": 5407040,
+   "title": "Family X Project",
+   "usd": 17.5,
+   "usdNormal": 25,
+   "off": 30,
+   "endsAt": 1798999213000,
+   "genre": "Action",
+   "hue": 69,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5407040/header.jpg"
+  },
+  {
    "id": 2288340,
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
@@ -4537,6 +4516,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
+   "id": 4211920,
+   "title": "Risky Renovations",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1798999213000,
+   "genre": "Action",
+   "hue": 186,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4211920/header.jpg"
+  },
+  {
    "id": 4828800,
    "title": "Alice's Desktop Adventure",
    "usd": 3.19,
@@ -4570,15 +4560,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5057770/header.jpg"
   },
   {
-   "id": 5515130,
-   "title": "The Thorns of War",
-   "usd": 19.99,
-   "usdNormal": 24.99,
+   "id": 5319080,
+   "title": "Iron Trails",
+   "usd": 23.99,
+   "usdNormal": 29.99,
    "off": 20,
-   "endsAt": 1798394411000,
+   "endsAt": 1798740005000,
    "genre": "Action",
-   "hue": 124,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5515130/header.jpg"
+   "hue": 141,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5319080/header.jpg"
   },
   {
    "id": 5600410,
@@ -4590,17 +4580,6 @@
    "genre": "Action",
    "hue": 158,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5600410/header.jpg"
-  },
-  {
-   "id": 5673250,
-   "title": "Window Engine",
-   "usd": 2.39,
-   "usdNormal": 2.99,
-   "off": 20,
-   "endsAt": 1798999231000,
-   "genre": "Action",
-   "hue": 298,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673250/header.jpg"
   },
   {
    "id": 5677900,
@@ -4647,15 +4626,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
-   "id": 5673600,
-   "title": "1,000,000 Zombies",
+   "id": 5652860,
+   "title": "Delve & Ditch",
+   "usd": 9.95,
+   "usdNormal": 11.99,
+   "off": 17,
+   "endsAt": 1798999257000,
+   "genre": "Action",
+   "hue": 4,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5652860/header.jpg"
+  },
+  {
+   "id": 5614840,
+   "title": "Salva's Ludo",
    "usd": 5.94,
    "usdNormal": 6.99,
    "off": 15,
-   "endsAt": 1798999243000,
-   "genre": "Horror",
-   "hue": 246,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673600/header.jpg"
+   "endsAt": 1798999248000,
+   "genre": "Action",
+   "hue": 215,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5614840/header.jpg"
+  },
+  {
+   "id": 3742700,
+   "title": "TheDowsing / ダウジング",
+   "usd": 3.59,
+   "usdNormal": 3.99,
+   "off": 10,
+   "endsAt": 1798999234000,
+   "genre": "Action",
+   "hue": 64,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3742700/header.jpg"
   },
   {
    "id": 4148090,
@@ -4678,17 +4679,6 @@
    "genre": "Action",
    "hue": 148,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5423040/header.jpg"
-  },
-  {
-   "id": 5608760,
-   "title": "Pixel Pushers",
-   "usd": 1.79,
-   "usdNormal": 1.99,
-   "off": 10,
-   "endsAt": 1798394439000,
-   "genre": "Action",
-   "hue": 170,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5608760/header.jpg"
   },
   {
    "id": 5618800,
@@ -4752,6 +4742,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4782600/header.jpg"
   },
   {
+   "id": 5246700,
+   "title": "Defilade",
+   "usd": 19,
+   "usdNormal": 19,
+   "off": 0,
+   "genre": "Action",
+   "hue": 130,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
+  },
+  {
    "id": 5393340,
    "title": "Pack Goblin",
    "usd": 3.99,
@@ -4762,24 +4762,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5393340/header.jpg"
   },
   {
-   "id": 5404700,
-   "title": "Puzzle Realms",
-   "usd": 1.99,
-   "usdNormal": 1.99,
+   "id": 5609130,
+   "title": "殺手坦克 TK KILLER",
+   "usd": 4.99,
+   "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 286,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5404700/header.jpg"
-  },
-  {
-   "id": 5654500,
-   "title": "Mutant Alley 3",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 291,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5654500/header.jpg"
+   "hue": 266,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5609130/header.jpg"
   },
   {
    "id": 5679390,
@@ -4790,16 +4780,6 @@
    "genre": "Action",
    "hue": 279,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5679390/header.jpg"
-  },
-  {
-   "id": 5771400,
-   "title": "슬롯 포지 (Slot Forge)",
-   "usd": 2.99,
-   "usdNormal": 2.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 91,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5771400/header.jpg"
   }
  ]
 }
