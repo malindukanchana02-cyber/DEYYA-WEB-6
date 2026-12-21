@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:56:42.537Z",
+ "updated": "2026-12-21T18:57:22.930Z",
  "rate": 332.99,
  "games": [
   {
@@ -19,21 +19,6 @@
    "url": "https://store.epicgames.com/en-US/p/[]"
   },
   {
-   "id": 100327926,
-   "title": "Graveyard Keeper",
-   "genre": "Adventure",
-   "plat": "Epic",
-   "sale": 0,
-   "normal": 0,
-   "hue": 123,
-   "rating": 0,
-   "today": "free",
-   "endsAt": 1797868800000,
-   "img": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
-   "desc": "Graveyard Keeper",
-   "url": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116"
-  },
-  {
    "id": 100152811,
    "title": "Demonic Mahjong",
    "genre": "Adventure",
@@ -42,9 +27,8 @@
    "normal": 0,
    "hue": 175,
    "rating": 0,
-   "upcoming": true,
+   "today": "free",
    "endsAt": 1797955200000,
-   "startsAt": 1797868800000,
    "img": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
    "desc": "Demonic Mahjong",
    "url": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d"
@@ -57,7 +41,7 @@
    "sale": 7070,
    "normal": 14310,
    "hue": 317,
-   "rating": 4.65,
+   "rating": 4.6,
    "offers": [
     {
      "store": "Fanatical",
@@ -84,7 +68,7 @@
    "sale": 4180,
    "normal": 12650,
    "hue": 140,
-   "rating": 3.5,
+   "rating": 3.45,
    "offers": [
     {
      "store": "Steam",
@@ -1760,6 +1744,141 @@
  ],
  "news": [
   {
+   "id": 200568971,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T17:49:40.000Z",
+   "g": {
+    "id": 300109320,
+    "genre": "Action",
+    "hue": 240
+   }
+  },
+  {
+   "id": 200336372,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T17:45:38.000Z",
+   "g": {
+    "id": 300378154,
+    "genre": "Action",
+    "hue": 154
+   }
+  },
+  {
+   "id": 200651468,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T17:35:59.000Z",
+   "g": {
+    "id": 300034693,
+    "genre": "Action",
+    "hue": 133
+   }
+  },
+  {
+   "id": 200439558,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-21T17:20:50.000Z",
+   "g": {
+    "id": 300492372,
+    "genre": "Simulation",
+    "hue": 252
+   }
+  },
+  {
+   "id": 200434652,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T17:00:46.000Z",
+   "g": {
+    "id": 300734586,
+    "genre": "Simulation",
+    "hue": 186
+   }
+  },
+  {
+   "id": 200475360,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T16:40:47.000Z",
+   "g": {
+    "id": 300878526,
+    "genre": "Action",
+    "hue": 126
+   }
+  },
+  {
+   "id": 200430104,
+   "cat": "REVIEW",
+   "col": "#b58aff",
+   "title": "Logitech G Pro X3 Superstrike review",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T16:37:30.000Z",
+   "g": {
+    "id": 300022559,
+    "genre": "Action",
+    "hue": 239
+   }
+  },
+  {
+   "id": 200872648,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Lady Gaga Won’t Sing In The Witcher 4, But You’ll Be Impressed By Her Presence, Director Says",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-21T16:32:17.000Z",
+   "g": {
+    "id": 300867183,
+    "genre": "RPG",
+    "hue": 303
+   }
+  },
+  {
+   "id": 200077892,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-21T16:09:46.000Z",
+   "g": {
+    "id": 300739086,
+    "genre": "Adventure",
+    "hue": 6
+   }
+  },
+  {
    "id": 200551467,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1847,141 +1966,6 @@
     "id": 300203850,
     "genre": "Simulation",
     "hue": 90
-   }
-  },
-  {
-   "id": 200264293,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "GTA 6 Has Given A “Spark To The Whole Industry” Of What’s Possible, BioShock Creator Says",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-21T14:37:13.000Z",
-   "g": {
-    "id": 300590631,
-    "genre": "Action",
-    "hue": 231
-   }
-  },
-  {
-   "id": 200046297,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T14:19:41.000Z",
-   "g": {
-    "id": 300398163,
-    "genre": "Racing",
-    "hue": 3
-   }
-  },
-  {
-   "id": 200736648,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T14:17:21.000Z",
-   "g": {
-    "id": 300058218,
-    "genre": "Action",
-    "hue": 258
-   }
-  },
-  {
-   "id": 200111268,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Christmas is days away, but it's time to play Skeal right now",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-21T14:12:50.000Z",
-   "g": {
-    "id": 300816967,
-    "genre": "Action",
-    "hue": 127
-   }
-  },
-  {
-   "id": 200884578,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "PlayStation Deletes Tweet About Physical Games After Getting Mega-Ratioed",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-21T14:03:22.000Z",
-   "g": {
-    "id": 300567421,
-    "genre": "Action",
-    "hue": 61
-   }
-  },
-  {
-   "id": 200599412,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Fortnite Characters Are Dominating The Box Office Thanks To Avengers: Doomsday And Dune",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-21T13:33:04.000Z",
-   "g": {
-    "id": 300352749,
-    "genre": "Action",
-    "hue": 309
-   }
-  },
-  {
-   "id": 200076980,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "What have you bought in the Steam Winter Sale? (And why?)",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-21T13:00:00.000Z",
-   "g": {
-    "id": 300278242,
-    "genre": "Action",
-    "hue": 322
-   }
-  },
-  {
-   "id": 200294277,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T12:27:40.000Z",
-   "g": {
-    "id": 300119968,
-    "genre": "RPG",
-    "hue": 88
-   }
-  },
-  {
-   "id": 200679188,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Destiny: Rising Is Shutting Down Less Than Two Years After Launch",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-21T12:21:33.000Z",
-   "g": {
-    "id": 300791297,
-    "genre": "Shooter",
-    "hue": 17
    }
   }
  ],
@@ -2185,6 +2169,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4377,16 +4371,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4409,28 +4393,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 4538780,
-   "title": "Yomi-no-kuni",
-   "usd": 0.79,
-   "usdNormal": 1.99,
-   "off": 60,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 14,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4538780/header.jpg"
-  },
-  {
-   "id": 2215430,
-   "title": "Ghost of Tsushima DIRECTOR'S CUT",
-   "usd": 29.99,
-   "usdNormal": 59.99,
-   "off": 50,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 152,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2215430/header.jpg"
-  },
-  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4442,26 +4404,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 4689930,
-   "title": "Spin Cycle",
-   "usd": 5.99,
-   "usdNormal": 9.99,
+   "id": 5563690,
+   "title": "Jelly Heads",
+   "usd": 3.59,
+   "usdNormal": 5.99,
    "off": 40,
-   "endsAt": 1799085634000,
+   "endsAt": 1799085625000,
    "genre": "Action",
-   "hue": 248,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4689930/header.jpg"
+   "hue": 185,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5563690/header.jpg"
   },
   {
-   "id": 5231670,
-   "title": "Niling Marriage: My Dowry Connects the Myriad Realms",
-   "usd": 0.6,
-   "usdNormal": 1,
+   "id": 5661770,
+   "title": "Gold & Revenge",
+   "usd": 2.99,
+   "usdNormal": 4.99,
    "off": 40,
-   "endsAt": 1798480855000,
+   "endsAt": 1799085622000,
    "genre": "Action",
-   "hue": 226,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5231670/header.jpg"
+   "hue": 304,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5661770/header.jpg"
+  },
+  {
+   "id": 1245620,
+   "title": "ELDEN RING",
+   "usd": 38.99,
+   "usdNormal": 59.99,
+   "off": 35,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 178,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
    "id": 1086940,
@@ -4475,15 +4448,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg"
   },
   {
-   "id": 1245620,
-   "title": "ELDEN RING",
-   "usd": 38.99,
-   "usdNormal": 59.99,
-   "off": 35,
+   "id": 4435490,
+   "title": "Call of Duty®: Modern Warfare® 4",
+   "usd": 48.99,
+   "usdNormal": 69.99,
+   "off": 30,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 178,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
    "id": 2288340,
@@ -4508,17 +4481,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
   },
   {
-   "id": 3991760,
-   "title": "Night Portable",
-   "usd": 3.63,
-   "usdNormal": 4.85,
-   "off": 25,
-   "endsAt": 1798480813000,
-   "genre": "Action",
-   "hue": 155,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3991760/header.jpg"
-  },
-  {
    "id": 4502660,
    "title": "Homeguard",
    "usd": 7.49,
@@ -4528,6 +4490,28 @@
    "genre": "Action",
    "hue": 158,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4502660/header.jpg"
+  },
+  {
+   "id": 5503910,
+   "title": "Potato Poker",
+   "usd": 5.24,
+   "usdNormal": 6.99,
+   "off": 25,
+   "endsAt": 1799085607000,
+   "genre": "Action",
+   "hue": 176,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5503910/header.jpg"
+  },
+  {
+   "id": 5572000,
+   "title": "Defend With Guns",
+   "usd": 2.99,
+   "usdNormal": 3.99,
+   "off": 25,
+   "endsAt": 1798480858000,
+   "genre": "Action",
+   "hue": 51,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5572000/header.jpg"
   },
   {
    "id": 2406770,
@@ -4541,26 +4525,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 3944310,
-   "title": "ByteCrawler",
-   "usd": 3.99,
-   "usdNormal": 4.99,
+   "id": 4953640,
+   "title": "Shoot Some Rocks",
+   "usd": 3.19,
+   "usdNormal": 3.99,
    "off": 20,
-   "endsAt": 1799085611000,
+   "endsAt": 1799085634000,
    "genre": "Action",
-   "hue": 300,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3944310/header.jpg"
-  },
-  {
-   "id": 4751230,
-   "title": "Finish Your Meatballs!",
-   "usd": 5.59,
-   "usdNormal": 6.99,
-   "off": 20,
-   "endsAt": 1799085603000,
-   "genre": "Action",
-   "hue": 320,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4751230/header.jpg"
+   "hue": 3,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4953640/header.jpg"
   },
   {
    "id": 5186840,
@@ -4574,6 +4547,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5186840/header.jpg"
   },
   {
+   "id": 5448320,
+   "title": "Sheep Loop",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1798480847000,
+   "genre": "Action",
+   "hue": 233,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5448320/header.jpg"
+  },
+  {
    "id": 5535290,
    "title": "RINO RUSH 2",
    "usd": 3.99,
@@ -4583,17 +4567,6 @@
    "genre": "Action",
    "hue": 106,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5535290/header.jpg"
-  },
-  {
-   "id": 5572590,
-   "title": "Hearth Rail",
-   "usd": 6.39,
-   "usdNormal": 7.99,
-   "off": 20,
-   "endsAt": 1798480848000,
-   "genre": "Action",
-   "hue": 240,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5572590/header.jpg"
   },
   {
    "id": 1799840,
@@ -4607,26 +4580,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 4767850,
-   "title": "Deathless Oath",
-   "usd": 8.49,
-   "usdNormal": 9.99,
-   "off": 15,
-   "endsAt": 1798480815000,
+   "id": 5335510,
+   "title": "Moon Sweepers",
+   "usd": 7.19,
+   "usdNormal": 8.99,
+   "off": 20,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 97,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4767850/header.jpg"
-  },
-  {
-   "id": 5018930,
-   "title": "YOU IN?",
-   "usd": 6.79,
-   "usdNormal": 7.99,
-   "off": 15,
-   "endsAt": 1799085647000,
-   "genre": "Action",
-   "hue": 1,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5018930/header.jpg"
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
    "id": 5497210,
@@ -4640,15 +4602,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5497210/header.jpg"
   },
   {
-   "id": 5628190,
-   "title": "Hanger University: School of Explosive Arts",
-   "usd": 1.69,
-   "usdNormal": 1.99,
+   "id": 5595110,
+   "title": "Little Shit Farm",
+   "usd": 7.64,
+   "usdNormal": 8.99,
    "off": 15,
    "endsAt": 1798480849000,
    "genre": "Action",
-   "hue": 261,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5628190/header.jpg"
+   "hue": 68,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5595110/header.jpg"
+  },
+  {
+   "id": 5629270,
+   "title": "Retro District - Game Store Simulator",
+   "usd": 8.49,
+   "usdNormal": 9.99,
+   "off": 15,
+   "endsAt": 1798480805000,
+   "genre": "Simulation",
+   "hue": 274,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5629270/header.jpg"
   },
   {
    "id": 5655890,
@@ -4662,26 +4635,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5655890/header.jpg"
   },
   {
-   "id": 5668580,
-   "title": "Sorokoviny",
-   "usd": 2.54,
-   "usdNormal": 2.99,
-   "off": 15,
-   "endsAt": 1799085657000,
-   "genre": "Action",
-   "hue": 211,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5668580/header.jpg"
-  },
-  {
-   "id": 3648820,
-   "title": "Directive: Intercept",
-   "usd": 6.29,
-   "usdNormal": 6.99,
+   "id": 4610140,
+   "title": "Birdflop",
+   "usd": 7.19,
+   "usdNormal": 7.99,
    "off": 10,
-   "endsAt": 1798480829000,
+   "endsAt": 1798480823000,
    "genre": "Action",
-   "hue": 5,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3648820/header.jpg"
+   "hue": 328,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4610140/header.jpg"
   },
   {
    "id": 4651290,
@@ -4695,26 +4657,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4651290/header.jpg"
   },
   {
-   "id": 5391910,
-   "title": "Project 14",
-   "usd": 15.21,
-   "usdNormal": 16.9,
-   "off": 10,
-   "endsAt": 1798480855000,
-   "genre": "Action",
-   "hue": 322,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5391910/header.jpg"
-  },
-  {
-   "id": 5661450,
-   "title": "Hulin Backrooms RPG",
+   "id": 5089170,
+   "title": "The Last Match",
    "usd": 5.39,
    "usdNormal": 5.99,
    "off": 10,
-   "endsAt": 1798480843000,
-   "genre": "RPG",
-   "hue": 174,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5661450/header.jpg"
+   "endsAt": 1799085653000,
+   "genre": "Action",
+   "hue": 154,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5089170/header.jpg"
+  },
+  {
+   "id": 5417450,
+   "title": "Cat's Endless Stroll",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1798480855000,
+   "genre": "Action",
+   "hue": 176,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5417450/header.jpg"
+  },
+  {
+   "id": 5674600,
+   "title": "Athletics: Summer '96",
+   "usd": 10.79,
+   "usdNormal": 11.99,
+   "off": 10,
+   "endsAt": 1798740012000,
+   "genre": "Action",
+   "hue": 332,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5674600/header.jpg"
   },
   {
    "id": 1675200,
@@ -4767,14 +4740,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 4542210,
-   "title": "War Room: Tactical Sandbox",
+   "id": 4499230,
+   "title": "Loonyland 2: Winter Woods",
    "usd": 9.99,
    "usdNormal": 9.99,
    "off": 0,
    "genre": "Action",
-   "hue": 27,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4542210/header.jpg"
+   "hue": 245,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4499230/header.jpg"
+  },
+  {
+   "id": 4844410,
+   "title": "Dream Disorder",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 309,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4844410/header.jpg"
   },
   {
    "id": 4950460,
@@ -4797,34 +4780,34 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
-   "id": 5427970,
-   "title": "Pack Fever",
+   "id": 5426910,
+   "title": "Gluto",
    "usd": 4.99,
    "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 69,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5427970/header.jpg"
+   "hue": 283,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5426910/header.jpg"
   },
   {
-   "id": 5531030,
-   "title": "Austin 2",
-   "usd": 1,
-   "usdNormal": 1,
+   "id": 5557710,
+   "title": "Avatar Legends: The Fighting Game - Winter Support Pack",
+   "usd": 4.99,
+   "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 44,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5531030/header.jpg"
+   "hue": 318,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5557710/header.jpg"
   },
   {
-   "id": 5678440,
-   "title": "Snowy Day",
-   "usd": 5.99,
-   "usdNormal": 5.99,
+   "id": 5599090,
+   "title": "Avatar Legends: The Fighting Game - Avatar Aang Movie Stage",
+   "usd": 2.99,
+   "usdNormal": 2.99,
    "off": 0,
    "genre": "Action",
-   "hue": 2,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5678440/header.jpg"
+   "hue": 127,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5599090/header.jpg"
   }
  ]
 }
