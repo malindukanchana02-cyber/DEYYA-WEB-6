@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:06:50.601Z",
+ "updated": "2026-12-21T13:09:26.527Z",
  "rate": 332.99,
  "games": [
   {
@@ -1744,6 +1744,126 @@
  ],
  "news": [
   {
+   "id": 200076980,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "What have you bought in the Steam Winter Sale? (And why?)",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-21T13:00:00.000Z",
+   "g": {
+    "id": 300278242,
+    "genre": "Action",
+    "hue": 322
+   }
+  },
+  {
+   "id": 200294277,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T12:27:40.000Z",
+   "g": {
+    "id": 300119968,
+    "genre": "RPG",
+    "hue": 88
+   }
+  },
+  {
+   "id": 200679188,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Destiny: Rising Is Shutting Down Less Than Two Years After Launch",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-21T12:21:33.000Z",
+   "g": {
+    "id": 300791297,
+    "genre": "Shooter",
+    "hue": 17
+   }
+  },
+  {
+   "id": 200666996,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "Zero Parades is this year's best videogame bazaar",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-21T12:00:00.000Z",
+   "g": {
+    "id": 300543745,
+    "genre": "RPG",
+    "hue": 145
+   }
+  },
+  {
+   "id": 200087364,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T11:52:37.000Z",
+   "g": {
+    "id": 300446096,
+    "genre": "Action",
+    "hue": 56
+   }
+  },
+  {
+   "id": 200816724,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T11:30:39.000Z",
+   "g": {
+    "id": 300436453,
+    "genre": "Action",
+    "hue": 133
+   }
+  },
+  {
+   "id": 200524042,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86",
+   "sum": "",
+   "nolink": true,
+   "src": "GameSpot",
+   "date": "2026-12-21T10:36:38.000Z",
+   "g": {
+    "id": 300194026,
+    "genre": "Action",
+    "hue": 346
+   }
+  },
+  {
+   "id": 200378952,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-21T10:31:50.000Z",
+   "g": {
+    "id": 300547634,
+    "genre": "RPG",
+    "hue": 74
+   }
+  },
+  {
    "id": 200340619,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1834,51 +1954,6 @@
    }
   },
   {
-   "id": 200615658,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "What's your top videogame track of 2026?",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T18:00:00.000Z",
-   "g": {
-    "id": 300730884,
-    "genre": "Action",
-    "hue": 84
-   }
-  },
-  {
-   "id": 200726199,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T18:00:00.000Z",
-   "g": {
-    "id": 300064307,
-    "genre": "Action",
-    "hue": 227
-   }
-  },
-  {
-   "id": 200839721,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T18:00:00.000Z",
-   "g": {
-    "id": 300083452,
-    "genre": "Horror",
-    "hue": 292
-   }
-  },
-  {
    "id": 200438564,
    "cat": "REVIEW",
    "col": "#b58aff",
@@ -1891,81 +1966,6 @@
     "id": 300140553,
     "genre": "Action",
     "hue": 153
-   }
-  },
-  {
-   "id": 200002945,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T16:00:00.000Z",
-   "g": {
-    "id": 300058514,
-    "genre": "Action",
-    "hue": 194
-   }
-  },
-  {
-   "id": 200735685,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Dang, League of Legends players sure do love ARAM Mayhem",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T15:00:00.000Z",
-   "g": {
-    "id": 300748692,
-    "genre": "Action",
-    "hue": 252
-   }
-  },
-  {
-   "id": 200188723,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T14:19:48.000Z",
-   "g": {
-    "id": 300101072,
-    "genre": "Action",
-    "hue": 272
-   }
-  },
-  {
-   "id": 200301581,
-   "cat": "UPCOMING",
-   "col": "#7ee0a0",
-   "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-20T12:41:58.000Z",
-   "g": {
-    "id": 300615865,
-    "genre": "Action",
-    "hue": 265
-   }
-  },
-  {
-   "id": 200046975,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-20T12:00:00.000Z",
-   "g": {
-    "id": 300185164,
-    "genre": "Adventure",
-    "hue": 124
    }
   }
  ],
@@ -2169,6 +2169,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4361,16 +4371,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4393,70 +4393,59 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 266410,
-   "title": "iRacing",
-   "usd": 4.63,
-   "usdNormal": 11.59,
+   "id": 4538780,
+   "title": "Yomi-no-kuni",
+   "usd": 0.79,
+   "usdNormal": 1.99,
    "off": 60,
    "endsAt": 1799085600000,
-   "genre": "Racing",
-   "hue": 79,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
+   "genre": "Action",
+   "hue": 14,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4538780/header.jpg"
   },
   {
-   "id": 4880380,
-   "title": "ReDead Frontline",
-   "usd": 4.19,
-   "usdNormal": 6.99,
+   "id": 2215430,
+   "title": "Ghost of Tsushima DIRECTOR'S CUT",
+   "usd": 29.99,
+   "usdNormal": 59.99,
+   "off": 50,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 152,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2215430/header.jpg"
+  },
+  {
+   "id": 3764200,
+   "title": "Resident Evil Requiem",
+   "usd": 39.89,
+   "usdNormal": 69.99,
+   "off": 43,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 246,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
+  },
+  {
+   "id": 4689930,
+   "title": "Spin Cycle",
+   "usd": 5.99,
+   "usdNormal": 9.99,
    "off": 40,
-   "endsAt": 1798999213000,
+   "endsAt": 1799085634000,
    "genre": "Action",
-   "hue": 252,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4880380/header.jpg"
+   "hue": 248,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4689930/header.jpg"
   },
   {
-   "id": 5199430,
-   "title": "PLOW",
-   "usd": 1.19,
-   "usdNormal": 1.99,
+   "id": 5231670,
+   "title": "Niling Marriage: My Dowry Connects the Myriad Realms",
+   "usd": 0.6,
+   "usdNormal": 1,
    "off": 40,
-   "endsAt": 1798999259000,
+   "endsAt": 1798480855000,
    "genre": "Action",
-   "hue": 52,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5199430/header.jpg"
-  },
-  {
-   "id": 5518300,
-   "title": "Bladestone: A Tale of Sword & Sorcery",
-   "usd": 7.79,
-   "usdNormal": 12.99,
-   "off": 40,
-   "endsAt": 1798394404000,
-   "genre": "Action",
-   "hue": 289,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5518300/header.jpg"
-  },
-  {
-   "id": 5579140,
-   "title": "Dodge the Draft, Marry Me",
-   "usd": 2.39,
-   "usdNormal": 3.99,
-   "off": 40,
-   "endsAt": 1798999241000,
-   "genre": "Action",
-   "hue": 88,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5579140/header.jpg"
-  },
-  {
-   "id": 5640890,
-   "title": "Pen the Fat!",
-   "usd": 4.54,
-   "usdNormal": 6.99,
-   "off": 35,
-   "endsAt": 1798394423000,
-   "genre": "Action",
-   "hue": 278,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5640890/header.jpg"
+   "hue": 226,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5231670/header.jpg"
   },
   {
    "id": 1086940,
@@ -4503,15 +4492,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
-   "id": 4936160,
-   "title": "Prop Hazard",
-   "usd": 2.24,
-   "usdNormal": 2.99,
-   "off": 25,
-   "endsAt": 1798394450000,
+   "id": 3156770,
+   "title": "Witchfire",
+   "usd": 27.99,
+   "usdNormal": 39.99,
+   "off": 30,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 279,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4936160/header.jpg"
+   "hue": 165,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
+  },
+  {
+   "id": 3991760,
+   "title": "Night Portable",
+   "usd": 3.63,
+   "usdNormal": 4.85,
+   "off": 25,
+   "endsAt": 1798480813000,
+   "genre": "Action",
+   "hue": 155,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3991760/header.jpg"
+  },
+  {
+   "id": 4502660,
+   "title": "Homeguard",
+   "usd": 7.49,
+   "usdNormal": 9.99,
+   "off": 25,
+   "endsAt": 1799085657000,
+   "genre": "Action",
+   "hue": 158,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4502660/header.jpg"
   },
   {
    "id": 2406770,
@@ -4536,26 +4547,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4211920/header.jpg"
   },
   {
-   "id": 4828800,
-   "title": "Alice's Desktop Adventure",
-   "usd": 3.19,
-   "usdNormal": 3.99,
+   "id": 4751230,
+   "title": "Finish Your Meatballs!",
+   "usd": 5.59,
+   "usdNormal": 6.99,
    "off": 20,
-   "endsAt": 1798999256000,
-   "genre": "Adventure",
-   "hue": 48,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4828800/header.jpg"
-  },
-  {
-   "id": 4838120,
-   "title": "KOUSAI TOSHI",
-   "usd": 15.99,
-   "usdNormal": 19.99,
-   "off": 20,
-   "endsAt": 1798999223000,
+   "endsAt": 1799085603000,
    "genre": "Action",
-   "hue": 19,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4838120/header.jpg"
+   "hue": 320,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4751230/header.jpg"
   },
   {
    "id": 5319080,
@@ -4567,6 +4567,28 @@
    "genre": "Action",
    "hue": 141,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5319080/header.jpg"
+  },
+  {
+   "id": 5572590,
+   "title": "Hearth Rail",
+   "usd": 6.39,
+   "usdNormal": 7.99,
+   "off": 20,
+   "endsAt": 1798480848000,
+   "genre": "Action",
+   "hue": 240,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5572590/header.jpg"
+  },
+  {
+   "id": 5607960,
+   "title": "The Road to Dawn",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1798394418000,
+   "genre": "Action",
+   "hue": 152,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5607960/header.jpg"
   },
   {
    "id": 5794720,
@@ -4600,6 +4622,17 @@
    "genre": "Action",
    "hue": 4,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5652860/header.jpg"
+  },
+  {
+   "id": 5018930,
+   "title": "YOU IN?",
+   "usd": 6.79,
+   "usdNormal": 7.99,
+   "off": 15,
+   "endsAt": 1799085647000,
+   "genre": "Action",
+   "hue": 1,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5018930/header.jpg"
   },
   {
    "id": 5614840,
@@ -4646,26 +4679,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3648820/header.jpg"
   },
   {
-   "id": 3742700,
-   "title": "TheDowsing / ダウジング",
-   "usd": 3.59,
-   "usdNormal": 3.99,
+   "id": 5391910,
+   "title": "Project 14",
+   "usd": 15.21,
+   "usdNormal": 16.9,
    "off": 10,
-   "endsAt": 1798999234000,
+   "endsAt": 1798480855000,
    "genre": "Action",
-   "hue": 64,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3742700/header.jpg"
-  },
-  {
-   "id": 5423040,
-   "title": "Ashes of the Swarm",
-   "usd": 4.49,
-   "usdNormal": 4.99,
-   "off": 10,
-   "endsAt": 1798394433000,
-   "genre": "Action",
-   "hue": 148,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5423040/header.jpg"
+   "hue": 322,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5391910/header.jpg"
   },
   {
    "id": 5494590,
@@ -4679,35 +4701,35 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5494590/header.jpg"
   },
   {
-   "id": 5695030,
-   "title": "PEAK IMMORTAL",
-   "usd": 2.69,
-   "usdNormal": 2.99,
-   "off": 10,
-   "endsAt": 1798394427000,
-   "genre": "Action",
-   "hue": 332,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695030/header.jpg"
-  },
-  {
-   "id": 1202520,
-   "title": "Fallout 1st",
-   "usd": 12.99,
-   "usdNormal": 12.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 269,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202520/header.jpg"
-  },
-  {
-   "id": 1289670,
-   "title": "EA Play",
-   "usd": 5.99,
+   "id": 5661450,
+   "title": "Hulin Backrooms RPG",
+   "usd": 5.39,
    "usdNormal": 5.99,
+   "off": 10,
+   "endsAt": 1798480843000,
+   "genre": "RPG",
+   "hue": 174,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5661450/header.jpg"
+  },
+  {
+   "id": 1675200,
+   "title": "Steam Deck",
+   "usd": 399,
+   "usdNormal": 399,
    "off": 0,
    "genre": "Action",
-   "hue": 168,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1289670/header.jpg"
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
+  },
+  {
+   "id": 4165870,
+   "title": "Steam Controller",
+   "usd": 99,
+   "usdNormal": 99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 100,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
   },
   {
    "id": 4165890,
@@ -4740,24 +4762,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4542210/header.jpg"
   },
   {
-   "id": 4703170,
-   "title": "NOITABIL",
+   "id": 5246700,
+   "title": "Defilade",
+   "usd": 19,
+   "usdNormal": 19,
+   "off": 0,
+   "genre": "Action",
+   "hue": 130,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
+  },
+  {
+   "id": 5427970,
+   "title": "Pack Fever",
    "usd": 4.99,
    "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 168,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4703170/header.jpg"
-  },
-  {
-   "id": 4814960,
-   "title": "Seven Stops: A Trotillions Story",
-   "usd": 4,
-   "usdNormal": 4,
-   "off": 0,
-   "genre": "Adventure",
-   "hue": 51,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4814960/header.jpg"
+   "hue": 69,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5427970/header.jpg"
   },
   {
    "id": 5456350,
@@ -4780,16 +4802,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5609130/header.jpg"
   },
   {
-   "id": 5626540,
-   "title": "BIGGEST BATTLE SIMULATOR IN THE WHOLE WORLD",
-   "usd": 0.99,
-   "usdNormal": 0.99,
-   "off": 0,
-   "genre": "Simulation",
-   "hue": 202,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5626540/header.jpg"
-  },
-  {
    "id": 5654620,
    "title": "SHITU",
    "usd": 7.99,
@@ -4798,16 +4810,6 @@
    "genre": "Action",
    "hue": 157,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5654620/header.jpg"
-  },
-  {
-   "id": 5679390,
-   "title": "WinDock",
-   "usd": 2,
-   "usdNormal": 2,
-   "off": 0,
-   "genre": "Action",
-   "hue": 279,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5679390/header.jpg"
   }
  ]
 }
