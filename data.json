@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:13:14.272Z",
+ "updated": "2026-12-22T09:57:11.391Z",
  "rate": 332.99,
  "games": [
   {
@@ -351,9 +351,9 @@
      "url": "https://www.cheapshark.com/redirect?dealID=HhzMJAgQYGZ%2B%2BFPpBG%2BRFcuUQZJO3KXvlnyYYGwGUfU%3D"
     },
     {
-     "store": "IndieGala",
+     "store": "WinGameStore",
      "price": 660,
-     "url": "https://www.cheapshark.com/redirect?dealID=xy%2FYGF6%2B2Wg2FQYy29UgPvqj1%2FMm%2BzSNfLp%2FKfeykE0%3D"
+     "url": "https://www.cheapshark.com/redirect?dealID=ZLniwdY%2BXppO6gBCgyKEBZHHPbgDOGqeHSSJOzYSTbo%3D"
     }
    ],
    "lowest": 500,
@@ -916,9 +916,9 @@
      "url": "https://www.cheapshark.com/redirect?dealID=sydEo6waoMDxxNgrUl04MnEntodqKGH6NCgUkBCtObU%3D"
     },
     {
-     "store": "WinGameStore",
-     "price": 1160,
-     "url": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D"
+     "store": "GOG",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=evPHVt7ofnWKB48WqFd8YaqH6sGGEZO6%2FaJ5%2F80L1YU%3D"
     }
    ],
    "lowest": 660,
@@ -1002,6 +1002,38 @@
    "desc": "Rogue Legacy is a genealogical rogue-\"LITE\" where anyone can be a hero. Each time you die, your child will succeed you. Every child is unique. One child might be colorblind, another might be a dwarf with vertigo. But...",
    "rel": "2013-06-27",
    "url": "https://www.cheapshark.com/redirect?dealID=wNjuHxmHnC40ibZzD%2BZ8DGxniOylfO3jy9rXt3Y8Rt8%3D"
+  },
+  {
+   "id": 204144,
+   "title": "Overpass",
+   "genre": "Racing",
+   "plat": "Steam",
+   "sale": 330,
+   "normal": 6660,
+   "hue": 245,
+   "rating": 4.5,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=JoVleT02fU3pk8m6ekMmBTt8L4GMI2NP8Sj9ujTI6po%3D"
+    },
+    {
+     "store": "GamersGate",
+     "price": 500,
+     "url": "https://www.cheapshark.com/redirect?dealID=JkRPYh%2BjVvUPzx1z16XDFVhxSkIrtglaIIKxSrR6dHc%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 900,
+     "url": "https://www.cheapshark.com/redirect?dealID=dMWWU8yFrPEoYmpooPH%2BxxXp7nAXpAenhfanlVk2jfE%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg",
+   "desc": "A rhythm adventure from a new perspective. Drive and drift to the beat on a futuristic road trip through the music, where the skyline is always in sync.",
+   "rel": "2019-08-15",
+   "url": "https://www.cheapshark.com/redirect?dealID=JoVleT02fU3pk8m6ekMmBTt8L4GMI2NP8Sj9ujTI6po%3D"
   },
   {
    "id": 173596,
@@ -1457,9 +1489,9 @@
      "url": "https://www.cheapshark.com/redirect?dealID=xNnM2EBxJHwUuUHr7FdQxUGDVw7QGPGY1GX3ttyNrhg%3D"
     },
     {
-     "store": "GreenManGaming",
-     "price": 2500,
-     "url": "https://www.cheapshark.com/redirect?dealID=taPszCv8NiJbxKKNqfWsA5wc4WklFykCp7yUf9DURbA%3D"
+     "store": "WinGameStore",
+     "price": 2490,
+     "url": "https://www.cheapshark.com/redirect?dealID=%2FgNU7XVq4DEanFxQxG8ibD2kJl9EHuEY%2Bw%2FQHcgRYfc%3D"
     }
    ],
    "lowest": 330,
@@ -1708,38 +1740,6 @@
    "desc": "Winner of over 80 awards, CONTROL is a visually stunning third-person action-adventure that will keep you on the edge of your seat.",
    "rel": "2020-08-27",
    "url": "https://www.cheapshark.com/redirect?dealID=OONiF331%2FY%2FJ5L0WI0QS%2F59RqU%2BK7AdIrv7UOnDvQXs%3D"
-  },
-  {
-   "id": 429,
-   "title": "Hitman: Blood Money",
-   "genre": "Action",
-   "plat": "Steam",
-   "sale": 330,
-   "normal": 3330,
-   "hue": 293,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 330,
-     "url": "https://www.cheapshark.com/redirect?dealID=2UqLyfZAFXpy7n5Uf9v2xwgCFKdnEQqVLvt6%2FkOSuYg%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 330,
-     "url": "https://www.cheapshark.com/redirect?dealID=hz69tD7igaue5tPP9YlHRZTYhYSKEIubJSTVR3Sa2NA%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 3330,
-     "url": "https://www.cheapshark.com/redirect?dealID=suoLZ7dpxNkzJceRENOCjNrw8Z5FaRszPApZbMk6aqg%3D"
-    }
-   ],
-   "lowest": 330,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/6860/header.jpg",
-   "desc": "Money Talks. Silence Pays. Prepare to Make a Killing. When assassins from Agent 47's contract agency, The ICA, are eliminated in a series of hits, it seems a larger, more powerful agency has entered the fray. Sensing he...",
-   "rel": "2007-03-15",
-   "url": "https://www.cheapshark.com/redirect?dealID=2UqLyfZAFXpy7n5Uf9v2xwgCFKdnEQqVLvt6%2FkOSuYg%3D"
   }
  ],
  "news": [
@@ -2171,6 +2171,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
   },
   {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
+  },
+  {
    "id": 1160700,
    "title": "Particle Wars",
    "usd": 0.84,
@@ -2189,6 +2199,16 @@
    "genre": "Racing",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/621830/header.jpg"
+  },
+  {
+   "id": 773740,
+   "title": "Overpass",
+   "usd": 0.99,
+   "usdNormal": 19.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 245,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg"
   },
   {
    "id": 1233570,
@@ -4351,26 +4371,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
-   "id": 2973580,
-   "title": "Hidden FPS Shooting Top-Down 3D",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Shooter",
-   "hue": 167,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2973580/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4404,6 +4404,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
+   "id": 5676360,
+   "title": "星际自由港",
+   "usd": 7.19,
+   "usdNormal": 11.99,
+   "off": 40,
+   "endsAt": 1799085643000,
+   "genre": "Action",
+   "hue": 58,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5676360/header.jpg"
+  },
+  {
    "id": 1086940,
    "title": "Baldur's Gate 3",
    "usd": 38.99,
@@ -4415,17 +4426,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg"
   },
   {
-   "id": 4781800,
-   "title": "Zoocatchers",
-   "usd": 5.19,
-   "usdNormal": 7.99,
-   "off": 35,
-   "endsAt": 1798480815000,
-   "genre": "Action",
-   "hue": 277,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4781800/header.jpg"
-  },
-  {
    "id": 1245620,
    "title": "ELDEN RING",
    "usd": 38.99,
@@ -4435,6 +4435,17 @@
    "genre": "Action",
    "hue": 178,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
+  },
+  {
+   "id": 4781800,
+   "title": "Zoocatchers",
+   "usd": 5.19,
+   "usdNormal": 7.99,
+   "off": 35,
+   "endsAt": 1798480815000,
+   "genre": "Action",
+   "hue": 277,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4781800/header.jpg"
   },
   {
    "id": 4435490,
@@ -4492,6 +4503,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/873270/header.jpg"
   },
   {
+   "id": 5678940,
+   "title": "Nostalgia OS",
+   "usd": 1.49,
+   "usdNormal": 1.99,
+   "off": 25,
+   "endsAt": 1799085631000,
+   "genre": "Action",
+   "hue": 138,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5678940/header.jpg"
+  },
+  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4501,28 +4523,6 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
-  },
-  {
-   "id": 3629570,
-   "title": "Red Core Division",
-   "usd": 3.74,
-   "usdNormal": 4.99,
-   "off": 25,
-   "endsAt": 1798480835000,
-   "genre": "Action",
-   "hue": 71,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3629570/header.jpg"
-  },
-  {
-   "id": 3556350,
-   "title": "DRAFTYCAR 2",
-   "usd": 11.99,
-   "usdNormal": 14.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 126,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3556350/header.jpg"
   },
   {
    "id": 4068370,
@@ -4536,17 +4536,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4068370/header.jpg"
   },
   {
-   "id": 5311470,
-   "title": "Popwork",
-   "usd": 2.39,
-   "usdNormal": 2.99,
-   "off": 20,
-   "endsAt": 1798480853000,
-   "genre": "Action",
-   "hue": 122,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5311470/header.jpg"
-  },
-  {
    "id": 5332210,
    "title": "SUSHISNK",
    "usd": 3.99,
@@ -4558,28 +4547,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5332210/header.jpg"
   },
   {
-   "id": 5336520,
-   "title": "DeadFront",
-   "usd": 4.79,
-   "usdNormal": 5.99,
-   "off": 20,
-   "endsAt": 1798480813000,
-   "genre": "Action",
-   "hue": 261,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5336520/header.jpg"
-  },
-  {
-   "id": 5504360,
-   "title": "Raise the Army From Zero Tactical RPG",
-   "usd": 11.99,
-   "usdNormal": 14.99,
-   "off": 20,
-   "endsAt": 1799085646000,
-   "genre": "RPG",
-   "hue": 222,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5504360/header.jpg"
-  },
-  {
    "id": 5633030,
    "title": "Card Werewolf: Buzzrow Academy",
    "usd": 3.99,
@@ -4589,6 +4556,28 @@
    "genre": "Action",
    "hue": 154,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5633030/header.jpg"
+  },
+  {
+   "id": 5641170,
+   "title": "Idle Isle",
+   "usd": 2.39,
+   "usdNormal": 2.99,
+   "off": 20,
+   "endsAt": 1798567244000,
+   "genre": "Action",
+   "hue": 247,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5641170/header.jpg"
+  },
+  {
+   "id": 5685030,
+   "title": "DOPAGAKI FINAL FLASH",
+   "usd": 2.39,
+   "usdNormal": 2.99,
+   "off": 20,
+   "endsAt": 1799172002000,
+   "genre": "Action",
+   "hue": 298,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5685030/header.jpg"
   },
   {
    "id": 1799840,
@@ -4646,17 +4635,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5028130/header.jpg"
   },
   {
-   "id": 5128700,
-   "title": "JUST SHOVEL IT!",
-   "usd": 8.49,
-   "usdNormal": 9.99,
-   "off": 15,
-   "endsAt": 1799085618000,
-   "genre": "Action",
-   "hue": 85,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5128700/header.jpg"
-  },
-  {
    "id": 5154680,
    "title": "Little Colony",
    "usd": 4.24,
@@ -4668,26 +4646,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5154680/header.jpg"
   },
   {
-   "id": 5630310,
-   "title": "Tank Battle 2026",
+   "id": 5678790,
+   "title": "Open Or Not",
    "usd": 6.79,
    "usdNormal": 7.99,
    "off": 15,
-   "endsAt": 1798480858000,
+   "endsAt": 1798567228000,
    "genre": "Action",
    "hue": 332,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5630310/header.jpg"
-  },
-  {
-   "id": 4628340,
-   "title": "Color Cruiser",
-   "usd": 3.59,
-   "usdNormal": 3.99,
-   "off": 10,
-   "endsAt": 1798480805000,
-   "genre": "Action",
-   "hue": 176,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4628340/header.jpg"
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5678790/header.jpg"
   },
   {
    "id": 5465260,
@@ -4712,6 +4679,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5538470/header.jpg"
   },
   {
+   "id": 5659500,
+   "title": "Cinder Vigil",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1799172034000,
+   "genre": "Action",
+   "hue": 136,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5659500/header.jpg"
+  },
+  {
+   "id": 5695110,
+   "title": "Foxfire Shrine Panic",
+   "usd": 6.29,
+   "usdNormal": 6.99,
+   "off": 10,
+   "endsAt": 1799172019000,
+   "genre": "Action",
+   "hue": 181,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695110/header.jpg"
+  },
+  {
    "id": 1391530,
    "title": "Mud and Blood",
    "usd": 12.99,
@@ -4730,6 +4719,16 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
+  },
+  {
+   "id": 3044780,
+   "title": "Code: Stella",
+   "usd": 2.99,
+   "usdNormal": 2.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 312,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3044780/header.jpg"
   },
   {
    "id": 4021090,
@@ -4762,16 +4761,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 4483600,
-   "title": "Non-League Manager",
-   "usd": 19.99,
-   "usdNormal": 19.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 268,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4483600/header.jpg"
-  },
-  {
    "id": 5057880,
    "title": "RE:CHAINED ~Links of Redemption~",
    "usd": 13.99,
@@ -4802,6 +4791,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
+   "id": 5396670,
+   "title": "Bird Hockey League",
+   "usd": 5.99,
+   "usdNormal": 5.99,
+   "off": 0,
+   "genre": "Sports",
+   "hue": 21,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5396670/header.jpg"
+  },
+  {
    "id": 5470330,
    "title": "Dark Sanctum",
    "usd": 9.99,
@@ -4822,14 +4821,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5575170/header.jpg"
   },
   {
-   "id": 5580150,
-   "title": "Next Door Troubles",
-   "usd": 1.99,
-   "usdNormal": 1.99,
+   "id": 5663280,
+   "title": "Driving Home for Christmas",
+   "usd": 4.99,
+   "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 241,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5580150/header.jpg"
+   "hue": 307,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5663280/header.jpg"
   }
  ]
 }
