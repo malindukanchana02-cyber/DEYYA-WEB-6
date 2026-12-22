@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:57:11.391Z",
+ "updated": "2026-12-22T13:04:59.419Z",
  "rate": 332.99,
  "games": [
   {
@@ -1744,6 +1744,96 @@
  ],
  "news": [
   {
+   "id": 200175788,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-22T12:00:20.000Z",
+   "g": {
+    "id": 300310808,
+    "genre": "Action",
+    "hue": 128
+   }
+  },
+  {
+   "id": 200398083,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-22T11:47:35.000Z",
+   "g": {
+    "id": 300411158,
+    "genre": "Action",
+    "hue": 38
+   }
+  },
+  {
+   "id": 200417165,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-22T11:43:27.000Z",
+   "g": {
+    "id": 300246861,
+    "genre": "Action",
+    "hue": 261
+   }
+  },
+  {
+   "id": 200258300,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-22T11:37:00.000Z",
+   "g": {
+    "id": 300469118,
+    "genre": "Adventure",
+    "hue": 38
+   }
+  },
+  {
+   "id": 200605279,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-22T11:30:00.000Z",
+   "g": {
+    "id": 300192208,
+    "genre": "Action",
+    "hue": 328
+   }
+  },
+  {
+   "id": 200057109,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-22T10:35:20.000Z",
+   "g": {
+    "id": 300688688,
+    "genre": "RPG",
+    "hue": 8
+   }
+  },
+  {
    "id": 200322855,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1876,96 +1966,6 @@
     "id": 300378154,
     "genre": "Action",
     "hue": 154
-   }
-  },
-  {
-   "id": 200651468,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T17:35:59.000Z",
-   "g": {
-    "id": 300034693,
-    "genre": "Action",
-    "hue": 133
-   }
-  },
-  {
-   "id": 200439558,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-21T17:20:50.000Z",
-   "g": {
-    "id": 300492372,
-    "genre": "Simulation",
-    "hue": 252
-   }
-  },
-  {
-   "id": 200434652,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T17:00:46.000Z",
-   "g": {
-    "id": 300734586,
-    "genre": "Simulation",
-    "hue": 186
-   }
-  },
-  {
-   "id": 200475360,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T16:40:47.000Z",
-   "g": {
-    "id": 300878526,
-    "genre": "Action",
-    "hue": 126
-   }
-  },
-  {
-   "id": 200430104,
-   "cat": "REVIEW",
-   "col": "#b58aff",
-   "title": "Logitech G Pro X3 Superstrike review",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T16:37:30.000Z",
-   "g": {
-    "id": 300022559,
-    "genre": "Action",
-    "hue": 239
-   }
-  },
-  {
-   "id": 200872648,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Lady Gaga Won’t Sing In The Witcher 4, But You’ll Be Impressed By Her Presence, Director Says",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-21T16:32:17.000Z",
-   "g": {
-    "id": 300867183,
-    "genre": "RPG",
-    "hue": 303
    }
   }
  ],
@@ -2169,16 +2169,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4371,6 +4361,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4437,17 +4437,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 4781800,
-   "title": "Zoocatchers",
-   "usd": 5.19,
-   "usdNormal": 7.99,
-   "off": 35,
-   "endsAt": 1798480815000,
-   "genre": "Action",
-   "hue": 277,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4781800/header.jpg"
-  },
-  {
    "id": 4435490,
    "title": "Call of Duty®: Modern Warfare® 4",
    "usd": 48.99,
@@ -4459,15 +4448,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
-   "id": 5457150,
-   "title": "Hopwood",
-   "usd": 3.49,
-   "usdNormal": 4.99,
+   "id": 5577780,
+   "title": "LOOT MULE",
+   "usd": 4.89,
+   "usdNormal": 6.99,
    "off": 30,
-   "endsAt": 1799085632000,
+   "endsAt": 1799172006000,
    "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5457150/header.jpg"
+   "hue": 73,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5577780/header.jpg"
   },
   {
    "id": 2288340,
@@ -4492,17 +4481,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
   },
   {
-   "id": 873270,
-   "title": "Rolled Out!",
-   "usd": 14.99,
-   "usdNormal": 19.99,
-   "off": 25,
-   "endsAt": 1798480805000,
-   "genre": "Action",
-   "hue": 111,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/873270/header.jpg"
-  },
-  {
    "id": 5678940,
    "title": "Nostalgia OS",
    "usd": 1.49,
@@ -4525,26 +4503,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 4068370,
-   "title": "Medieval Prison Cell Simulator",
-   "usd": 2.99,
-   "usdNormal": 3.74,
+   "id": 5499100,
+   "title": "Whimsy Woods",
+   "usd": 4.79,
+   "usdNormal": 5.99,
    "off": 20,
-   "endsAt": 1798480834000,
-   "genre": "Simulation",
-   "hue": 100,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4068370/header.jpg"
-  },
-  {
-   "id": 5332210,
-   "title": "SUSHISNK",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1799085634000,
+   "endsAt": 1799172023000,
    "genre": "Action",
-   "hue": 158,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5332210/header.jpg"
+   "hue": 177,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5499100/header.jpg"
   },
   {
    "id": 5633030,
@@ -4602,48 +4569,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
-   "id": 4433840,
-   "title": "Starlit Archive: Idle Collector",
-   "usd": 5.94,
-   "usdNormal": 6.99,
+   "id": 4556500,
+   "title": "JASON, Coming of Age - Lexie Loft",
+   "usd": 10.19,
+   "usdNormal": 11.99,
    "off": 15,
-   "endsAt": 1799085614000,
+   "endsAt": 1799172007000,
    "genre": "Action",
-   "hue": 358,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4433840/header.jpg"
+   "hue": 243,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4556500/header.jpg"
   },
   {
-   "id": 4634150,
-   "title": "Grape Stomper",
-   "usd": 5.09,
-   "usdNormal": 5.99,
+   "id": 5588290,
+   "title": "JUST CLIMB, AI!",
+   "usd": 7.64,
+   "usdNormal": 8.99,
+   "off": 15,
+   "endsAt": 1798826432000,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5588290/header.jpg"
+  },
+  {
+   "id": 5661840,
+   "title": "Assign",
+   "usd": 3.39,
+   "usdNormal": 3.99,
    "off": 15,
    "endsAt": 1799085610000,
    "genre": "Action",
-   "hue": 73,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4634150/header.jpg"
-  },
-  {
-   "id": 5028130,
-   "title": "The Callahan Curse",
-   "usd": 21.24,
-   "usdNormal": 24.99,
-   "off": 15,
-   "endsAt": 1799085622000,
-   "genre": "Action",
-   "hue": 307,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5028130/header.jpg"
-  },
-  {
-   "id": 5154680,
-   "title": "Little Colony",
-   "usd": 4.24,
-   "usdNormal": 4.99,
-   "off": 15,
-   "endsAt": 1798480857000,
-   "genre": "Action",
-   "hue": 124,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5154680/header.jpg"
+   "hue": 343,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5661840/header.jpg"
   },
   {
    "id": 5678790,
@@ -4677,6 +4633,28 @@
    "genre": "Action",
    "hue": 58,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5538470/header.jpg"
+  },
+  {
+   "id": 5552700,
+   "title": "Heaven's Wrath Chess Sage",
+   "usd": 3.59,
+   "usdNormal": 3.99,
+   "off": 10,
+   "endsAt": 1799172011000,
+   "genre": "Action",
+   "hue": 67,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5552700/header.jpg"
+  },
+  {
+   "id": 5609790,
+   "title": "PAW PARADISE Strip Memory",
+   "usd": 6.29,
+   "usdNormal": 6.99,
+   "off": 10,
+   "endsAt": 1798826429000,
+   "genre": "Action",
+   "hue": 328,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5609790/header.jpg"
   },
   {
    "id": 5659500,
@@ -4731,14 +4709,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3044780/header.jpg"
   },
   {
-   "id": 4021090,
-   "title": "ALPENGLIDE",
-   "usd": 4.99,
-   "usdNormal": 4.99,
+   "id": 4165870,
+   "title": "Steam Controller",
+   "usd": 99,
+   "usdNormal": 99,
    "off": 0,
    "genre": "Action",
-   "hue": 319,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4021090/header.jpg"
+   "hue": 100,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
   },
   {
    "id": 4165890,
@@ -4759,6 +4737,16 @@
    "genre": "Action",
    "hue": 71,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
+  },
+  {
+   "id": 4919750,
+   "title": "Sea of Silence",
+   "usd": 3.99,
+   "usdNormal": 3.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 329,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4919750/header.jpg"
   },
   {
    "id": 5057880,
@@ -4821,6 +4809,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5575170/header.jpg"
   },
   {
+   "id": 5595470,
+   "title": "Whale Community",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 42,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5595470/header.jpg"
+  },
+  {
+   "id": 5624730,
+   "title": "CUBE KINGDOM",
+   "usd": 1,
+   "usdNormal": 1,
+   "off": 0,
+   "genre": "Action",
+   "hue": 304,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5624730/header.jpg"
+  },
+  {
    "id": 5663280,
    "title": "Driving Home for Christmas",
    "usd": 4.99,
@@ -4829,6 +4837,16 @@
    "genre": "Action",
    "hue": 307,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5663280/header.jpg"
+  },
+  {
+   "id": 5802410,
+   "title": "懒人挂机修仙传",
+   "usd": 1.99,
+   "usdNormal": 1.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 277,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5802410/header.jpg"
   }
  ]
 }
