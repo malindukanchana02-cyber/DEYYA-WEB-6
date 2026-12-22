@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:49:41.802Z",
+ "updated": "2026-12-22T01:08:01.864Z",
  "rate": 332.99,
  "games": [
   {
@@ -41,7 +41,7 @@
    "sale": 7070,
    "normal": 14310,
    "hue": 317,
-   "rating": 4.6,
+   "rating": 4.65,
    "offers": [
     {
      "store": "Fanatical",
@@ -1744,6 +1744,36 @@
  ],
  "news": [
   {
+   "id": 200322855,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The Half-Life 3 subreddit has gone feral",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T23:55:03.000Z",
+   "g": {
+    "id": 300096491,
+    "genre": "Action",
+    "hue": 11
+   }
+  },
+  {
+   "id": 200492315,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-21T22:16:23.000Z",
+   "g": {
+    "id": 300648039,
+    "genre": "Action",
+    "hue": 39
+   }
+  },
+  {
    "id": 200497206,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1936,36 +1966,6 @@
     "id": 300867183,
     "genre": "RPG",
     "hue": 303
-   }
-  },
-  {
-   "id": 200077892,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
-   "sum": "",
-   "nolink": true,
-   "src": "GameSpot",
-   "date": "2026-12-21T16:09:46.000Z",
-   "g": {
-    "id": 300739086,
-    "genre": "Adventure",
-    "hue": 6
-   }
-  },
-  {
-   "id": 200551467,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-21T15:51:38.000Z",
-   "g": {
-    "id": 300139249,
-    "genre": "Action",
-    "hue": 289
    }
   }
  ],
@@ -2169,16 +2169,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4371,6 +4361,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4415,6 +4415,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5563690/header.jpg"
   },
   {
+   "id": 5421520,
+   "title": "EAT Your Way Out",
+   "usd": 2.47,
+   "usdNormal": 3.99,
+   "off": 38,
+   "endsAt": 1799085648000,
+   "genre": "Action",
+   "hue": 80,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5421520/header.jpg"
+  },
+  {
    "id": 1086940,
    "title": "Baldur's Gate 3",
    "usd": 38.99,
@@ -4424,6 +4435,17 @@
    "genre": "Action",
    "hue": 278,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg"
+  },
+  {
+   "id": 4781800,
+   "title": "Zoocatchers",
+   "usd": 5.19,
+   "usdNormal": 7.99,
+   "off": 35,
+   "endsAt": 1798480815000,
+   "genre": "Action",
+   "hue": 277,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4781800/header.jpg"
   },
   {
    "id": 1245620,
@@ -4481,6 +4503,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5378420/header.jpg"
   },
   {
+   "id": 873270,
+   "title": "Rolled Out!",
+   "usd": 14.99,
+   "usdNormal": 19.99,
+   "off": 25,
+   "endsAt": 1798480805000,
+   "genre": "Action",
+   "hue": 111,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/873270/header.jpg"
+  },
+  {
    "id": 3629570,
    "title": "Red Core Division",
    "usd": 3.74,
@@ -4514,15 +4547,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3556350/header.jpg"
   },
   {
-   "id": 4953640,
-   "title": "Shoot Some Rocks",
-   "usd": 3.19,
-   "usdNormal": 3.99,
+   "id": 4068370,
+   "title": "Medieval Prison Cell Simulator",
+   "usd": 2.99,
+   "usdNormal": 3.74,
    "off": 20,
-   "endsAt": 1799085634000,
-   "genre": "Action",
-   "hue": 3,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4953640/header.jpg"
+   "endsAt": 1798480834000,
+   "genre": "Simulation",
+   "hue": 100,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4068370/header.jpg"
   },
   {
    "id": 5311470,
@@ -4534,6 +4567,17 @@
    "genre": "Action",
    "hue": 122,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5311470/header.jpg"
+  },
+  {
+   "id": 5332210,
+   "title": "SUSHISNK",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1799085634000,
+   "genre": "Action",
+   "hue": 158,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5332210/header.jpg"
   },
   {
    "id": 5448320,
@@ -4556,17 +4600,6 @@
    "genre": "RPG",
    "hue": 222,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5504360/header.jpg"
-  },
-  {
-   "id": 5535290,
-   "title": "RINO RUSH 2",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1799085617000,
-   "genre": "Action",
-   "hue": 106,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5535290/header.jpg"
   },
   {
    "id": 5637710,
@@ -4613,6 +4646,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3124600/header.jpg"
   },
   {
+   "id": 4433840,
+   "title": "Starlit Archive: Idle Collector",
+   "usd": 5.94,
+   "usdNormal": 6.99,
+   "off": 15,
+   "endsAt": 1799085614000,
+   "genre": "Action",
+   "hue": 358,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4433840/header.jpg"
+  },
+  {
+   "id": 4634150,
+   "title": "Grape Stomper",
+   "usd": 5.09,
+   "usdNormal": 5.99,
+   "off": 15,
+   "endsAt": 1799085610000,
+   "genre": "Action",
+   "hue": 73,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4634150/header.jpg"
+  },
+  {
    "id": 5128700,
    "title": "JUST SHOVEL IT!",
    "usd": 8.49,
@@ -4622,6 +4677,17 @@
    "genre": "Action",
    "hue": 85,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5128700/header.jpg"
+  },
+  {
+   "id": 5154680,
+   "title": "Little Colony",
+   "usd": 4.24,
+   "usdNormal": 4.99,
+   "off": 15,
+   "endsAt": 1798480857000,
+   "genre": "Action",
+   "hue": 124,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5154680/header.jpg"
   },
   {
    "id": 5595110,
@@ -4635,17 +4701,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5595110/header.jpg"
   },
   {
-   "id": 5629270,
-   "title": "Retro District - Game Store Simulator",
-   "usd": 8.49,
-   "usdNormal": 9.99,
-   "off": 15,
-   "endsAt": 1798480805000,
-   "genre": "Simulation",
-   "hue": 274,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5629270/header.jpg"
-  },
-  {
    "id": 5630310,
    "title": "Tank Battle 2026",
    "usd": 6.79,
@@ -4657,26 +4712,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5630310/header.jpg"
   },
   {
-   "id": 4610140,
-   "title": "Birdflop",
-   "usd": 7.19,
-   "usdNormal": 7.99,
+   "id": 4628340,
+   "title": "Color Cruiser",
+   "usd": 3.59,
+   "usdNormal": 3.99,
    "off": 10,
-   "endsAt": 1798480823000,
+   "endsAt": 1798480805000,
    "genre": "Action",
-   "hue": 328,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4610140/header.jpg"
-  },
-  {
-   "id": 4651290,
-   "title": "Parasomnia Verum 2",
-   "usd": 6.29,
-   "usdNormal": 6.99,
-   "off": 10,
-   "endsAt": 1799085645000,
-   "genre": "Action",
-   "hue": 2,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4651290/header.jpg"
+   "hue": 176,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4628340/header.jpg"
   },
   {
    "id": 5674600,
@@ -4818,16 +4862,6 @@
    "genre": "Action",
    "hue": 169,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5675220/header.jpg"
-  },
-  {
-   "id": 5734950,
-   "title": "100 Sloths in Xmas Village",
-   "usd": 1.8,
-   "usdNormal": 1.8,
-   "off": 0,
-   "genre": "Action",
-   "hue": 294,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5734950/header.jpg"
   }
  ]
 }
