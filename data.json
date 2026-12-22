@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:57:25.994Z",
+ "updated": "2026-12-22T07:13:14.272Z",
  "rate": 332.99,
  "games": [
   {
@@ -1437,6 +1437,38 @@
    "url": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D"
   },
   {
+   "id": 193934,
+   "title": "Alan Wake",
+   "genre": "Action",
+   "plat": "GameBillet",
+   "sale": 400,
+   "normal": 4990,
+   "hue": 204,
+   "rating": 4.4,
+   "offers": [
+    {
+     "store": "GameBillet",
+     "price": 400,
+     "url": "https://www.cheapshark.com/redirect?dealID=1Lglhss2idRNmdqu1kRqJddplRkQD4j%2BKFLv%2BefD8YU%3D"
+    },
+    {
+     "store": "Steam",
+     "price": 500,
+     "url": "https://www.cheapshark.com/redirect?dealID=xNnM2EBxJHwUuUHr7FdQxUGDVw7QGPGY1GX3ttyNrhg%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 2500,
+     "url": "https://www.cheapshark.com/redirect?dealID=taPszCv8NiJbxKKNqfWsA5wc4WklFykCp7yUf9DURbA%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/108710/header.jpg",
+   "desc": "A Dark Presence stalks the small town of Bright Falls, pushing Alan Wake to the brink of sanity in his fight to unravel the mystery and save his love.",
+   "rel": "2012-02-16",
+   "url": "https://www.cheapshark.com/redirect?dealID=1Lglhss2idRNmdqu1kRqJddplRkQD4j%2BKFLv%2BefD8YU%3D"
+  },
+  {
    "id": 318721,
    "title": "Last Man Sitting",
    "genre": "Action",
@@ -1494,38 +1526,6 @@
    "desc": "The Witcher 3: Wild Hunt — Remastered modernizes the acclaimed role-playing game with a range of upgrades and enhancements. Become monster slayer for hire Geralt of Rivia and journey across a dark fantasy open world in...",
    "rel": "2015-05-18",
    "url": "https://www.cheapshark.com/redirect?dealID=OR%2BVz0QIAULaNU5tjUdvoTs3iqGm6lodrS%2BXzXvxPXg%3D"
-  },
-  {
-   "id": 193934,
-   "title": "Alan Wake",
-   "genre": "Action",
-   "plat": "GameBillet",
-   "sale": 400,
-   "normal": 4990,
-   "hue": 204,
-   "rating": 4.4,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 400,
-     "url": "https://www.cheapshark.com/redirect?dealID=1Lglhss2idRNmdqu1kRqJddplRkQD4j%2BKFLv%2BefD8YU%3D"
-    },
-    {
-     "store": "Steam",
-     "price": 500,
-     "url": "https://www.cheapshark.com/redirect?dealID=xNnM2EBxJHwUuUHr7FdQxUGDVw7QGPGY1GX3ttyNrhg%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 2500,
-     "url": "https://www.cheapshark.com/redirect?dealID=taPszCv8NiJbxKKNqfWsA5wc4WklFykCp7yUf9DURbA%3D"
-    }
-   ],
-   "lowest": 330,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/108710/header.jpg",
-   "desc": "A Dark Presence stalks the small town of Bright Falls, pushing Alan Wake to the brink of sanity in his fight to unravel the mystery and save his love.",
-   "rel": "2012-02-16",
-   "url": "https://www.cheapshark.com/redirect?dealID=1Lglhss2idRNmdqu1kRqJddplRkQD4j%2BKFLv%2BefD8YU%3D"
   },
   {
    "id": 203387,
@@ -2169,16 +2169,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4371,6 +4361,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
   },
   {
+   "id": 2973580,
+   "title": "Hidden FPS Shooting Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Shooter",
+   "hue": 167,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2973580/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4402,17 +4402,6 @@
    "genre": "Action",
    "hue": 246,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
-  },
-  {
-   "id": 5563690,
-   "title": "Jelly Heads",
-   "usd": 3.59,
-   "usdNormal": 5.99,
-   "off": 40,
-   "endsAt": 1799085625000,
-   "genre": "Action",
-   "hue": 185,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5563690/header.jpg"
   },
   {
    "id": 1086940,
@@ -4490,17 +4479,6 @@
    "genre": "Action",
    "hue": 165,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
-  },
-  {
-   "id": 5378420,
-   "title": "KUROHI",
-   "usd": 14.05,
-   "usdNormal": 18.99,
-   "off": 26,
-   "endsAt": 1799085641000,
-   "genre": "Action",
-   "hue": 16,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5378420/header.jpg"
   },
   {
    "id": 873270,
@@ -4591,17 +4569,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5336520/header.jpg"
   },
   {
-   "id": 5448320,
-   "title": "Sheep Loop",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1798480847000,
-   "genre": "Action",
-   "hue": 233,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5448320/header.jpg"
-  },
-  {
    "id": 5504360,
    "title": "Raise the Army From Zero Tactical RPG",
    "usd": 11.99,
@@ -4613,15 +4580,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5504360/header.jpg"
   },
   {
-   "id": 5637710,
-   "title": "ORB1TAL: Fragment",
-   "usd": 4.79,
-   "usdNormal": 5.99,
+   "id": 5633030,
+   "title": "Card Werewolf: Buzzrow Academy",
+   "usd": 3.99,
+   "usdNormal": 4.99,
    "off": 20,
-   "endsAt": 1799085627000,
+   "endsAt": 1799085656000,
    "genre": "Action",
-   "hue": 267,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5637710/header.jpg"
+   "hue": 154,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5633030/header.jpg"
   },
   {
    "id": 1799840,
@@ -4644,17 +4611,6 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
-  },
-  {
-   "id": 3124600,
-   "title": "of the Devil - Episode 3",
-   "usd": 8.49,
-   "usdNormal": 9.99,
-   "off": 15,
-   "endsAt": 1798480847000,
-   "genre": "Action",
-   "hue": 67,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3124600/header.jpg"
   },
   {
    "id": 4433840,
@@ -4712,17 +4668,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5154680/header.jpg"
   },
   {
-   "id": 5595110,
-   "title": "Little Shit Farm",
-   "usd": 7.64,
-   "usdNormal": 8.99,
-   "off": 15,
-   "endsAt": 1798480849000,
-   "genre": "Action",
-   "hue": 68,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5595110/header.jpg"
-  },
-  {
    "id": 5630310,
    "title": "Tank Battle 2026",
    "usd": 6.79,
@@ -4745,6 +4690,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4628340/header.jpg"
   },
   {
+   "id": 5465260,
+   "title": "Snow and Loathing",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1798480821000,
+   "genre": "Action",
+   "hue": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5465260/header.jpg"
+  },
+  {
+   "id": 5538470,
+   "title": "SCRAPFLUX",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1798480825000,
+   "genre": "Action",
+   "hue": 58,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5538470/header.jpg"
+  },
+  {
    "id": 1391530,
    "title": "Mud and Blood",
    "usd": 12.99,
@@ -4763,6 +4730,16 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
+  },
+  {
+   "id": 4021090,
+   "title": "ALPENGLIDE",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 319,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4021090/header.jpg"
   },
   {
    "id": 4165890,
@@ -4795,14 +4772,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4483600/header.jpg"
   },
   {
-   "id": 4844410,
-   "title": "Dream Disorder",
+   "id": 5057880,
+   "title": "RE:CHAINED ~Links of Redemption~",
+   "usd": 13.99,
+   "usdNormal": 13.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 288,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5057880/header.jpg"
+  },
+  {
+   "id": 5166400,
+   "title": "Meow Harvest",
    "usd": 9.99,
    "usdNormal": 9.99,
    "off": 0,
    "genre": "Action",
-   "hue": 309,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4844410/header.jpg"
+   "hue": 17,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5166400/header.jpg"
   },
   {
    "id": 5246700,
@@ -4813,6 +4800,16 @@
    "genre": "Action",
    "hue": 130,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
+  },
+  {
+   "id": 5470330,
+   "title": "Dark Sanctum",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 7,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5470330/header.jpg"
   },
   {
    "id": 5575170,
@@ -4833,16 +4830,6 @@
    "genre": "Action",
    "hue": 241,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5580150/header.jpg"
-  },
-  {
-   "id": 5675220,
-   "title": "Tinksmith",
-   "usd": 1.99,
-   "usdNormal": 1.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 169,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5675220/header.jpg"
   }
  ]
 }
