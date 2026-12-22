@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:08:01.864Z",
+ "updated": "2026-12-22T03:57:25.994Z",
  "rate": 332.99,
  "games": [
   {
@@ -2171,6 +2171,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
   },
   {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
+  },
+  {
    "id": 1160700,
    "title": "Particle Wars",
    "usd": 0.84,
@@ -2189,16 +2199,6 @@
    "genre": "Racing",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/621830/header.jpg"
-  },
-  {
-   "id": 773740,
-   "title": "Overpass",
-   "usd": 0.99,
-   "usdNormal": 19.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 245,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg"
   },
   {
    "id": 1233570,
@@ -4415,17 +4415,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5563690/header.jpg"
   },
   {
-   "id": 5421520,
-   "title": "EAT Your Way Out",
-   "usd": 2.47,
-   "usdNormal": 3.99,
-   "off": 38,
-   "endsAt": 1799085648000,
-   "genre": "Action",
-   "hue": 80,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5421520/header.jpg"
-  },
-  {
    "id": 1086940,
    "title": "Baldur's Gate 3",
    "usd": 38.99,
@@ -4468,6 +4457,17 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
+  },
+  {
+   "id": 5457150,
+   "title": "Hopwood",
+   "usd": 3.49,
+   "usdNormal": 4.99,
+   "off": 30,
+   "endsAt": 1799085632000,
+   "genre": "Action",
+   "hue": 166,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5457150/header.jpg"
   },
   {
    "id": 2288340,
@@ -4514,17 +4514,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/873270/header.jpg"
   },
   {
-   "id": 3629570,
-   "title": "Red Core Division",
-   "usd": 3.74,
-   "usdNormal": 4.99,
-   "off": 25,
-   "endsAt": 1798480835000,
-   "genre": "Action",
-   "hue": 71,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3629570/header.jpg"
-  },
-  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4534,6 +4523,17 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
+  },
+  {
+   "id": 3629570,
+   "title": "Red Core Division",
+   "usd": 3.74,
+   "usdNormal": 4.99,
+   "off": 25,
+   "endsAt": 1798480835000,
+   "genre": "Action",
+   "hue": 71,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3629570/header.jpg"
   },
   {
    "id": 3556350,
@@ -4578,6 +4578,17 @@
    "genre": "Action",
    "hue": 158,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5332210/header.jpg"
+  },
+  {
+   "id": 5336520,
+   "title": "DeadFront",
+   "usd": 4.79,
+   "usdNormal": 5.99,
+   "off": 20,
+   "endsAt": 1798480813000,
+   "genre": "Action",
+   "hue": 261,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5336520/header.jpg"
   },
   {
    "id": 5448320,
@@ -4668,6 +4679,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4634150/header.jpg"
   },
   {
+   "id": 5028130,
+   "title": "The Callahan Curse",
+   "usd": 21.24,
+   "usdNormal": 24.99,
+   "off": 15,
+   "endsAt": 1799085622000,
+   "genre": "Action",
+   "hue": 307,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5028130/header.jpg"
+  },
+  {
    "id": 5128700,
    "title": "JUST SHOVEL IT!",
    "usd": 8.49,
@@ -4723,15 +4745,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4628340/header.jpg"
   },
   {
-   "id": 5674600,
-   "title": "Athletics: Summer '96",
-   "usd": 10.79,
-   "usdNormal": 11.99,
-   "off": 10,
-   "endsAt": 1798740012000,
+   "id": 1391530,
+   "title": "Mud and Blood",
+   "usd": 12.99,
+   "usdNormal": 12.99,
+   "off": 0,
    "genre": "Action",
-   "hue": 332,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5674600/header.jpg"
+   "hue": 317,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1391530/header.jpg"
   },
   {
    "id": 1675200,
@@ -4742,16 +4763,6 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
-  },
-  {
-   "id": 4165870,
-   "title": "Steam Controller",
-   "usd": 99,
-   "usdNormal": 99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 100,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
   },
   {
    "id": 4165890,
@@ -4784,26 +4795,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4483600/header.jpg"
   },
   {
-   "id": 4499230,
-   "title": "Loonyland 2: Winter Woods",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 245,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4499230/header.jpg"
-  },
-  {
-   "id": 4669940,
-   "title": "Textures Not Found",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 125,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4669940/header.jpg"
-  },
-  {
    "id": 4844410,
    "title": "Dream Disorder",
    "usd": 9.99,
@@ -4824,14 +4815,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
-   "id": 5557710,
-   "title": "Avatar Legends: The Fighting Game - Winter Support Pack",
+   "id": 5575170,
+   "title": "Tabletop Rogue Playing Game",
    "usd": 4.99,
    "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5557710/header.jpg"
+   "hue": 83,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5575170/header.jpg"
   },
   {
    "id": 5580150,
@@ -4842,16 +4833,6 @@
    "genre": "Action",
    "hue": 241,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5580150/header.jpg"
-  },
-  {
-   "id": 5599090,
-   "title": "Avatar Legends: The Fighting Game - Avatar Aang Movie Stage",
-   "usd": 2.99,
-   "usdNormal": 2.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 127,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5599090/header.jpg"
   },
   {
    "id": 5675220,
