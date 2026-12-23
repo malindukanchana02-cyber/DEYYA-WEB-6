@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:59:31.825Z",
+ "updated": "2026-12-23T21:47:36.799Z",
  "rate": 333.21,
  "games": [
   {
@@ -850,12 +850,17 @@
    "id": 158443,
    "title": "Shadow Tactics: Blades of the Shogun",
    "genre": "Strategy",
-   "plat": "GameBillet",
-   "sale": 950,
+   "plat": "WinGameStore",
+   "sale": 830,
    "normal": 13330,
    "hue": 170,
    "rating": 4.7,
    "offers": [
+    {
+     "store": "WinGameStore",
+     "price": 830,
+     "url": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D"
+    },
     {
      "store": "GameBillet",
      "price": 950,
@@ -865,18 +870,13 @@
      "store": "Fanatical",
      "price": 1060,
      "url": "https://www.cheapshark.com/redirect?dealID=sydEo6waoMDxxNgrUl04MnEntodqKGH6NCgUkBCtObU%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 1330,
-     "url": "https://www.cheapshark.com/redirect?dealID=evPHVt7ofnWKB48WqFd8YaqH6sGGEZO6%2FaJ5%2F80L1YU%3D"
     }
    ],
    "lowest": 660,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/418240/header.jpg",
    "desc": "Shadow Tactics is a hardcore tactical stealth game set in Japan around the Edo period. A new Shogun seizes power over Japan and enforces nationwide peace. In his battle against conspiracy and rebellion, he recruits five...",
    "rel": "2016-12-06",
-   "url": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D"
   },
   {
    "id": 145517,
@@ -1744,6 +1744,21 @@
  ],
  "news": [
   {
+   "id": 200700962,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T19:48:39.000Z",
+   "g": {
+    "id": 300083570,
+    "genre": "Action",
+    "hue": 50
+   }
+  },
+  {
    "id": 200282380,
    "cat": "UPCOMING",
    "col": "#7ee0a0",
@@ -1952,21 +1967,6 @@
     "genre": "Action",
     "hue": 143
    }
-  },
-  {
-   "id": 200042320,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "My favorite game this year is a timely reminder about the importance of human connection",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T03:49:40.000Z",
-   "g": {
-    "id": 300520686,
-    "genre": "Action",
-    "hue": 126
-   }
   }
  ],
  "keys": [
@@ -2169,6 +2169,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4361,16 +4371,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4393,17 +4393,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 1809530,
-   "title": "Renryuu: Ascension",
-   "usd": 6.59,
-   "usdNormal": 14.99,
-   "off": 56,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 55,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1809530/header.jpg"
-  },
-  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4415,15 +4404,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 4705180,
-   "title": "Black Void: HXV",
-   "usd": 1.8,
-   "usdNormal": 3,
+   "id": 756360,
+   "title": "LINCH",
+   "usd": 3.59,
+   "usdNormal": 5.99,
    "off": 40,
-   "endsAt": 1799258421000,
+   "endsAt": 1799258443000,
    "genre": "Action",
-   "hue": 315,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4705180/header.jpg"
+   "hue": 246,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/756360/header.jpg"
   },
   {
    "id": 5541860,
@@ -4437,17 +4426,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5541860/header.jpg"
   },
   {
-   "id": 5573710,
-   "title": "Mass3D",
-   "usd": 1.19,
-   "usdNormal": 1.99,
-   "off": 40,
-   "endsAt": 1799258451000,
-   "genre": "Action",
-   "hue": 13,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5573710/header.jpg"
-  },
-  {
    "id": 5573730,
    "title": "AeroStudio 3D",
    "usd": 1.19,
@@ -4459,15 +4437,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5573730/header.jpg"
   },
   {
-   "id": 5719970,
-   "title": "Dig Addict",
-   "usd": 5.39,
-   "usdNormal": 8.99,
+   "id": 5591880,
+   "title": "Rogue AI Ate My Love Life",
+   "usd": 2.39,
+   "usdNormal": 3.99,
    "off": 40,
-   "endsAt": 1799258448000,
+   "endsAt": 1799258420000,
    "genre": "Action",
-   "hue": 31,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5719970/header.jpg"
+   "hue": 358,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5591880/header.jpg"
+  },
+  {
+   "id": 5605790,
+   "title": "I, TANK",
+   "usd": 4.8,
+   "usdNormal": 8,
+   "off": 40,
+   "endsAt": 1798653655000,
+   "genre": "Action",
+   "hue": 151,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5605790/header.jpg"
   },
   {
    "id": 1086940,
@@ -4492,17 +4481,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 4289520,
-   "title": "Spherelimina",
-   "usd": 7.14,
-   "usdNormal": 10.99,
-   "off": 35,
-   "endsAt": 1798912815000,
-   "genre": "Action",
-   "hue": 145,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4289520/header.jpg"
-  },
-  {
    "id": 5300330,
    "title": "Drift Riot",
    "usd": 10.04,
@@ -4523,17 +4501,6 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
-   "id": 2288340,
-   "title": "ACE COMBAT 8: WINGS OF THEVE",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
    "id": 3156770,
@@ -4558,6 +4525,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
+   "id": 5145160,
+   "title": "Set, Bounce, Cheese!",
+   "usd": 3.74,
+   "usdNormal": 4.99,
+   "off": 25,
+   "endsAt": 1799258405000,
+   "genre": "Action",
+   "hue": 136,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5145160/header.jpg"
+  },
+  {
    "id": 5420820,
    "title": "Manga Shop: Tidy Up!",
    "usd": 4.49,
@@ -4567,17 +4545,6 @@
    "genre": "Action",
    "hue": 48,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5420820/header.jpg"
-  },
-  {
-   "id": 5572070,
-   "title": "Trifactor",
-   "usd": 2.24,
-   "usdNormal": 2.99,
-   "off": 25,
-   "endsAt": 1799258434000,
-   "genre": "Action",
-   "hue": 354,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5572070/header.jpg"
   },
   {
    "id": 2144220,
@@ -4602,6 +4569,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4438840/header.jpg"
   },
   {
+   "id": 4720350,
+   "title": "Ariki",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1799258417000,
+   "genre": "Action",
+   "hue": 166,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4720350/header.jpg"
+  },
+  {
+   "id": 4998980,
+   "title": "Stellar Orbit",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1798653620000,
+   "genre": "Action",
+   "hue": 135,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4998980/header.jpg"
+  },
+  {
    "id": 5174850,
    "title": "Relocate Motorhomes Simulator",
    "usd": 19.99,
@@ -4611,28 +4600,6 @@
    "genre": "Simulation",
    "hue": 302,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5174850/header.jpg"
-  },
-  {
-   "id": 5463680,
-   "title": "Path of Cultivation",
-   "usd": 9.59,
-   "usdNormal": 11.99,
-   "off": 20,
-   "endsAt": 1799258443000,
-   "genre": "Action",
-   "hue": 32,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5463680/header.jpg"
-  },
-  {
-   "id": 5471150,
-   "title": "Useless Spider Idle Simulator",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1798653648000,
-   "genre": "Simulation",
-   "hue": 283,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5471150/header.jpg"
   },
   {
    "id": 1203620,
@@ -4657,15 +4624,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 1828470,
-   "title": "Lost In Socks",
-   "usd": 5.94,
-   "usdNormal": 6.99,
-   "off": 15,
-   "endsAt": 1798653638000,
+   "id": 5335510,
+   "title": "Moon Sweepers",
+   "usd": 7.19,
+   "usdNormal": 8.99,
+   "off": 20,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 120,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1828470/header.jpg"
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
    "id": 3888480,
@@ -4677,6 +4644,17 @@
    "genre": "Action",
    "hue": 125,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3888480/header.jpg"
+  },
+  {
+   "id": 5504880,
+   "title": "PenguinIsland",
+   "usd": 1.69,
+   "usdNormal": 1.99,
+   "off": 15,
+   "endsAt": 1798653616000,
+   "genre": "Action",
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5504880/header.jpg"
   },
   {
    "id": 5623270,
@@ -4701,26 +4679,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5626680/header.jpg"
   },
   {
-   "id": 5640070,
-   "title": "Rafters",
-   "usd": 12.74,
-   "usdNormal": 14.99,
-   "off": 15,
-   "endsAt": 1799258430000,
-   "genre": "Action",
-   "hue": 65,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5640070/header.jpg"
-  },
-  {
-   "id": 4430400,
-   "title": "Little Backpack",
-   "usd": 2.69,
+   "id": 5695310,
+   "title": "Mugkeeper: Tidy Up the Grand Mug Hall!",
+   "usd": 2.54,
    "usdNormal": 2.99,
-   "off": 10,
-   "endsAt": 1798653638000,
+   "off": 15,
+   "endsAt": 1798653612000,
    "genre": "Action",
-   "hue": 42,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4430400/header.jpg"
+   "hue": 358,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695310/header.jpg"
   },
   {
    "id": 5026310,
@@ -4732,6 +4699,17 @@
    "genre": "Action",
    "hue": 132,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5026310/header.jpg"
+  },
+  {
+   "id": 5490130,
+   "title": "Amezida",
+   "usd": 9,
+   "usdNormal": 10,
+   "off": 10,
+   "endsAt": 1799258441000,
+   "genre": "Action",
+   "hue": 325,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5490130/header.jpg"
   },
   {
    "id": 5518400,
@@ -4766,6 +4744,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
+   "id": 4165870,
+   "title": "Steam Controller",
+   "usd": 99,
+   "usdNormal": 99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 100,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
+  },
+  {
    "id": 4165890,
    "title": "Steam Frame",
    "usd": 1059,
@@ -4786,26 +4774,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 4920650,
-   "title": "ROOM by ROOM",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 207,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4920650/header.jpg"
-  },
-  {
-   "id": 5393250,
-   "title": "Keep It Tidy! Tiny Helpers",
-   "usd": 6.99,
-   "usdNormal": 6.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 272,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5393250/header.jpg"
-  },
-  {
    "id": 5565910,
    "title": "Mini Shipping",
    "usd": 5.99,
@@ -4816,14 +4784,34 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5565910/header.jpg"
   },
   {
+   "id": 5623920,
+   "title": "FIREDAMP",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 150,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5623920/header.jpg"
+  },
+  {
    "id": 5625250,
    "title": "SingTogether",
-   "usd": 5,
-   "usdNormal": 5,
+   "usd": 4.99,
+   "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5625250/header.jpg"
+  },
+  {
+   "id": 5673950,
+   "title": "Ho Ho Oh No!",
+   "usd": 6.99,
+   "usdNormal": 6.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 321,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673950/header.jpg"
   },
   {
    "id": 5680000,
