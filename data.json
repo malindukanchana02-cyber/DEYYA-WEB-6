@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:56:30.114Z",
+ "updated": "2026-12-23T18:59:31.825Z",
  "rate": 333.21,
  "games": [
   {
@@ -19,21 +19,6 @@
    "url": "https://store.epicgames.com/en-US/p/[]"
   },
   {
-   "id": 100158445,
-   "title": "Dungeon Clawler",
-   "genre": "RPG",
-   "plat": "Epic",
-   "sale": 0,
-   "normal": 0,
-   "hue": 180,
-   "rating": 0,
-   "today": "free",
-   "endsAt": 1798041600000,
-   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
-   "desc": "Dungeon Clawler",
-   "url": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f"
-  },
-  {
    "id": 100217630,
    "title": "Fortune Seller",
    "genre": "Adventure",
@@ -42,9 +27,8 @@
    "normal": 0,
    "hue": 302,
    "rating": 0,
-   "upcoming": true,
+   "today": "free",
    "endsAt": 1798128000000,
-   "startsAt": 1798041600000,
    "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
    "desc": "Fortune Seller",
    "url": "https://store.epicgames.com/en-US/p/fortune-seller-218103"
@@ -1760,6 +1744,96 @@
  ],
  "news": [
   {
+   "id": 200282380,
+   "cat": "UPCOMING",
+   "col": "#7ee0a0",
+   "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T18:29:09.000Z",
+   "g": {
+    "id": 300076030,
+    "genre": "Action",
+    "hue": 70
+   }
+  },
+  {
+   "id": 200472071,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T17:42:30.000Z",
+   "g": {
+    "id": 300802862,
+    "genre": "Action",
+    "hue": 62
+   }
+  },
+  {
+   "id": 200109686,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T17:23:59.000Z",
+   "g": {
+    "id": 300626403,
+    "genre": "Action",
+    "hue": 3
+   }
+  },
+  {
+   "id": 200209100,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T17:14:57.000Z",
+   "g": {
+    "id": 300067687,
+    "genre": "Action",
+    "hue": 7
+   }
+  },
+  {
+   "id": 200234962,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-23T16:58:10.000Z",
+   "g": {
+    "id": 300471390,
+    "genre": "Action",
+    "hue": 150
+   }
+  },
+  {
+   "id": 200011892,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T15:57:53.000Z",
+   "g": {
+    "id": 300472434,
+    "genre": "Action",
+    "hue": 114
+   }
+  },
+  {
    "id": 200490029,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1892,96 +1966,6 @@
     "id": 300520686,
     "genre": "Action",
     "hue": 126
-   }
-  },
-  {
-   "id": 200385979,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T00:27:32.000Z",
-   "g": {
-    "id": 300371210,
-    "genre": "Shooter",
-    "hue": 50
-   }
-  },
-  {
-   "id": 200208158,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The 6 things we want most from GTA 6 Online",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T00:18:56.000Z",
-   "g": {
-    "id": 300633090,
-    "genre": "Action",
-    "hue": 210
-   }
-  },
-  {
-   "id": 200062855,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-22T22:51:00.000Z",
-   "g": {
-    "id": 300621382,
-    "genre": "Action",
-    "hue": 22
-   }
-  },
-  {
-   "id": 200413223,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-22T21:29:00.000Z",
-   "g": {
-    "id": 300760821,
-    "genre": "Action",
-    "hue": 141
-   }
-  },
-  {
-   "id": 200599868,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Lost Ark players, it's time to get ready for the big handover in January",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-22T21:10:20.000Z",
-   "g": {
-    "id": 300391272,
-    "genre": "Action",
-    "hue": 312
-   }
-  },
-  {
-   "id": 200144726,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "FTC sues Roblox over 'empty promises' about child safety",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-22T19:57:44.000Z",
-   "g": {
-    "id": 300710099,
-    "genre": "Action",
-    "hue": 179
    }
   }
  ],
@@ -2185,16 +2169,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4387,6 +4361,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4442,6 +4426,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4705180/header.jpg"
   },
   {
+   "id": 5541860,
+   "title": "Driftage",
+   "usd": 2.99,
+   "usdNormal": 4.99,
+   "off": 40,
+   "endsAt": 1799258440000,
+   "genre": "Racing",
+   "hue": 182,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5541860/header.jpg"
+  },
+  {
    "id": 5573710,
    "title": "Mass3D",
    "usd": 1.19,
@@ -4464,15 +4459,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5573730/header.jpg"
   },
   {
-   "id": 5672600,
-   "title": "Deep Nebula Mission",
-   "usd": 2.99,
-   "usdNormal": 4.99,
+   "id": 5719970,
+   "title": "Dig Addict",
+   "usd": 5.39,
+   "usdNormal": 8.99,
    "off": 40,
-   "endsAt": 1799258456000,
+   "endsAt": 1799258448000,
    "genre": "Action",
-   "hue": 295,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5672600/header.jpg"
+   "hue": 31,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5719970/header.jpg"
   },
   {
    "id": 1086940,
@@ -4508,6 +4503,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4289520/header.jpg"
   },
   {
+   "id": 5300330,
+   "title": "Drift Riot",
+   "usd": 10.04,
+   "usdNormal": 14.99,
+   "off": 33,
+   "endsAt": 1798653617000,
+   "genre": "Racing",
+   "hue": 299,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5300330/header.jpg"
+  },
+  {
    "id": 4435490,
    "title": "Call of Duty®: Modern Warfare® 4",
    "usd": 48.99,
@@ -4517,50 +4523,6 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
-   "id": 5656840,
-   "title": "Laruaville 18 Collector's Edition",
-   "usd": 13.99,
-   "usdNormal": 19.99,
-   "off": 30,
-   "endsAt": 1798653623000,
-   "genre": "Action",
-   "hue": 85,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5656840/header.jpg"
-  },
-  {
-   "id": 5671590,
-   "title": "Tiny Damned",
-   "usd": 3.49,
-   "usdNormal": 4.99,
-   "off": 30,
-   "endsAt": 1799258453000,
-   "genre": "Action",
-   "hue": 37,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5671590/header.jpg"
-  },
-  {
-   "id": 5734460,
-   "title": "Christmas Gnomes",
-   "usd": 3.49,
-   "usdNormal": 4.99,
-   "off": 30,
-   "endsAt": 1799258419000,
-   "genre": "Action",
-   "hue": 281,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5734460/header.jpg"
-  },
-  {
-   "id": 2075800,
-   "title": "STAR WARS Zero Company™",
-   "usd": 34.99,
-   "usdNormal": 49.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 286,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2075800/header.jpg"
   },
   {
    "id": 2288340,
@@ -4596,15 +4558,59 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 5133910,
-   "title": "DwarVein",
-   "usd": 3.19,
-   "usdNormal": 3.99,
-   "off": 20,
-   "endsAt": 1798653623000,
+   "id": 5420820,
+   "title": "Manga Shop: Tidy Up!",
+   "usd": 4.49,
+   "usdNormal": 5.99,
+   "off": 25,
+   "endsAt": 1799258414000,
    "genre": "Action",
-   "hue": 280,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5133910/header.jpg"
+   "hue": 48,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5420820/header.jpg"
+  },
+  {
+   "id": 5572070,
+   "title": "Trifactor",
+   "usd": 2.24,
+   "usdNormal": 2.99,
+   "off": 25,
+   "endsAt": 1799258434000,
+   "genre": "Action",
+   "hue": 354,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5572070/header.jpg"
+  },
+  {
+   "id": 2144220,
+   "title": "DUNGEON ARTIFACT",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1798653629000,
+   "genre": "RPG",
+   "hue": 88,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2144220/header.jpg"
+  },
+  {
+   "id": 4438840,
+   "title": "Upadillo",
+   "usd": 5.59,
+   "usdNormal": 6.99,
+   "off": 20,
+   "endsAt": 1799258401000,
+   "genre": "Action",
+   "hue": 348,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4438840/header.jpg"
+  },
+  {
+   "id": 5174850,
+   "title": "Relocate Motorhomes Simulator",
+   "usd": 19.99,
+   "usdNormal": 24.99,
+   "off": 20,
+   "endsAt": 1798653619000,
+   "genre": "Simulation",
+   "hue": 302,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5174850/header.jpg"
   },
   {
    "id": 5463680,
@@ -4618,48 +4624,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5463680/header.jpg"
   },
   {
-   "id": 5471340,
-   "title": "Ottocup: Illustrated Street Football",
+   "id": 5471150,
+   "title": "Useless Spider Idle Simulator",
    "usd": 3.99,
    "usdNormal": 4.99,
    "off": 20,
-   "endsAt": 1798653629000,
-   "genre": "Sports",
-   "hue": 333,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5471340/header.jpg"
+   "endsAt": 1798653648000,
+   "genre": "Simulation",
+   "hue": 283,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5471150/header.jpg"
   },
   {
-   "id": 5673760,
-   "title": "洗浴建筑师 Bathhouse Architect",
-   "usd": 4.79,
-   "usdNormal": 5.99,
+   "id": 1203620,
+   "title": "Enshrouded",
+   "usd": 31.99,
+   "usdNormal": 39.99,
    "off": 20,
-   "endsAt": 1799258451000,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 30,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673760/header.jpg"
-  },
-  {
-   "id": 5686480,
-   "title": "MischKastell",
-   "usd": 6.39,
-   "usdNormal": 7.99,
-   "off": 20,
-   "endsAt": 1799258426000,
-   "genre": "Action",
-   "hue": 322,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5686480/header.jpg"
-  },
-  {
-   "id": 5737080,
-   "title": "Bergbau",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1798653659000,
-   "genre": "Action",
-   "hue": 262,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5737080/header.jpg"
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
   },
   {
    "id": 1799840,
@@ -4684,59 +4668,48 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1828470/header.jpg"
   },
   {
-   "id": 5604600,
-   "title": "Deep Blue Haven",
-   "usd": 5.09,
-   "usdNormal": 5.99,
+   "id": 3888480,
+   "title": "Little Re-collector",
+   "usd": 12.74,
+   "usdNormal": 14.99,
    "off": 15,
-   "endsAt": 1799258410000,
+   "endsAt": 1798653603000,
    "genre": "Action",
-   "hue": 132,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5604600/header.jpg"
+   "hue": 125,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3888480/header.jpg"
   },
   {
-   "id": 5660390,
-   "title": "Thistlewick: Town Under Siege",
-   "usd": 3.74,
-   "usdNormal": 4.4,
+   "id": 5623270,
+   "title": "The Last Core: PANOPTICON",
+   "usd": 3.39,
+   "usdNormal": 3.99,
    "off": 15,
-   "endsAt": 1798653632000,
+   "endsAt": 1798912856000,
    "genre": "Action",
-   "hue": 334,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5660390/header.jpg"
+   "hue": 327,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5623270/header.jpg"
   },
   {
-   "id": 5669040,
-   "title": "Desktop Climbers",
-   "usd": 5.09,
-   "usdNormal": 5.99,
+   "id": 5626680,
+   "title": "Go to Bed!",
+   "usd": 5.94,
+   "usdNormal": 6.99,
    "off": 15,
-   "endsAt": 1798653624000,
+   "endsAt": 1799258455000,
    "genre": "Action",
-   "hue": 133,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5669040/header.jpg"
+   "hue": 189,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5626680/header.jpg"
   },
   {
-   "id": 5673090,
-   "title": "Jurodo",
-   "usd": 33.99,
-   "usdNormal": 39.99,
+   "id": 5640070,
+   "title": "Rafters",
+   "usd": 12.74,
+   "usdNormal": 14.99,
    "off": 15,
-   "endsAt": 1799085657000,
+   "endsAt": 1799258430000,
    "genre": "Action",
-   "hue": 147,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673090/header.jpg"
-  },
-  {
-   "id": 5696450,
-   "title": "MECCHA GAME TV",
-   "usd": 4.24,
-   "usdNormal": 4.99,
-   "off": 15,
-   "endsAt": 1799258451000,
-   "genre": "Action",
-   "hue": 209,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5696450/header.jpg"
+   "hue": 65,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5640070/header.jpg"
   },
   {
    "id": 4430400,
@@ -4750,26 +4723,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4430400/header.jpg"
   },
   {
-   "id": 4899160,
-   "title": "On The Hook",
+   "id": 5026310,
+   "title": "OVERSWARM",
+   "usd": 8.99,
+   "usdNormal": 9.99,
+   "off": 10,
+   "endsAt": 1798653618000,
+   "genre": "Action",
+   "hue": 132,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5026310/header.jpg"
+  },
+  {
+   "id": 5518400,
+   "title": "A Game About Digging For Worms",
+   "usd": 6.29,
+   "usdNormal": 6.99,
+   "off": 10,
+   "endsAt": 1799258443000,
+   "genre": "Action",
+   "hue": 300,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5518400/header.jpg"
+  },
+  {
+   "id": 5773980,
+   "title": "KAVRO",
    "usd": 3.59,
    "usdNormal": 3.99,
    "off": 10,
-   "endsAt": 1798653636000,
+   "endsAt": 1798653608000,
    "genre": "Action",
-   "hue": 347,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4899160/header.jpg"
-  },
-  {
-   "id": 5707480,
-   "title": "Drone Miner",
-   "usd": 4.49,
-   "usdNormal": 4.99,
-   "off": 10,
-   "endsAt": 1799258414000,
-   "genre": "Action",
-   "hue": 175,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5707480/header.jpg"
+   "hue": 357,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5773980/header.jpg"
   },
   {
    "id": 1675200,
@@ -4780,16 +4764,6 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
-  },
-  {
-   "id": 4165870,
-   "title": "Steam Controller",
-   "usd": 99,
-   "usdNormal": 99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 100,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
   },
   {
    "id": 4165890,
@@ -4812,14 +4786,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 5072570,
-   "title": "Arms of the Goddess",
-   "usd": 7,
-   "usdNormal": 7,
+   "id": 4920650,
+   "title": "ROOM by ROOM",
+   "usd": 9.99,
+   "usdNormal": 9.99,
    "off": 0,
    "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5072570/header.jpg"
+   "hue": 207,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4920650/header.jpg"
   },
   {
    "id": 5393250,
@@ -4832,14 +4806,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5393250/header.jpg"
   },
   {
-   "id": 5664110,
-   "title": "Threnvast",
-   "usd": 1.99,
-   "usdNormal": 1.99,
+   "id": 5565910,
+   "title": "Mini Shipping",
+   "usd": 5.99,
+   "usdNormal": 5.99,
    "off": 0,
    "genre": "Action",
-   "hue": 43,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5664110/header.jpg"
+   "hue": 247,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5565910/header.jpg"
+  },
+  {
+   "id": 5625250,
+   "title": "SingTogether",
+   "usd": 5,
+   "usdNormal": 5,
+   "off": 0,
+   "genre": "Action",
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5625250/header.jpg"
   },
   {
    "id": 5680000,
