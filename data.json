@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:11:54.112Z",
+ "updated": "2026-12-23T03:58:14.230Z",
  "rate": 333.21,
  "games": [
   {
@@ -1545,7 +1545,7 @@
    "sale": 2500,
    "normal": 16660,
    "hue": 214,
-   "rating": 3.9,
+   "rating": 3.85,
    "offers": [
     {
      "store": "Epic Games Store",
@@ -1657,7 +1657,7 @@
    "lowest": 1120,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/870780/header.jpg",
    "desc": "Winner of over 80 awards, CONTROL is a visually stunning third-person action-adventure that will keep you on the edge of your seat.",
-   "rel": "2020-08-28",
+   "rel": "2020-08-27",
    "url": "https://www.cheapshark.com/redirect?dealID=OONiF331%2FY%2FJ5L0WI0QS%2F59RqU%2BK7AdIrv7UOnDvQXs%3D"
   },
   {
@@ -1743,6 +1743,21 @@
   }
  ],
  "news": [
+  {
+   "id": 200042320,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "My favorite game this year is a timely reminder about the importance of human connection",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T03:49:40.000Z",
+   "g": {
+    "id": 300520686,
+    "genre": "Action",
+    "hue": 126
+   }
+  },
   {
    "id": 200385979,
    "cat": "NEWS",
@@ -1952,21 +1967,6 @@
     "genre": "Action",
     "hue": 107
    }
-  },
-  {
-   "id": 200496193,
-   "cat": "UPCOMING",
-   "col": "#7ee0a0",
-   "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-22T15:43:30.000Z",
-   "g": {
-    "id": 300420741,
-    "genre": "Action",
-    "hue": 261
-   }
   }
  ],
  "keys": [
@@ -2169,16 +2169,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4371,6 +4361,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
   },
   {
+   "id": 2973580,
+   "title": "Hidden FPS Shooting Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Shooter",
+   "hue": 167,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2973580/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4404,28 +4404,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 1412860,
-   "title": "Elementality",
-   "usd": 1.19,
-   "usdNormal": 1.99,
-   "off": 40,
-   "endsAt": 1798567212000,
-   "genre": "Action",
-   "hue": 15,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1412860/header.jpg"
-  },
-  {
-   "id": 5262380,
-   "title": "Desperado Chess",
-   "usd": 4.95,
-   "usdNormal": 7.99,
-   "off": 38,
-   "endsAt": 1799172057000,
-   "genre": "Action",
-   "hue": 313,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5262380/header.jpg"
-  },
-  {
    "id": 1086940,
    "title": "Baldur's Gate 3",
    "usd": 38.99,
@@ -4448,6 +4426,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
+   "id": 4128730,
+   "title": "Fantasy Wars: Endless Heroes",
+   "usd": 3.49,
+   "usdNormal": 4.99,
+   "off": 30,
+   "endsAt": 1799172050000,
+   "genre": "Action",
+   "hue": 247,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4128730/header.jpg"
+  },
+  {
    "id": 4435490,
    "title": "Call of Duty®: Modern Warfare® 4",
    "usd": 48.99,
@@ -4457,17 +4446,6 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
-   "id": 4895030,
-   "title": "Backrooms Clicker",
-   "usd": 3.49,
-   "usdNormal": 4.99,
-   "off": 30,
-   "endsAt": 1798567254000,
-   "genre": "Action",
-   "hue": 278,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4895030/header.jpg"
   },
   {
    "id": 5555420,
@@ -4558,17 +4536,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5606780/header.jpg"
   },
   {
-   "id": 5687670,
-   "title": "Bailey The Bounty Hunter",
-   "usd": 0.74,
-   "usdNormal": 0.99,
-   "off": 25,
-   "endsAt": 1798567215000,
-   "genre": "Action",
-   "hue": 164,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5687670/header.jpg"
-  },
-  {
    "id": 1417650,
    "title": "Jaeger",
    "usd": 12.79,
@@ -4600,6 +4567,17 @@
    "genre": "Action",
    "hue": 268,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5583510/header.jpg"
+  },
+  {
+   "id": 5765340,
+   "title": "Krampus: A Christmas Horror",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1798567238000,
+   "genre": "Horror",
+   "hue": 176,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5765340/header.jpg"
   },
   {
    "id": 1799840,
@@ -4668,17 +4646,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5687430/header.jpg"
   },
   {
-   "id": 720830,
-   "title": "Subtransit Drive",
-   "usd": 26.99,
-   "usdNormal": 29.99,
-   "off": 10,
-   "endsAt": 1798567205000,
-   "genre": "Action",
-   "hue": 5,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/720830/header.jpg"
-  },
-  {
    "id": 3655270,
    "title": "Wildseed",
    "usd": 4.49,
@@ -4712,6 +4679,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4425200/header.jpg"
   },
   {
+   "id": 5212790,
+   "title": "BATTLE SHRIMP",
+   "usd": 3.59,
+   "usdNormal": 3.99,
+   "off": 10,
+   "endsAt": 1798567210000,
+   "genre": "Action",
+   "hue": 7,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5212790/header.jpg"
+  },
+  {
    "id": 5631240,
    "title": "Art of Beauty",
    "usd": 13.49,
@@ -4734,15 +4712,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5642770/header.jpg"
   },
   {
-   "id": 5780980,
-   "title": "Draft Day Sports: College Basketball 27",
-   "usd": 35.99,
-   "usdNormal": 39.99,
-   "off": 10,
-   "endsAt": 1798567254000,
-   "genre": "Sports",
-   "hue": 159,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5780980/header.jpg"
+   "id": 780270,
+   "title": "Brimstone Brawlers - Early Access",
+   "usd": 14.99,
+   "usdNormal": 14.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 101,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/780270/header.jpg"
   },
   {
    "id": 1675200,
@@ -4753,16 +4730,6 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
-  },
-  {
-   "id": 4165870,
-   "title": "Steam Controller",
-   "usd": 99,
-   "usdNormal": 99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 100,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
   },
   {
    "id": 4165890,
@@ -4783,26 +4750,6 @@
    "genre": "Action",
    "hue": 71,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
-  },
-  {
-   "id": 4779890,
-   "title": "Pin Knight",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 232,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4779890/header.jpg"
-  },
-  {
-   "id": 5124360,
-   "title": "AlchemyMax",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 187,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5124360/header.jpg"
   },
   {
    "id": 5246700,
@@ -4833,6 +4780,26 @@
    "genre": "Action",
    "hue": 224,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5480770/header.jpg"
+  },
+  {
+   "id": 5533300,
+   "title": "Żyrardów Tycoon",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Simulation",
+   "hue": 165,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5533300/header.jpg"
+  },
+  {
+   "id": 5643730,
+   "title": "Million Ball Pit",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 118,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5643730/header.jpg"
   }
  ]
 }
