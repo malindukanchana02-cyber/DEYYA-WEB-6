@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:57:16.805Z",
+ "updated": "2026-12-23T13:05:47.866Z",
  "rate": 333.21,
  "games": [
   {
@@ -504,7 +504,7 @@
    "lowest": 660,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1388770/header.jpg",
    "desc": "An immersive power fantasy simulator with tactical stealth elements set in a sewage infused garbage world",
-   "rel": "2021-06-16",
+   "rel": "2021-06-15",
    "url": "https://www.cheapshark.com/redirect?dealID=z7QIDb1gN5GCKZ%2FoJN88DNqeGqnf7r1J4XQ0tT6q1zY%3D"
   },
   {
@@ -1744,6 +1744,111 @@
  ],
  "news": [
   {
+   "id": 200288937,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-23T12:00:30.000Z",
+   "g": {
+    "id": 300681898,
+    "genre": "Action",
+    "hue": 58
+   }
+  },
+  {
+   "id": 200563868,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "Best cheap PC controller deals",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T11:23:38.000Z",
+   "g": {
+    "id": 300015779,
+    "genre": "Action",
+    "hue": 299
+   }
+  },
+  {
+   "id": 200402207,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Gaming keyboard deals",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T11:22:47.000Z",
+   "g": {
+    "id": 300726367,
+    "genre": "Action",
+    "hue": 247
+   }
+  },
+  {
+   "id": 200179319,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-23T11:17:20.000Z",
+   "g": {
+    "id": 300057332,
+    "genre": "Action",
+    "hue": 92
+   }
+  },
+  {
+   "id": 200552270,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T11:00:59.000Z",
+   "g": {
+    "id": 300171387,
+    "genre": "Action",
+    "hue": 27
+   }
+  },
+  {
+   "id": 200343793,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "After Ace Combat 8, all I want is more time in the cockpit",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T11:00:00.000Z",
+   "g": {
+    "id": 300304674,
+    "genre": "Action",
+    "hue": 114
+   }
+  },
+  {
+   "id": 200891166,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Gaming mouse deals 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T10:56:07.000Z",
+   "g": {
+    "id": 300634823,
+    "genre": "Action",
+    "hue": 143
+   }
+  },
+  {
    "id": 200042320,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1861,111 +1966,6 @@
     "id": 300520208,
     "genre": "Action",
     "hue": 8
-   }
-  },
-  {
-   "id": 200177825,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-22T18:39:50.000Z",
-   "g": {
-    "id": 300070938,
-    "genre": "Action",
-    "hue": 18
-   }
-  },
-  {
-   "id": 200131252,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "You're all being too nice in Exodus' demo",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-22T18:15:51.000Z",
-   "g": {
-    "id": 300795499,
-    "genre": "Action",
-    "hue": 259
-   }
-  },
-  {
-   "id": 200560596,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-22T17:32:35.000Z",
-   "g": {
-    "id": 300899493,
-    "genre": "Action",
-    "hue": 213
-   }
-  },
-  {
-   "id": 200788990,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-22T17:24:08.000Z",
-   "g": {
-    "id": 300822826,
-    "genre": "Action",
-    "hue": 226
-   }
-  },
-  {
-   "id": 200255808,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-22T17:14:20.000Z",
-   "g": {
-    "id": 300200024,
-    "genre": "Action",
-    "hue": 224
-   }
-  },
-  {
-   "id": 200719893,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-22T16:07:00.000Z",
-   "g": {
-    "id": 300096656,
-    "genre": "Action",
-    "hue": 176
-   }
-  },
-  {
-   "id": 200315763,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Long-running MMORPG Aion is shutting down in North America next year",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-22T16:04:34.000Z",
-   "g": {
-    "id": 300803987,
-    "genre": "Action",
-    "hue": 107
    }
   }
  ],
@@ -4393,17 +4393,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 266410,
-   "title": "iRacing",
-   "usd": 4.63,
-   "usdNormal": 11.59,
-   "off": 60,
-   "endsAt": 1799085600000,
-   "genre": "Racing",
-   "hue": 79,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
-  },
-  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4424,6 +4413,17 @@
    "genre": "Action",
    "hue": 235,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5655700/header.jpg"
+  },
+  {
+   "id": 5672600,
+   "title": "Deep Nebula Mission",
+   "usd": 2.99,
+   "usdNormal": 4.99,
+   "off": 40,
+   "endsAt": 1799258456000,
+   "genre": "Action",
+   "hue": 295,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5672600/header.jpg"
   },
   {
    "id": 1086940,
@@ -4459,6 +4459,39 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4128730/header.jpg"
   },
   {
+   "id": 4435490,
+   "title": "Call of Duty®: Modern Warfare® 4",
+   "usd": 48.99,
+   "usdNormal": 69.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
+  },
+  {
+   "id": 5656840,
+   "title": "Laruaville 18 Collector's Edition",
+   "usd": 13.99,
+   "usdNormal": 19.99,
+   "off": 30,
+   "endsAt": 1798653623000,
+   "genre": "Action",
+   "hue": 85,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5656840/header.jpg"
+  },
+  {
+   "id": 5702420,
+   "title": "转运三国",
+   "usd": 6.29,
+   "usdNormal": 8.99,
+   "off": 30,
+   "endsAt": 1799258428000,
+   "genre": "Action",
+   "hue": 128,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5702420/header.jpg"
+  },
+  {
    "id": 2288340,
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
@@ -4492,6 +4525,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
+   "id": 5133910,
+   "title": "DwarVein",
+   "usd": 3.19,
+   "usdNormal": 3.99,
+   "off": 20,
+   "endsAt": 1798653623000,
+   "genre": "Action",
+   "hue": 280,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5133910/header.jpg"
+  },
+  {
    "id": 5151390,
    "title": "YI JUAN XIAN TU",
    "usd": 3.19,
@@ -4512,6 +4556,17 @@
    "genre": "Action",
    "hue": 97,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5438440/header.jpg"
+  },
+  {
+   "id": 5471340,
+   "title": "Ottocup: Illustrated Street Football",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1798653629000,
+   "genre": "Sports",
+   "hue": 333,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5471340/header.jpg"
   },
   {
    "id": 5619860,
@@ -4569,15 +4624,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5765340/header.jpg"
   },
   {
-   "id": 4953020,
-   "title": "Oniro",
-   "usd": 8.49,
-   "usdNormal": 9.99,
-   "off": 15,
-   "endsAt": 1798567228000,
+   "id": 1799840,
+   "title": "Queen's Domain",
+   "usd": 15.99,
+   "usdNormal": 19.99,
+   "off": 20,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 279,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4953020/header.jpg"
+   "hue": 166,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
+  },
+  {
+   "id": 3321460,
+   "title": "Crimson Desert Enhanced",
+   "usd": 55.99,
+   "usdNormal": 69.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 80,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
+  },
+  {
+   "id": 5604600,
+   "title": "Deep Blue Haven",
+   "usd": 5.09,
+   "usdNormal": 5.99,
+   "off": 15,
+   "endsAt": 1799258410000,
+   "genre": "Action",
+   "hue": 132,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5604600/header.jpg"
   },
   {
    "id": 5608670,
@@ -4591,6 +4668,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5608670/header.jpg"
   },
   {
+   "id": 5673090,
+   "title": "Jurodo",
+   "usd": 33.99,
+   "usdNormal": 39.99,
+   "off": 15,
+   "endsAt": 1799085657000,
+   "genre": "Action",
+   "hue": 147,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673090/header.jpg"
+  },
+  {
    "id": 5684000,
    "title": "FATAL DRAW",
    "usd": 3.39,
@@ -4600,28 +4688,6 @@
    "genre": "Action",
    "hue": 168,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5684000/header.jpg"
-  },
-  {
-   "id": 5687430,
-   "title": "Under The Cap",
-   "usd": 6.22,
-   "usdNormal": 6.99,
-   "off": 11,
-   "endsAt": 1798912835000,
-   "genre": "Action",
-   "hue": 251,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5687430/header.jpg"
-  },
-  {
-   "id": 3928370,
-   "title": "Aquaidle",
-   "usd": 3.59,
-   "usdNormal": 3.99,
-   "off": 10,
-   "endsAt": 1798567213000,
-   "genre": "Action",
-   "hue": 96,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3928370/header.jpg"
   },
   {
    "id": 5212790,
@@ -4635,17 +4701,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5212790/header.jpg"
   },
   {
-   "id": 5564900,
-   "title": "CastCorner",
-   "usd": 4.5,
-   "usdNormal": 5,
-   "off": 10,
-   "endsAt": 1798567207000,
-   "genre": "Action",
-   "hue": 300,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5564900/header.jpg"
-  },
-  {
    "id": 5586760,
    "title": "CHARON DOT PAINT",
    "usd": 6.29,
@@ -4655,6 +4710,17 @@
    "genre": "Action",
    "hue": 228,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5586760/header.jpg"
+  },
+  {
+   "id": 5681080,
+   "title": "Prevent the Big Crunch",
+   "usd": 3.59,
+   "usdNormal": 3.99,
+   "off": 10,
+   "endsAt": 1799172008000,
+   "genre": "Action",
+   "hue": 204,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5681080/header.jpg"
   },
   {
    "id": 780270,
@@ -4667,16 +4733,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/780270/header.jpg"
   },
   {
-   "id": 1202520,
-   "title": "Fallout 1st",
-   "usd": 12.99,
-   "usdNormal": 12.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 269,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202520/header.jpg"
-  },
-  {
    "id": 1675200,
    "title": "Steam Deck",
    "usd": 399,
@@ -4687,14 +4743,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
-   "id": 4165890,
-   "title": "Steam Frame",
-   "usd": 1059,
-   "usdNormal": 1059,
+   "id": 4165870,
+   "title": "Steam Controller",
+   "usd": 99,
+   "usdNormal": 99,
    "off": 0,
    "genre": "Action",
-   "hue": 333,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
+   "hue": 100,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
   },
   {
    "id": 4165910,
@@ -4707,24 +4763,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 5124360,
-   "title": "AlchemyMax",
-   "usd": 4.99,
-   "usdNormal": 4.99,
+   "id": 5246700,
+   "title": "Defilade",
+   "usd": 19,
+   "usdNormal": 19,
    "off": 0,
    "genre": "Action",
-   "hue": 187,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5124360/header.jpg"
-  },
-  {
-   "id": 5322090,
-   "title": "InCrimiNation",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 296,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5322090/header.jpg"
+   "hue": 130,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
   },
   {
    "id": 5498240,
@@ -4737,16 +4783,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5498240/header.jpg"
   },
   {
-   "id": 5533300,
-   "title": "Żyrardów Tycoon",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Simulation",
-   "hue": 165,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5533300/header.jpg"
-  },
-  {
    "id": 5640440,
    "title": "Demon Purge",
    "usd": 3.99,
@@ -4757,14 +4793,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5640440/header.jpg"
   },
   {
-   "id": 5643730,
-   "title": "Million Ball Pit",
-   "usd": 4.99,
-   "usdNormal": 4.99,
+   "id": 5664110,
+   "title": "Threnvast",
+   "usd": 1.99,
+   "usdNormal": 1.99,
    "off": 0,
    "genre": "Action",
-   "hue": 118,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5643730/header.jpg"
+   "hue": 43,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5664110/header.jpg"
   }
  ]
 }
