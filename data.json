@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:58:14.230Z",
+ "updated": "2026-12-23T07:13:43.830Z",
  "rate": 333.21,
  "games": [
   {
@@ -2169,6 +2169,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4361,16 +4371,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
   },
   {
-   "id": 2973580,
-   "title": "Hidden FPS Shooting Top-Down 3D",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Shooter",
-   "hue": 167,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2973580/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4514,17 +4514,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 3880050,
-   "title": "Amanita",
-   "usd": 5.99,
-   "usdNormal": 7.99,
-   "off": 25,
-   "endsAt": 1799172018000,
-   "genre": "Action",
-   "hue": 325,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3880050/header.jpg"
-  },
-  {
    "id": 5606780,
    "title": "Hippos Hate Lava: Moon Rescue",
    "usd": 5.99,
@@ -4556,6 +4545,17 @@
    "genre": "Action",
    "hue": 179,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3861270/header.jpg"
+  },
+  {
+   "id": 5151390,
+   "title": "YI JUAN XIAN TU",
+   "usd": 3.19,
+   "usdNormal": 3.99,
+   "off": 20,
+   "endsAt": 1798567210000,
+   "genre": "Action",
+   "hue": 67,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5151390/header.jpg"
   },
   {
    "id": 5583510,
@@ -4633,6 +4633,17 @@
    "genre": "Action",
    "hue": 190,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5589680/header.jpg"
+  },
+  {
+   "id": 5608670,
+   "title": "Bow Before the Horde",
+   "usd": 4.92,
+   "usdNormal": 5.79,
+   "off": 15,
+   "endsAt": 1799172046000,
+   "genre": "Action",
+   "hue": 130,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5608670/header.jpg"
   },
   {
    "id": 5687430,
@@ -4752,16 +4763,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 5246700,
-   "title": "Defilade",
-   "usd": 19,
-   "usdNormal": 19,
-   "off": 0,
-   "genre": "Action",
-   "hue": 130,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5246700/header.jpg"
-  },
-  {
    "id": 5322090,
    "title": "InCrimiNation",
    "usd": 9.99,
@@ -4770,16 +4771,6 @@
    "genre": "Action",
    "hue": 296,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5322090/header.jpg"
-  },
-  {
-   "id": 5480770,
-   "title": "Eldvyrn - Fog of War",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 224,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5480770/header.jpg"
   },
   {
    "id": 5533300,
