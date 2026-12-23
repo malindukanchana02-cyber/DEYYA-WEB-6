@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:13:43.830Z",
+ "updated": "2026-12-23T09:57:16.805Z",
  "rate": 333.21,
  "games": [
   {
@@ -504,7 +504,7 @@
    "lowest": 660,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1388770/header.jpg",
    "desc": "An immersive power fantasy simulator with tactical stealth elements set in a sewage infused garbage world",
-   "rel": "2021-06-15",
+   "rel": "2021-06-16",
    "url": "https://www.cheapshark.com/redirect?dealID=z7QIDb1gN5GCKZ%2FoJN88DNqeGqnf7r1J4XQ0tT6q1zY%3D"
   },
   {
@@ -2169,16 +2169,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4371,6 +4361,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
   },
   {
+   "id": 2973580,
+   "title": "Hidden FPS Shooting Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Shooter",
+   "hue": 167,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2973580/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4393,6 +4393,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
+   "id": 266410,
+   "title": "iRacing",
+   "usd": 4.63,
+   "usdNormal": 11.59,
+   "off": 60,
+   "endsAt": 1799085600000,
+   "genre": "Racing",
+   "hue": 79,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
+  },
+  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4402,6 +4413,17 @@
    "genre": "Action",
    "hue": 246,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
+  },
+  {
+   "id": 5655700,
+   "title": "Idle Gladiator: The Endless Arena",
+   "usd": 1.19,
+   "usdNormal": 1.99,
+   "off": 40,
+   "endsAt": 1799172019000,
+   "genre": "Action",
+   "hue": 235,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5655700/header.jpg"
   },
   {
    "id": 1086940,
@@ -4437,50 +4459,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4128730/header.jpg"
   },
   {
-   "id": 4435490,
-   "title": "Call of Duty®: Modern Warfare® 4",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
-   "id": 5555420,
-   "title": "Sled Rush",
-   "usd": 1.74,
-   "usdNormal": 2.49,
-   "off": 30,
-   "endsAt": 1799172012000,
-   "genre": "Action",
-   "hue": 192,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5555420/header.jpg"
-  },
-  {
-   "id": 5569420,
-   "title": "Hentai Academy: The Last Summer We Lied",
-   "usd": 6.29,
-   "usdNormal": 8.99,
-   "off": 30,
-   "endsAt": 1799172030000,
-   "genre": "Action",
-   "hue": 283,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5569420/header.jpg"
-  },
-  {
-   "id": 5670970,
-   "title": "Santa Ate My Friends: Christmas Together",
-   "usd": 3.49,
-   "usdNormal": 4.99,
-   "off": 30,
-   "endsAt": 1799172053000,
-   "genre": "Action",
-   "hue": 328,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5670970/header.jpg"
-  },
-  {
    "id": 2288340,
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
@@ -4514,39 +4492,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 5606780,
-   "title": "Hippos Hate Lava: Moon Rescue",
-   "usd": 5.99,
-   "usdNormal": 7.99,
-   "off": 25,
-   "endsAt": 1799172024000,
-   "genre": "Action",
-   "hue": 321,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5606780/header.jpg"
-  },
-  {
-   "id": 1417650,
-   "title": "Jaeger",
-   "usd": 12.79,
-   "usdNormal": 15.99,
-   "off": 20,
-   "endsAt": 1799172013000,
-   "genre": "Action",
-   "hue": 230,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1417650/header.jpg"
-  },
-  {
-   "id": 3861270,
-   "title": "Pip sellfish",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1799172023000,
-   "genre": "Action",
-   "hue": 179,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3861270/header.jpg"
-  },
-  {
    "id": 5151390,
    "title": "YI JUAN XIAN TU",
    "usd": 3.19,
@@ -4558,15 +4503,59 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5151390/header.jpg"
   },
   {
-   "id": 5583510,
-   "title": "Ore A Billion",
+   "id": 5438440,
+   "title": "POOOP",
+   "usd": 3.19,
+   "usdNormal": 3.99,
+   "off": 20,
+   "endsAt": 1799258459000,
+   "genre": "Action",
+   "hue": 97,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5438440/header.jpg"
+  },
+  {
+   "id": 5619860,
+   "title": "Killing Frost",
    "usd": 3.99,
    "usdNormal": 4.99,
    "off": 20,
-   "endsAt": 1799172044000,
+   "endsAt": 1799258412000,
    "genre": "Action",
-   "hue": 268,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5583510/header.jpg"
+   "hue": 40,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5619860/header.jpg"
+  },
+  {
+   "id": 5673760,
+   "title": "洗浴建筑师 Bathhouse Architect",
+   "usd": 4.79,
+   "usdNormal": 5.99,
+   "off": 20,
+   "endsAt": 1799258451000,
+   "genre": "Action",
+   "hue": 30,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673760/header.jpg"
+  },
+  {
+   "id": 5686480,
+   "title": "MischKastell",
+   "usd": 6.39,
+   "usdNormal": 7.99,
+   "off": 20,
+   "endsAt": 1799258426000,
+   "genre": "Action",
+   "hue": 322,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5686480/header.jpg"
+  },
+  {
+   "id": 5737080,
+   "title": "Bergbau",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1798653659000,
+   "genre": "Action",
+   "hue": 262,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5737080/header.jpg"
   },
   {
    "id": 5765340,
@@ -4580,39 +4569,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5765340/header.jpg"
   },
   {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "usd": 15.99,
-   "usdNormal": 19.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
-  },
-  {
-   "id": 5335510,
-   "title": "Moon Sweepers",
-   "usd": 7.19,
-   "usdNormal": 8.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 281,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
-  },
-  {
-   "id": 4536740,
-   "title": "Echoes",
-   "usd": 7.64,
-   "usdNormal": 8.99,
-   "off": 15,
-   "endsAt": 1798567251000,
-   "genre": "Action",
-   "hue": 299,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4536740/header.jpg"
-  },
-  {
    "id": 4953020,
    "title": "Oniro",
    "usd": 8.49,
@@ -4622,17 +4578,6 @@
    "genre": "Action",
    "hue": 279,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4953020/header.jpg"
-  },
-  {
-   "id": 5589680,
-   "title": "North Pole Returns",
-   "usd": 4.24,
-   "usdNormal": 4.99,
-   "off": 15,
-   "endsAt": 1798567204000,
-   "genre": "Action",
-   "hue": 190,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5589680/header.jpg"
   },
   {
    "id": 5608670,
@@ -4646,6 +4591,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5608670/header.jpg"
   },
   {
+   "id": 5684000,
+   "title": "FATAL DRAW",
+   "usd": 3.39,
+   "usdNormal": 3.99,
+   "off": 15,
+   "endsAt": 1798653640000,
+   "genre": "Action",
+   "hue": 168,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5684000/header.jpg"
+  },
+  {
    "id": 5687430,
    "title": "Under The Cap",
    "usd": 6.22,
@@ -4655,17 +4611,6 @@
    "genre": "Action",
    "hue": 251,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5687430/header.jpg"
-  },
-  {
-   "id": 3655270,
-   "title": "Wildseed",
-   "usd": 4.49,
-   "usdNormal": 4.99,
-   "off": 10,
-   "endsAt": 1798826420000,
-   "genre": "Action",
-   "hue": 43,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3655270/header.jpg"
   },
   {
    "id": 3928370,
@@ -4679,17 +4624,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3928370/header.jpg"
   },
   {
-   "id": 4425200,
-   "title": "WattWorks",
-   "usd": 3.6,
-   "usdNormal": 4,
-   "off": 10,
-   "endsAt": 1798567217000,
-   "genre": "Action",
-   "hue": 248,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4425200/header.jpg"
-  },
-  {
    "id": 5212790,
    "title": "BATTLE SHRIMP",
    "usd": 3.59,
@@ -4701,26 +4635,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5212790/header.jpg"
   },
   {
-   "id": 5631240,
-   "title": "Art of Beauty",
-   "usd": 13.49,
-   "usdNormal": 14.99,
+   "id": 5564900,
+   "title": "CastCorner",
+   "usd": 4.5,
+   "usdNormal": 5,
    "off": 10,
-   "endsAt": 1799172036000,
+   "endsAt": 1798567207000,
    "genre": "Action",
-   "hue": 104,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5631240/header.jpg"
+   "hue": 300,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5564900/header.jpg"
   },
   {
-   "id": 5642770,
-   "title": "Casino Magnate Clicker",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 5586760,
+   "title": "CHARON DOT PAINT",
+   "usd": 6.29,
+   "usdNormal": 6.99,
    "off": 10,
-   "endsAt": 1798567244000,
+   "endsAt": 1798567209000,
    "genre": "Action",
-   "hue": 25,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5642770/header.jpg"
+   "hue": 228,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5586760/header.jpg"
   },
   {
    "id": 780270,
@@ -4731,6 +4665,16 @@
    "genre": "Action",
    "hue": 101,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/780270/header.jpg"
+  },
+  {
+   "id": 1202520,
+   "title": "Fallout 1st",
+   "usd": 12.99,
+   "usdNormal": 12.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 269,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202520/header.jpg"
   },
   {
    "id": 1675200,
@@ -4763,6 +4707,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
+   "id": 5124360,
+   "title": "AlchemyMax",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 187,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5124360/header.jpg"
+  },
+  {
    "id": 5322090,
    "title": "InCrimiNation",
    "usd": 9.99,
@@ -4773,6 +4727,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5322090/header.jpg"
   },
   {
+   "id": 5498240,
+   "title": "Gutting Goblins! 2",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 3,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5498240/header.jpg"
+  },
+  {
    "id": 5533300,
    "title": "Żyrardów Tycoon",
    "usd": 9.99,
@@ -4781,6 +4745,16 @@
    "genre": "Simulation",
    "hue": 165,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5533300/header.jpg"
+  },
+  {
+   "id": 5640440,
+   "title": "Demon Purge",
+   "usd": 3.99,
+   "usdNormal": 3.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 14,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5640440/header.jpg"
   },
   {
    "id": 5643730,
