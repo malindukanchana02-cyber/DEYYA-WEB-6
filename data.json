@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:09:27.983Z",
+ "updated": "2026-12-24T03:58:19.107Z",
  "rate": 333.24,
  "games": [
   {
@@ -1545,7 +1545,7 @@
    "sale": 2500,
    "normal": 16660,
    "hue": 214,
-   "rating": 3.85,
+   "rating": 3.9,
    "offers": [
     {
      "store": "Epic Games Store",
@@ -1743,6 +1743,21 @@
   }
  ],
  "news": [
+  {
+   "id": 200790557,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-24T01:58:48.000Z",
+   "g": {
+    "id": 300609537,
+    "genre": "Action",
+    "hue": 57
+   }
+  },
   {
    "id": 200801276,
    "cat": "NEWS",
@@ -1952,21 +1967,6 @@
     "genre": "Action",
     "hue": 27
    }
-  },
-  {
-   "id": 200343793,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "After Ace Combat 8, all I want is more time in the cockpit",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T11:00:00.000Z",
-   "g": {
-    "id": 300304674,
-    "genre": "Action",
-    "hue": 114
-   }
   }
  ],
  "keys": [
@@ -2171,6 +2171,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
   },
   {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
+  },
+  {
    "id": 1160700,
    "title": "Particle Wars",
    "usd": 0.84,
@@ -2189,16 +2199,6 @@
    "genre": "Racing",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/621830/header.jpg"
-  },
-  {
-   "id": 773740,
-   "title": "Overpass",
-   "usd": 0.99,
-   "usdNormal": 19.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 245,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg"
   },
   {
    "id": 1233570,
@@ -4437,6 +4437,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5605790/header.jpg"
   },
   {
+   "id": 5617580,
+   "title": "Break Reality",
+   "usd": 3.59,
+   "usdNormal": 5.99,
+   "off": 40,
+   "endsAt": 1799258440000,
+   "genre": "Action",
+   "hue": 47,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5617580/header.jpg"
+  },
+  {
    "id": 1086940,
    "title": "Baldur's Gate 3",
    "usd": 38.99,
@@ -4457,17 +4468,6 @@
    "genre": "Action",
    "hue": 178,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
-  },
-  {
-   "id": 5300330,
-   "title": "Drift Riot",
-   "usd": 10.04,
-   "usdNormal": 14.99,
-   "off": 33,
-   "endsAt": 1798653617000,
-   "genre": "Racing",
-   "hue": 299,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5300330/header.jpg"
   },
   {
    "id": 4435490,
@@ -4536,48 +4536,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5145160/header.jpg"
   },
   {
-   "id": 5420820,
-   "title": "Manga Shop: Tidy Up!",
-   "usd": 4.49,
-   "usdNormal": 5.99,
-   "off": 25,
-   "endsAt": 1799258414000,
-   "genre": "Action",
-   "hue": 48,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5420820/header.jpg"
-  },
-  {
-   "id": 2144220,
-   "title": "DUNGEON ARTIFACT",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1798653629000,
-   "genre": "RPG",
-   "hue": 88,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2144220/header.jpg"
-  },
-  {
-   "id": 4438840,
-   "title": "Upadillo",
-   "usd": 5.59,
-   "usdNormal": 6.99,
+   "id": 4906950,
+   "title": "Can't Escape It",
+   "usd": 6.39,
+   "usdNormal": 7.99,
    "off": 20,
    "endsAt": 1799258401000,
    "genre": "Action",
-   "hue": 348,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4438840/header.jpg"
-  },
-  {
-   "id": 4720350,
-   "title": "Ariki",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1799258417000,
-   "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4720350/header.jpg"
+   "hue": 239,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4906950/header.jpg"
   },
   {
    "id": 4998980,
@@ -4611,6 +4578,17 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5430380/header.jpg"
+  },
+  {
+   "id": 5716050,
+   "title": "かんかくリンク",
+   "usd": 4.79,
+   "usdNormal": 5.99,
+   "off": 20,
+   "endsAt": 1799258423000,
+   "genre": "Action",
+   "hue": 74,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5716050/header.jpg"
   },
   {
    "id": 1799840,
@@ -4690,28 +4668,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5184500/header.jpg"
   },
   {
-   "id": 5504880,
-   "title": "PenguinIsland",
-   "usd": 1.69,
-   "usdNormal": 1.99,
-   "off": 15,
-   "endsAt": 1798653616000,
-   "genre": "Action",
-   "hue": 33,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5504880/header.jpg"
-  },
-  {
-   "id": 5623270,
-   "title": "The Last Core: PANOPTICON",
-   "usd": 3.39,
-   "usdNormal": 3.99,
-   "off": 15,
-   "endsAt": 1798912856000,
-   "genre": "Action",
-   "hue": 327,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5623270/header.jpg"
-  },
-  {
    "id": 5695310,
    "title": "Mugkeeper: Tidy Up the Grand Mug Hall!",
    "usd": 2.54,
@@ -4721,6 +4677,17 @@
    "genre": "Action",
    "hue": 358,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695310/header.jpg"
+  },
+  {
+   "id": 4498810,
+   "title": "Jingle Blocks",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1799258416000,
+   "genre": "Action",
+   "hue": 277,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4498810/header.jpg"
   },
   {
    "id": 4519230,
@@ -4756,17 +4723,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5518400/header.jpg"
   },
   {
-   "id": 5773980,
-   "title": "KAVRO",
-   "usd": 3.59,
-   "usdNormal": 3.99,
-   "off": 10,
-   "endsAt": 1798653608000,
-   "genre": "Action",
-   "hue": 357,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5773980/header.jpg"
-  },
-  {
    "id": 1675200,
    "title": "Steam Deck",
    "usd": 399,
@@ -4797,6 +4753,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
+   "id": 5564920,
+   "title": "Pocket Eden",
+   "usd": 6.99,
+   "usdNormal": 6.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 18,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5564920/header.jpg"
+  },
+  {
+   "id": 5611830,
+   "title": "Twoops",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 22,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5611830/header.jpg"
+  },
+  {
    "id": 5623920,
    "title": "FIREDAMP",
    "usd": 4.99,
@@ -4807,14 +4783,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5623920/header.jpg"
   },
   {
-   "id": 5625250,
-   "title": "SingTogether",
-   "usd": 4.99,
-   "usdNormal": 4.99,
+   "id": 5630570,
+   "title": "Cherry — A Desktop Cat",
+   "usd": 3.99,
+   "usdNormal": 3.99,
    "off": 0,
    "genre": "Action",
-   "hue": 281,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5625250/header.jpg"
+   "hue": 200,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5630570/header.jpg"
+  },
+  {
+   "id": 5635240,
+   "title": "Desktop Mate hololive Ninomae Ina'nis DLC",
+   "usd": 14.99,
+   "usdNormal": 14.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 82,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5635240/header.jpg"
   },
   {
    "id": 5669360,
@@ -4835,6 +4821,16 @@
    "genre": "Action",
    "hue": 321,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673950/header.jpg"
+  },
+  {
+   "id": 5756280,
+   "title": "Debt",
+   "usd": 6.99,
+   "usdNormal": 6.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 203,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5756280/header.jpg"
   }
  ]
 }
