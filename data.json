@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:56:16.999Z",
+ "updated": "2026-12-24T21:46:46.890Z",
  "rate": 333.24,
  "games": [
   {
@@ -474,6 +474,38 @@
    "desc": "The infamous, tough-as-nails platformer comes to Steam with a playable Head Crab character (Steam-exclusive)!",
    "rel": "2010-11-30",
    "url": "https://www.cheapshark.com/redirect?dealID=Fs%2BQgmFZf9VVUIOJkAyGLakgSUq%2BFTHMuSGkS6qrs34%3D"
+  },
+  {
+   "id": 204144,
+   "title": "Overpass",
+   "genre": "Racing",
+   "plat": "Steam",
+   "sale": 330,
+   "normal": 6660,
+   "hue": 245,
+   "rating": 4.5,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=JoVleT02fU3pk8m6ekMmBTt8L4GMI2NP8Sj9ujTI6po%3D"
+    },
+    {
+     "store": "GamersGate",
+     "price": 500,
+     "url": "https://www.cheapshark.com/redirect?dealID=JkRPYh%2BjVvUPzx1z16XDFVhxSkIrtglaIIKxSrR6dHc%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 900,
+     "url": "https://www.cheapshark.com/redirect?dealID=dMWWU8yFrPEoYmpooPH%2BxxXp7nAXpAenhfanlVk2jfE%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg",
+   "desc": "A rhythm adventure from a new perspective. Drive and drift to the beat on a futuristic road trip through the music, where the skyline is always in sync.",
+   "rel": "2019-08-15",
+   "url": "https://www.cheapshark.com/redirect?dealID=JoVleT02fU3pk8m6ekMmBTt8L4GMI2NP8Sj9ujTI6po%3D"
   },
   {
    "id": 57,
@@ -1713,41 +1745,24 @@
    "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
    "rel": "2007-06-05",
    "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
-  },
-  {
-   "id": 247663,
-   "title": "Marvels Midnight Suns",
-   "genre": "Action",
-   "plat": "GameBillet",
-   "sale": 1630,
-   "normal": 19990,
-   "hue": 91,
-   "rating": 4.15,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 1630,
-     "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
-    },
-    {
-     "store": "Fanatical",
-     "price": 1700,
-     "url": "https://www.cheapshark.com/redirect?dealID=xOo1qExffdlm9T0Fc7t2N9H7c1QHd9V1s1bTBeur8ws%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 1740,
-     "url": "https://www.cheapshark.com/redirect?dealID=9unHxDjIZfGumDQhZkb8j02LGSvH6Lao2ICicJN7ASI%3D"
-    }
-   ],
-   "lowest": 1680,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/368260/header.jpg",
-   "desc": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
-   "rel": "2022-12-01",
-   "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
   }
  ],
  "news": [
+  {
+   "id": 200813195,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Fortnite players get another $48 million in refunds from the US government",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-24T19:33:04.000Z",
+   "g": {
+    "id": 300556932,
+    "genre": "Action",
+    "hue": 12
+   }
+  },
   {
    "id": 200137863,
    "cat": "REVIEW",
@@ -1957,21 +1972,6 @@
     "genre": "Action",
     "hue": 3
    }
-  },
-  {
-   "id": 200209100,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T17:14:57.000Z",
-   "g": {
-    "id": 300067687,
-    "genre": "Action",
-    "hue": 7
-   }
   }
  ],
  "keys": [
@@ -2176,6 +2176,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
   },
   {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
+  },
+  {
    "id": 1160700,
    "title": "Particle Wars",
    "usd": 0.84,
@@ -2194,6 +2204,16 @@
    "genre": "Racing",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/621830/header.jpg"
+  },
+  {
+   "id": 773740,
+   "title": "Overpass",
+   "usd": 0.99,
+   "usdNormal": 19.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 245,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg"
   },
   {
    "id": 1233570,
@@ -4356,26 +4376,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
-   "id": 2973580,
-   "title": "Hidden FPS Shooting Top-Down 3D",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Shooter",
-   "hue": 167,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2973580/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4409,15 +4409,48 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 5660860,
-   "title": "Chess Champs",
-   "usd": 0.59,
-   "usdNormal": 0.99,
+   "id": 5624770,
+   "title": "Politics Tycoon: Corrupt State",
+   "usd": 8.99,
+   "usdNormal": 14.99,
    "off": 40,
-   "endsAt": 1799344841000,
+   "endsAt": 1799344817000,
+   "genre": "Simulation",
+   "hue": 73,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5624770/header.jpg"
+  },
+  {
+   "id": 5654140,
+   "title": "Master Assassin: Stealth Ops",
+   "usd": 2.39,
+   "usdNormal": 3.99,
+   "off": 40,
+   "endsAt": 1798740042000,
    "genre": "Action",
-   "hue": 324,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5660860/header.jpg"
+   "hue": 68,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5654140/header.jpg"
+  },
+  {
+   "id": 5670360,
+   "title": "Dominoes at Home",
+   "usd": 2.99,
+   "usdNormal": 4.99,
+   "off": 40,
+   "endsAt": 1799344840000,
+   "genre": "Action",
+   "hue": 74,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5670360/header.jpg"
+  },
+  {
+   "id": 5805040,
+   "title": "NOT THIS TIME: Horde Survivors",
+   "usd": 2.99,
+   "usdNormal": 4.99,
+   "off": 40,
+   "endsAt": 1799344807000,
+   "genre": "Action",
+   "hue": 289,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5805040/header.jpg"
   },
   {
    "id": 1086940,
@@ -4440,28 +4473,6 @@
    "genre": "Action",
    "hue": 178,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
-  },
-  {
-   "id": 5672650,
-   "title": "Summit's Wrong",
-   "usd": 5.19,
-   "usdNormal": 7.99,
-   "off": 35,
-   "endsAt": 1799344813000,
-   "genre": "Action",
-   "hue": 174,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5672650/header.jpg"
-  },
-  {
-   "id": 5681530,
-   "title": "Title 18",
-   "usd": 12.18,
-   "usdNormal": 18.18,
-   "off": 33,
-   "endsAt": 1798740006000,
-   "genre": "Action",
-   "hue": 31,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5681530/header.jpg"
   },
   {
    "id": 4435490,
@@ -4497,28 +4508,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4078430/header.jpg"
   },
   {
-   "id": 3354280,
-   "title": "MonGirl Conquest",
-   "usd": 14.99,
-   "usdNormal": 19.99,
-   "off": 25,
-   "endsAt": 1799085600000,
-   "genre": "RPG",
-   "hue": 320,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3354280/header.jpg"
-  },
-  {
-   "id": 5380250,
-   "title": "Milk Frog, Love Me Again",
-   "usd": 8.24,
-   "usdNormal": 10.99,
-   "off": 25,
-   "endsAt": 1799344828000,
-   "genre": "Action",
-   "hue": 193,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5380250/header.jpg"
-  },
-  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4530,37 +4519,70 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 4942400,
-   "title": "RAIDEN FIGHTERS REMIX COLLECTION",
-   "usd": 27.99,
-   "usdNormal": 34.99,
-   "off": 20,
-   "endsAt": 1799344801000,
+   "id": 3354280,
+   "title": "MonGirl Conquest",
+   "usd": 14.99,
+   "usdNormal": 19.99,
+   "off": 25,
+   "endsAt": 1799085600000,
+   "genre": "RPG",
+   "hue": 320,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3354280/header.jpg"
+  },
+  {
+   "id": 4730460,
+   "title": "Eternal Debt: Hatch and Gun",
+   "usd": 6.74,
+   "usdNormal": 8.99,
+   "off": 25,
+   "endsAt": 1799344814000,
+   "genre": "Action",
+   "hue": 251,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4730460/header.jpg"
+  },
+  {
+   "id": 5562400,
+   "title": "SCRAPSODY",
+   "usd": 4.49,
+   "usdNormal": 5.99,
+   "off": 25,
+   "endsAt": 1798740049000,
    "genre": "Action",
    "hue": 178,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4942400/header.jpg"
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5562400/header.jpg"
   },
   {
-   "id": 4942420,
-   "title": "RAIDEN FIGHTERS REMIX",
-   "usd": 10.39,
-   "usdNormal": 12.99,
+   "id": 4843520,
+   "title": "I Refuse the Bad Ending for fear of Muscle Loss",
+   "usd": 7.99,
+   "usdNormal": 9.99,
    "off": 20,
-   "endsAt": 1799344822000,
+   "endsAt": 1798740006000,
    "genre": "Action",
-   "hue": 84,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4942420/header.jpg"
+   "hue": 32,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4843520/header.jpg"
   },
   {
-   "id": 4942440,
-   "title": "RAIDEN FIGHTERS JET REMIX",
-   "usd": 10.39,
-   "usdNormal": 12.99,
+   "id": 5564230,
+   "title": "MouseJailer",
+   "usd": 7.99,
+   "usdNormal": 9.99,
    "off": 20,
-   "endsAt": 1799344804000,
+   "endsAt": 1799344803000,
    "genre": "Action",
-   "hue": 101,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4942440/header.jpg"
+   "hue": 340,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5564230/header.jpg"
+  },
+  {
+   "id": 5669440,
+   "title": "Antwork",
+   "usd": 1.59,
+   "usdNormal": 1.99,
+   "off": 20,
+   "endsAt": 1799344807000,
+   "genre": "Action",
+   "hue": 128,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5669440/header.jpg"
   },
   {
    "id": 5714680,
@@ -4607,37 +4629,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 2607340,
-   "title": "VPet - Travel Pet",
-   "usd": 5.09,
-   "usdNormal": 5.99,
+   "id": 5676970,
+   "title": "Kakushigami | 隠し神",
+   "usd": 3.39,
+   "usdNormal": 3.99,
    "off": 15,
-   "endsAt": 1799344852000,
+   "endsAt": 1799344847000,
    "genre": "Action",
-   "hue": 291,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2607340/header.jpg"
-  },
-  {
-   "id": 5137000,
-   "title": "Tidy & Bright: Together at the Christmas Market",
-   "usd": 4.24,
-   "usdNormal": 4.99,
-   "off": 15,
-   "endsAt": 1799344835000,
-   "genre": "Action",
-   "hue": 96,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5137000/header.jpg"
-  },
-  {
-   "id": 5675690,
-   "title": "Solarflare - Decks of Destiny",
-   "usd": 12.74,
-   "usdNormal": 14.99,
-   "off": 15,
-   "endsAt": 1799344856000,
-   "genre": "Action",
-   "hue": 101,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5675690/header.jpg"
+   "hue": 165,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5676970/header.jpg"
   },
   {
    "id": 5685340,
@@ -4651,15 +4651,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5685340/header.jpg"
   },
   {
-   "id": 5717110,
-   "title": "DELO №17",
-   "usd": 6.79,
-   "usdNormal": 7.99,
+   "id": 5689490,
+   "title": "Sexy Alchemy: Her Private Collection",
+   "usd": 4.24,
+   "usdNormal": 4.99,
    "off": 15,
-   "endsAt": 1799344814000,
+   "endsAt": 1799344816000,
    "genre": "Action",
-   "hue": 48,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5717110/header.jpg"
+   "hue": 120,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5689490/header.jpg"
   },
   {
    "id": 5770280,
@@ -4671,6 +4671,17 @@
    "genre": "Action",
    "hue": 232,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5770280/header.jpg"
+  },
+  {
+   "id": 5774950,
+   "title": "Promise Everything",
+   "usd": 16.99,
+   "usdNormal": 19.99,
+   "off": 15,
+   "endsAt": 1799344803000,
+   "genre": "Action",
+   "hue": 288,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5774950/header.jpg"
   },
   {
    "id": 4706370,
@@ -4717,6 +4728,39 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5430090/header.jpg"
   },
   {
+   "id": 5602400,
+   "title": "Your Lovely Legs",
+   "usd": 8.09,
+   "usdNormal": 8.99,
+   "off": 10,
+   "endsAt": 1799344836000,
+   "genre": "Action",
+   "hue": 249,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5602400/header.jpg"
+  },
+  {
+   "id": 5615030,
+   "title": "Spare Parts: Episode 3",
+   "usd": 13.49,
+   "usdNormal": 14.99,
+   "off": 10,
+   "endsAt": 1798740006000,
+   "genre": "Action",
+   "hue": 73,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5615030/header.jpg"
+  },
+  {
+   "id": 5765590,
+   "title": "履歴書書き山雛!!",
+   "usd": 6.29,
+   "usdNormal": 6.99,
+   "off": 10,
+   "endsAt": 1798740022000,
+   "genre": "Action",
+   "hue": 288,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5765590/header.jpg"
+  },
+  {
    "id": 1675200,
    "title": "Steam Deck",
    "usd": 399,
@@ -4747,16 +4791,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3171930/header.jpg"
   },
   {
-   "id": 3382070,
-   "title": "Queen of treasure isle",
-   "usd": 9,
-   "usdNormal": 9,
-   "off": 0,
-   "genre": "Action",
-   "hue": 129,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3382070/header.jpg"
-  },
-  {
    "id": 4165890,
    "title": "Steam Frame",
    "usd": 1059,
@@ -4777,6 +4811,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
+   "id": 4600910,
+   "title": "Dendron 64",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4600910/header.jpg"
+  },
+  {
    "id": 5499710,
    "title": "Doodles Quiz Game",
    "usd": 1.99,
@@ -4787,24 +4831,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5499710/header.jpg"
   },
   {
-   "id": 5618090,
-   "title": "Barely Roadworthy",
-   "usd": 3.99,
-   "usdNormal": 3.99,
+   "id": 5769260,
+   "title": "Thralls of Gauntmere",
+   "usd": 9.99,
+   "usdNormal": 9.99,
    "off": 0,
    "genre": "Action",
-   "hue": 76,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5618090/header.jpg"
-  },
-  {
-   "id": 5702350,
-   "title": "Enigma 谜",
-   "usd": 9.77,
-   "usdNormal": 9.77,
-   "off": 0,
-   "genre": "Action",
-   "hue": 223,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5702350/header.jpg"
+   "hue": 243,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5769260/header.jpg"
   },
   {
    "id": 5795450,
