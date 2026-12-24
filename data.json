@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:13:43.948Z",
+ "updated": "2026-12-24T09:57:43.061Z",
  "rate": 333.24,
  "games": [
   {
@@ -2174,16 +2174,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4376,6 +4366,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4398,6 +4398,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
+   "id": 266410,
+   "title": "iRacing",
+   "usd": 4.63,
+   "usdNormal": 11.59,
+   "off": 60,
+   "endsAt": 1799085600000,
+   "genre": "Racing",
+   "hue": 79,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
+  },
+  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4409,15 +4420,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 756360,
-   "title": "LINCH",
-   "usd": 3.59,
-   "usdNormal": 5.99,
+   "id": 4036510,
+   "title": "EGGREGIOUS",
+   "usd": 2.99,
+   "usdNormal": 4.99,
    "off": 40,
-   "endsAt": 1799258443000,
+   "endsAt": 1799344803000,
    "genre": "Action",
-   "hue": 246,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/756360/header.jpg"
+   "hue": 51,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4036510/header.jpg"
+  },
+  {
+   "id": 5219870,
+   "title": "Academy Anomaly",
+   "usd": 4.79,
+   "usdNormal": 7.99,
+   "off": 40,
+   "endsAt": 1799258439000,
+   "genre": "Action",
+   "hue": 39,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5219870/header.jpg"
   },
   {
    "id": 5617580,
@@ -4453,26 +4475,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 4435490,
-   "title": "Call of Duty®: Modern Warfare® 4",
-   "usd": 48.99,
-   "usdNormal": 69.99,
+   "id": 5733600,
+   "title": "Four Seasons Yard",
+   "usd": 6.99,
+   "usdNormal": 9.99,
    "off": 30,
-   "endsAt": 1799085600000,
+   "endsAt": 1799344818000,
    "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
-   "id": 5690770,
-   "title": "Truck or Treat",
-   "usd": 3.49,
-   "usdNormal": 4.99,
-   "off": 30,
-   "endsAt": 1799258411000,
-   "genre": "Action",
-   "hue": 102,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5690770/header.jpg"
+   "hue": 12,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5733600/header.jpg"
   },
   {
    "id": 2288340,
@@ -4484,17 +4495,6 @@
    "genre": "Action",
    "hue": 318,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
-  },
-  {
-   "id": 3156770,
-   "title": "Witchfire",
-   "usd": 27.99,
-   "usdNormal": 39.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 165,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
   },
   {
    "id": 5704030,
@@ -4519,17 +4519,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1189410/header.jpg"
   },
   {
-   "id": 2406770,
-   "title": "Bodycam",
-   "usd": 24.99,
-   "usdNormal": 33.32,
-   "off": 25,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 149,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
-  },
-  {
    "id": 3586090,
    "title": "Cthulhu Mythos RPG: Call of the Crystal Plus",
    "usd": 12.74,
@@ -4541,15 +4530,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3586090/header.jpg"
   },
   {
-   "id": 5145160,
-   "title": "Set, Bounce, Cheese!",
-   "usd": 3.74,
-   "usdNormal": 4.99,
+   "id": 5050200,
+   "title": "Gold Seller",
+   "usd": 2.99,
+   "usdNormal": 3.99,
    "off": 25,
-   "endsAt": 1799258405000,
+   "endsAt": 1799344824000,
    "genre": "Action",
-   "hue": 136,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5145160/header.jpg"
+   "hue": 247,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5050200/header.jpg"
+  },
+  {
+   "id": 2406770,
+   "title": "Bodycam",
+   "usd": 24.99,
+   "usdNormal": 33.32,
+   "off": 25,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 149,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
    "id": 4487590,
@@ -4563,39 +4563,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4487590/header.jpg"
   },
   {
-   "id": 4906950,
-   "title": "Can't Escape It",
-   "usd": 6.39,
-   "usdNormal": 7.99,
-   "off": 20,
-   "endsAt": 1799258401000,
-   "genre": "Action",
-   "hue": 239,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4906950/header.jpg"
-  },
-  {
-   "id": 4998980,
-   "title": "Stellar Orbit",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1798653620000,
-   "genre": "Action",
-   "hue": 135,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4998980/header.jpg"
-  },
-  {
-   "id": 5430380,
-   "title": "Banker Milo: Tidy Up the Bank",
-   "usd": 3.19,
-   "usdNormal": 3.99,
-   "off": 20,
-   "endsAt": 1798912806000,
-   "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5430380/header.jpg"
-  },
-  {
    "id": 5535820,
    "title": "Little Cooks",
    "usd": 7.99,
@@ -4605,6 +4572,39 @@
    "genre": "Action",
    "hue": 161,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5535820/header.jpg"
+  },
+  {
+   "id": 5643400,
+   "title": "Cyclomachy",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1799258440000,
+   "genre": "Action",
+   "hue": 72,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5643400/header.jpg"
+  },
+  {
+   "id": 5695160,
+   "title": "IROMIZU: Pour & Paint",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1799344820000,
+   "genre": "Action",
+   "hue": 219,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695160/header.jpg"
+  },
+  {
+   "id": 5696360,
+   "title": "ROLLKEEPER",
+   "usd": 4.79,
+   "usdNormal": 5.99,
+   "off": 20,
+   "endsAt": 1799344823000,
+   "genre": "Action",
+   "hue": 263,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5696360/header.jpg"
   },
   {
    "id": 5716050,
@@ -4618,50 +4618,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5716050/header.jpg"
   },
   {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "usd": 15.99,
-   "usdNormal": 19.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
-  },
-  {
-   "id": 5335510,
-   "title": "Moon Sweepers",
-   "usd": 7.19,
-   "usdNormal": 8.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 281,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
-  },
-  {
-   "id": 4212220,
-   "title": "How I Spent The Summer",
-   "usd": 1.69,
-   "usdNormal": 1.99,
-   "off": 15,
-   "endsAt": 1798653657000,
-   "genre": "Action",
-   "hue": 207,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4212220/header.jpg"
-  },
-  {
-   "id": 4668830,
-   "title": "SPACEL",
-   "usd": 4.24,
-   "usdNormal": 4.99,
-   "off": 15,
-   "endsAt": 1798653628000,
-   "genre": "Action",
-   "hue": 230,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4668830/header.jpg"
-  },
-  {
    "id": 4883910,
    "title": "Seize Siege TD",
    "usd": 3.39,
@@ -4671,6 +4627,17 @@
    "genre": "Action",
    "hue": 185,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4883910/header.jpg"
+  },
+  {
+   "id": 4926900,
+   "title": "Bato Battle",
+   "usd": 8.49,
+   "usdNormal": 9.99,
+   "off": 15,
+   "endsAt": 1798653654000,
+   "genre": "Action",
+   "hue": 78,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4926900/header.jpg"
   },
   {
    "id": 5021430,
@@ -4706,15 +4673,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5535980/header.jpg"
   },
   {
-   "id": 4498810,
-   "title": "Jingle Blocks",
-   "usd": 4.49,
-   "usdNormal": 4.99,
-   "off": 10,
-   "endsAt": 1799258416000,
+   "id": 5633310,
+   "title": "HT desktop",
+   "usd": 2.97,
+   "usdNormal": 3.5,
+   "off": 15,
+   "endsAt": 1798740012000,
    "genre": "Action",
-   "hue": 277,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4498810/header.jpg"
+   "hue": 160,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5633310/header.jpg"
   },
   {
    "id": 5221280,
@@ -4728,15 +4695,25 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5221280/header.jpg"
   },
   {
-   "id": 5582160,
-   "title": "Snow Day",
-   "usd": 6.29,
-   "usdNormal": 6.99,
+   "id": 5649130,
+   "title": "No Questions Asked? As If!",
+   "usd": 14.39,
+   "usdNormal": 15.99,
    "off": 10,
-   "endsAt": 1798653625000,
+   "endsAt": 1799344820000,
+   "genre": "RPG",
+   "hue": 229,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5649130/header.jpg"
+  },
+  {
+   "id": 1202520,
+   "title": "Fallout 1st",
+   "usd": 12.99,
+   "usdNormal": 12.99,
+   "off": 0,
    "genre": "Action",
-   "hue": 231,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5582160/header.jpg"
+   "hue": 269,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202520/header.jpg"
   },
   {
    "id": 1675200,
@@ -4747,6 +4724,16 @@
    "genre": "Action",
    "hue": 281,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
+  },
+  {
+   "id": 3789710,
+   "title": "THE ARMED SIBLINGS",
+   "usd": 2,
+   "usdNormal": 2,
+   "off": 0,
+   "genre": "Action",
+   "hue": 5,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3789710/header.jpg"
   },
   {
    "id": 4165890,
@@ -4769,34 +4756,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 5564920,
-   "title": "Pocket Eden",
-   "usd": 6.99,
-   "usdNormal": 6.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 18,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5564920/header.jpg"
-  },
-  {
-   "id": 5623920,
-   "title": "FIREDAMP",
+   "id": 4682940,
+   "title": "Sole Ruler",
    "usd": 4.99,
    "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 150,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5623920/header.jpg"
-  },
-  {
-   "id": 5630570,
-   "title": "Cherry — A Desktop Cat",
-   "usd": 3.99,
-   "usdNormal": 3.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 200,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5630570/header.jpg"
+   "hue": 163,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4682940/header.jpg"
   },
   {
    "id": 5635240,
@@ -4807,26 +4774,6 @@
    "genre": "Action",
    "hue": 82,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5635240/header.jpg"
-  },
-  {
-   "id": 5669360,
-   "title": "Zombie Rapture Blue",
-   "usd": 14.99,
-   "usdNormal": 14.99,
-   "off": 0,
-   "genre": "Horror",
-   "hue": 95,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5669360/header.jpg"
-  },
-  {
-   "id": 5673950,
-   "title": "Ho Ho Oh No!",
-   "usd": 6.99,
-   "usdNormal": 6.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 321,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673950/header.jpg"
   },
   {
    "id": 5756280,
