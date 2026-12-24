@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T21:47:36.799Z",
- "rate": 333.21,
+ "updated": "2026-12-24T01:09:27.983Z",
+ "rate": 333.24,
  "games": [
   {
    "id": 100299542,
@@ -513,7 +513,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 400,
-   "normal": 4990,
+   "normal": 5000,
    "hue": 156,
    "rating": 4.65,
    "offers": [
@@ -524,7 +524,7 @@
     },
     {
      "store": "Gamesplanet",
-     "price": 4990,
+     "price": 5000,
      "url": "https://www.cheapshark.com/redirect?dealID=CdqCIlYM7hS74A7gasnXNFYEfDmfQMxNU9KlZX9ibYQ%3D"
     }
    ],
@@ -681,7 +681,7 @@
     },
     {
      "store": "GameBillet",
-     "price": 5590,
+     "price": 5600,
      "url": "https://www.cheapshark.com/redirect?dealID=BvT8OhZrctaeov6sILtY4koD9ZiZx6PO%2F%2Fc250gq6D4%3D"
     },
     {
@@ -906,7 +906,7 @@
    "genre": "Strategy",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 4990,
+   "normal": 5000,
    "hue": 14,
    "rating": 4.7,
    "offers": [
@@ -928,7 +928,7 @@
    "genre": "RPG",
    "plat": "GOG",
    "sale": 500,
-   "normal": 4990,
+   "normal": 5000,
    "hue": 127,
    "rating": 4.55,
    "offers": [
@@ -944,7 +944,7 @@
     },
     {
      "store": "GamersGate",
-     "price": 4990,
+     "price": 5000,
      "url": "https://www.cheapshark.com/redirect?dealID=otsknO0ePr8%2Bgnf9yAua1bi6D9bmStzY8Vb8Ackw9LY%3D"
     }
    ],
@@ -1164,7 +1164,7 @@
    "genre": "Adventure",
    "plat": "Steam",
    "sale": 500,
-   "normal": 4990,
+   "normal": 5000,
    "hue": 143,
    "rating": 4.55,
    "offers": [
@@ -1393,7 +1393,7 @@
    "genre": "Action",
    "plat": "GameBillet",
    "sale": 400,
-   "normal": 4990,
+   "normal": 5000,
    "hue": 204,
    "rating": 4.4,
    "offers": [
@@ -1744,6 +1744,21 @@
  ],
  "news": [
   {
+   "id": 200801276,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-23T23:59:30.000Z",
+   "g": {
+    "id": 300254517,
+    "genre": "Action",
+    "hue": 357
+   }
+  },
+  {
    "id": 200700962,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1952,21 +1967,6 @@
     "genre": "Action",
     "hue": 114
    }
-  },
-  {
-   "id": 200891166,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Gaming mouse deals 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T10:56:07.000Z",
-   "g": {
-    "id": 300634823,
-    "genre": "Action",
-    "hue": 143
-   }
   }
  ],
  "keys": [
@@ -2169,16 +2169,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4371,6 +4361,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4413,28 +4413,6 @@
    "genre": "Action",
    "hue": 246,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/756360/header.jpg"
-  },
-  {
-   "id": 5541860,
-   "title": "Driftage",
-   "usd": 2.99,
-   "usdNormal": 4.99,
-   "off": 40,
-   "endsAt": 1799258440000,
-   "genre": "Racing",
-   "hue": 182,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5541860/header.jpg"
-  },
-  {
-   "id": 5573730,
-   "title": "AeroStudio 3D",
-   "usd": 1.19,
-   "usdNormal": 1.99,
-   "off": 40,
-   "endsAt": 1799258424000,
-   "genre": "Action",
-   "hue": 26,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5573730/header.jpg"
   },
   {
    "id": 5591880,
@@ -4501,6 +4479,28 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
+  },
+  {
+   "id": 5690770,
+   "title": "Truck or Treat",
+   "usd": 3.49,
+   "usdNormal": 4.99,
+   "off": 30,
+   "endsAt": 1799258411000,
+   "genre": "Action",
+   "hue": 102,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5690770/header.jpg"
+  },
+  {
+   "id": 2288340,
+   "title": "ACE COMBAT 8: WINGS OF THEVE",
+   "usd": 48.99,
+   "usdNormal": 69.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 318,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
    "id": 3156770,
@@ -4602,15 +4602,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5174850/header.jpg"
   },
   {
-   "id": 1203620,
-   "title": "Enshrouded",
-   "usd": 31.99,
-   "usdNormal": 39.99,
+   "id": 5430380,
+   "title": "Banker Milo: Tidy Up the Bank",
+   "usd": 3.19,
+   "usdNormal": 3.99,
    "off": 20,
-   "endsAt": 1799085600000,
+   "endsAt": 1798912806000,
    "genre": "Action",
-   "hue": 33,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5430380/header.jpg"
   },
   {
    "id": 1799840,
@@ -4646,6 +4646,50 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3888480/header.jpg"
   },
   {
+   "id": 4668830,
+   "title": "SPACEL",
+   "usd": 4.24,
+   "usdNormal": 4.99,
+   "off": 15,
+   "endsAt": 1798653628000,
+   "genre": "Action",
+   "hue": 230,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4668830/header.jpg"
+  },
+  {
+   "id": 4883910,
+   "title": "Seize Siege TD",
+   "usd": 3.39,
+   "usdNormal": 3.99,
+   "off": 15,
+   "endsAt": 1799258407000,
+   "genre": "Action",
+   "hue": 185,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4883910/header.jpg"
+  },
+  {
+   "id": 5021430,
+   "title": "Beat Ten",
+   "usd": 5.09,
+   "usdNormal": 5.99,
+   "off": 15,
+   "endsAt": 1799258424000,
+   "genre": "Action",
+   "hue": 83,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5021430/header.jpg"
+  },
+  {
+   "id": 5184500,
+   "title": "F-2 MISSIONS: CASE ONE",
+   "usd": 21.24,
+   "usdNormal": 24.99,
+   "off": 15,
+   "endsAt": 1799258419000,
+   "genre": "Action",
+   "hue": 264,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5184500/header.jpg"
+  },
+  {
    "id": 5504880,
    "title": "PenguinIsland",
    "usd": 1.69,
@@ -4668,17 +4712,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5623270/header.jpg"
   },
   {
-   "id": 5626680,
-   "title": "Go to Bed!",
-   "usd": 5.94,
-   "usdNormal": 6.99,
-   "off": 15,
-   "endsAt": 1799258455000,
-   "genre": "Action",
-   "hue": 189,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5626680/header.jpg"
-  },
-  {
    "id": 5695310,
    "title": "Mugkeeper: Tidy Up the Grand Mug Hall!",
    "usd": 2.54,
@@ -4690,15 +4723,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695310/header.jpg"
   },
   {
-   "id": 5026310,
-   "title": "OVERSWARM",
+   "id": 4519230,
+   "title": "Penguin Pirates",
    "usd": 8.99,
    "usdNormal": 9.99,
    "off": 10,
-   "endsAt": 1798653618000,
+   "endsAt": 1798653636000,
    "genre": "Action",
-   "hue": 132,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5026310/header.jpg"
+   "hue": 286,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4519230/header.jpg"
   },
   {
    "id": 5490130,
@@ -4744,16 +4777,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
-   "id": 4165870,
-   "title": "Steam Controller",
-   "usd": 99,
-   "usdNormal": 99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 100,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
-  },
-  {
    "id": 4165890,
    "title": "Steam Frame",
    "usd": 1059,
@@ -4772,16 +4795,6 @@
    "genre": "Action",
    "hue": 71,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
-  },
-  {
-   "id": 5565910,
-   "title": "Mini Shipping",
-   "usd": 5.99,
-   "usdNormal": 5.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 247,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5565910/header.jpg"
   },
   {
    "id": 5623920,
@@ -4804,6 +4817,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5625250/header.jpg"
   },
   {
+   "id": 5669360,
+   "title": "Zombie Rapture Blue",
+   "usd": 14.99,
+   "usdNormal": 14.99,
+   "off": 0,
+   "genre": "Horror",
+   "hue": 95,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5669360/header.jpg"
+  },
+  {
    "id": 5673950,
    "title": "Ho Ho Oh No!",
    "usd": 6.99,
@@ -4812,16 +4835,6 @@
    "genre": "Action",
    "hue": 321,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673950/header.jpg"
-  },
-  {
-   "id": 5680000,
-   "title": "Milky On Air",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 235,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5680000/header.jpg"
   }
  ]
 }
