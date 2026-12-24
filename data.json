@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:58:19.107Z",
+ "updated": "2026-12-24T07:13:43.948Z",
  "rate": 333.24,
  "games": [
   {
@@ -32,65 +32,6 @@
    "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
    "desc": "Fortune Seller",
    "url": "https://store.epicgames.com/en-US/p/fortune-seller-218103"
-  },
-  {
-   "id": 340618,
-   "title": "Waltz and Jam",
-   "genre": "Adventure",
-   "plat": "Fanatical",
-   "sale": 7080,
-   "normal": 14320,
-   "hue": 317,
-   "rating": 4.6,
-   "offers": [
-    {
-     "store": "Fanatical",
-     "price": 7080,
-     "url": "https://www.cheapshark.com/redirect?dealID=XrMkZnuThIEha%2FBg1A%2B7ME98vcOhCkRmuED%2BTEafmfQ%3D"
-    },
-    {
-     "store": "Steam",
-     "price": 8030,
-     "url": "https://www.cheapshark.com/redirect?dealID=hKHWcOEZrD4DLe0gVt%2Bqh0q6I8HuZXAyZJ9KXVCUOBE%3D"
-    }
-   ],
-   "lowest": 6910,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2686570/header.jpg",
-   "desc": "Waltz and Jam is a single-player action-adventure platformer following the adventures of Waltz, a pure soul, and Jam, his lovable dog companion. It is set in an afterlife born from a unique reimagination of the Seven...",
-   "rel": "2026-12-02",
-   "url": "https://www.cheapshark.com/redirect?dealID=XrMkZnuThIEha%2FBg1A%2B7ME98vcOhCkRmuED%2BTEafmfQ%3D"
-  },
-  {
-   "id": 285631,
-   "title": "Gray Zone Warfare",
-   "genre": "Shooter",
-   "plat": "GameBillet",
-   "sale": 7350,
-   "normal": 13330,
-   "hue": 207,
-   "rating": 3.7,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 7350,
-     "url": "https://www.cheapshark.com/redirect?dealID=QR0CmPEKsDGUYEhN%2B4TN4iXxFtPw05swgEV0NQ1mWM0%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 8660,
-     "url": "https://www.cheapshark.com/redirect?dealID=nugMKgw%2BrFITk2HauITu32gSKG%2FfqavqESMi7cLKg0k%3D"
-    },
-    {
-     "store": "Steam",
-     "price": 8660,
-     "url": "https://www.cheapshark.com/redirect?dealID=TWtp9Qcp5CDEu0qsteGxrM0WpdAifR%2FsOMtW0yURvjo%3D"
-    }
-   ],
-   "lowest": 7350,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2479810/header.jpg",
-   "desc": "Enter a high-stakes PvE-first open-world tactical shooter set on a quarantined Southeast Asian island torn apart by faction warfare. Deploy as an elite operator, fight solo or with your squad to carry out missions, earn...",
-   "rel": "2024-04-30",
-   "url": "https://www.cheapshark.com/redirect?dealID=QR0CmPEKsDGUYEhN%2B4TN4iXxFtPw05swgEV0NQ1mWM0%3D"
   },
   {
    "id": 227942,
@@ -1740,6 +1681,70 @@
    "desc": "Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting...",
    "rel": "2016-02-25",
    "url": "https://www.cheapshark.com/redirect?dealID=%2BvURJX%2FPIgxP3pVDtO5AtytvWi9HKRVwZqUrjlL00IQ%3D"
+  },
+  {
+   "id": 456,
+   "title": "Tomb Raider: Anniversary",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 330,
+   "normal": 3000,
+   "hue": 219,
+   "rating": 3.95,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=3zucYvHbJS202YS97ITT1PU%2BA%2Fl2RdF52OChuSszomU%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 3000,
+     "url": "https://www.cheapshark.com/redirect?dealID=x1tWXn4JqhymGpDor5yB1eZIgyS2ZACkeRcD5unj4Zk%3D"
+    }
+   ],
+   "lowest": 270,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/8000/header.jpg",
+   "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
+   "rel": "2007-06-05",
+   "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
+  },
+  {
+   "id": 247663,
+   "title": "Marvels Midnight Suns",
+   "genre": "Action",
+   "plat": "GameBillet",
+   "sale": 1630,
+   "normal": 19990,
+   "hue": 91,
+   "rating": 4.15,
+   "offers": [
+    {
+     "store": "GameBillet",
+     "price": 1630,
+     "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 1700,
+     "url": "https://www.cheapshark.com/redirect?dealID=xOo1qExffdlm9T0Fc7t2N9H7c1QHd9V1s1bTBeur8ws%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 1740,
+     "url": "https://www.cheapshark.com/redirect?dealID=9unHxDjIZfGumDQhZkb8j02LGSvH6Lao2ICicJN7ASI%3D"
+    }
+   ],
+   "lowest": 1680,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/368260/header.jpg",
+   "desc": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
+   "rel": "2022-12-01",
+   "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
   }
  ],
  "news": [
@@ -2199,6 +2204,16 @@
    "genre": "Racing",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/621830/header.jpg"
+  },
+  {
+   "id": 773740,
+   "title": "Overpass",
+   "usd": 0.99,
+   "usdNormal": 19.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 245,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg"
   },
   {
    "id": 1233570,
@@ -4361,16 +4376,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
-   "id": 2703220,
-   "title": "3D PUZZLE - World War II",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4413,28 +4418,6 @@
    "genre": "Action",
    "hue": 246,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/756360/header.jpg"
-  },
-  {
-   "id": 5591880,
-   "title": "Rogue AI Ate My Love Life",
-   "usd": 2.39,
-   "usdNormal": 3.99,
-   "off": 40,
-   "endsAt": 1799258420000,
-   "genre": "Action",
-   "hue": 358,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5591880/header.jpg"
-  },
-  {
-   "id": 5605790,
-   "title": "I, TANK",
-   "usd": 4.8,
-   "usdNormal": 8,
-   "off": 40,
-   "endsAt": 1798653655000,
-   "genre": "Action",
-   "hue": 151,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5605790/header.jpg"
   },
   {
    "id": 5617580,
@@ -4514,6 +4497,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
   },
   {
+   "id": 5704030,
+   "title": "Party Party Time Super",
+   "usd": 4.96,
+   "usdNormal": 6.99,
+   "off": 29,
+   "endsAt": 1799258407000,
+   "genre": "Action",
+   "hue": 68,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5704030/header.jpg"
+  },
+  {
+   "id": 1189410,
+   "title": "Whisperwood Idle",
+   "usd": 1.49,
+   "usdNormal": 1.99,
+   "off": 25,
+   "endsAt": 1798653655000,
+   "genre": "Action",
+   "hue": 349,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1189410/header.jpg"
+  },
+  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4525,6 +4530,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
+   "id": 3586090,
+   "title": "Cthulhu Mythos RPG: Call of the Crystal Plus",
+   "usd": 12.74,
+   "usdNormal": 16.99,
+   "off": 25,
+   "endsAt": 1799258457000,
+   "genre": "RPG",
+   "hue": 26,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3586090/header.jpg"
+  },
+  {
    "id": 5145160,
    "title": "Set, Bounce, Cheese!",
    "usd": 3.74,
@@ -4534,6 +4550,17 @@
    "genre": "Action",
    "hue": 136,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5145160/header.jpg"
+  },
+  {
+   "id": 4487590,
+   "title": "Chicken Inc.",
+   "usd": 2.3,
+   "usdNormal": 2.99,
+   "off": 23,
+   "endsAt": 1798653600000,
+   "genre": "Action",
+   "hue": 339,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4487590/header.jpg"
   },
   {
    "id": 4906950,
@@ -4558,17 +4585,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4998980/header.jpg"
   },
   {
-   "id": 5174850,
-   "title": "Relocate Motorhomes Simulator",
-   "usd": 19.99,
-   "usdNormal": 24.99,
-   "off": 20,
-   "endsAt": 1798653619000,
-   "genre": "Simulation",
-   "hue": 302,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5174850/header.jpg"
-  },
-  {
    "id": 5430380,
    "title": "Banker Milo: Tidy Up the Bank",
    "usd": 3.19,
@@ -4578,6 +4594,17 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5430380/header.jpg"
+  },
+  {
+   "id": 5535820,
+   "title": "Little Cooks",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1798653631000,
+   "genre": "Action",
+   "hue": 161,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5535820/header.jpg"
   },
   {
    "id": 5716050,
@@ -4613,15 +4640,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
-   "id": 3888480,
-   "title": "Little Re-collector",
-   "usd": 12.74,
-   "usdNormal": 14.99,
+   "id": 4212220,
+   "title": "How I Spent The Summer",
+   "usd": 1.69,
+   "usdNormal": 1.99,
    "off": 15,
-   "endsAt": 1798653603000,
+   "endsAt": 1798653657000,
    "genre": "Action",
-   "hue": 125,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3888480/header.jpg"
+   "hue": 207,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4212220/header.jpg"
   },
   {
    "id": 4668830,
@@ -4668,15 +4695,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5184500/header.jpg"
   },
   {
-   "id": 5695310,
-   "title": "Mugkeeper: Tidy Up the Grand Mug Hall!",
+   "id": 5535980,
+   "title": "Sprout",
    "usd": 2.54,
    "usdNormal": 2.99,
    "off": 15,
-   "endsAt": 1798653612000,
+   "endsAt": 1798740045000,
    "genre": "Action",
-   "hue": 358,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695310/header.jpg"
+   "hue": 353,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5535980/header.jpg"
   },
   {
    "id": 4498810,
@@ -4690,37 +4717,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4498810/header.jpg"
   },
   {
-   "id": 4519230,
-   "title": "Penguin Pirates",
-   "usd": 8.99,
-   "usdNormal": 9.99,
+   "id": 5221280,
+   "title": "Dinosaur Quiz Trivia - Prehistoric Brain Challenge",
+   "usd": 7.19,
+   "usdNormal": 7.99,
    "off": 10,
-   "endsAt": 1798653636000,
+   "endsAt": 1798653619000,
    "genre": "Action",
-   "hue": 286,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4519230/header.jpg"
+   "hue": 263,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5221280/header.jpg"
   },
   {
-   "id": 5490130,
-   "title": "Amezida",
-   "usd": 9,
-   "usdNormal": 10,
-   "off": 10,
-   "endsAt": 1799258441000,
-   "genre": "Action",
-   "hue": 325,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5490130/header.jpg"
-  },
-  {
-   "id": 5518400,
-   "title": "A Game About Digging For Worms",
+   "id": 5582160,
+   "title": "Snow Day",
    "usd": 6.29,
    "usdNormal": 6.99,
    "off": 10,
-   "endsAt": 1799258443000,
+   "endsAt": 1798653625000,
    "genre": "Action",
-   "hue": 300,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5518400/header.jpg"
+   "hue": 231,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5582160/header.jpg"
   },
   {
    "id": 1675200,
@@ -4761,16 +4777,6 @@
    "genre": "Action",
    "hue": 18,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5564920/header.jpg"
-  },
-  {
-   "id": 5611830,
-   "title": "Twoops",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 22,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5611830/header.jpg"
   },
   {
    "id": 5623920,
@@ -4831,6 +4837,16 @@
    "genre": "Action",
    "hue": 203,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5756280/header.jpg"
+  },
+  {
+   "id": 5795690,
+   "title": "Rhyme Invasion",
+   "usd": 8.99,
+   "usdNormal": 8.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 194,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5795690/header.jpg"
   }
  ]
 }
