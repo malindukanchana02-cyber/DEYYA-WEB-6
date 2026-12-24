@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:56:40.681Z",
+ "updated": "2026-12-24T18:56:16.999Z",
  "rate": 333.24,
  "games": [
   {
@@ -11,9 +11,8 @@
    "normal": 0,
    "hue": 187,
    "rating": 0,
-   "upcoming": true,
+   "today": "free",
    "endsAt": 1798214400000,
-   "startsAt": 1798128000000,
    "img": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
    "desc": "Sea of Stars: Sunset Edition",
    "url": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97"
@@ -33,21 +32,6 @@
    "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "desc": "Mystery Game 10 - Holiday Sale 2026",
    "url": "https://store.epicgames.com/en-US/p/[]"
-  },
-  {
-   "id": 100217630,
-   "title": "Fortune Seller",
-   "genre": "Adventure",
-   "plat": "Epic",
-   "sale": 0,
-   "normal": 0,
-   "hue": 302,
-   "rating": 0,
-   "today": "free",
-   "endsAt": 1798128000000,
-   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
-   "desc": "Fortune Seller",
-   "url": "https://store.epicgames.com/en-US/p/fortune-seller-218103"
   },
   {
    "id": 227942,
@@ -1284,7 +1268,7 @@
    "lowest": 2000,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1142710/header.jpg",
    "desc": "The cataclysmic conclusion to the Total War: WARHAMMER trilogy is here. Rally your forces and step into the Realm of Chaos, a dimension of mind-bending horror where the very fate of the world will be decided. Will you...",
-   "rel": "2022-02-17",
+   "rel": "2022-02-16",
    "url": "https://www.cheapshark.com/redirect?dealID=z933V0e72mT%2BSu66Mql25DCUsCqnlmsnJLFole9koG0%3D"
   },
   {
@@ -1765,6 +1749,81 @@
  ],
  "news": [
   {
+   "id": 200137863,
+   "cat": "REVIEW",
+   "col": "#b58aff",
+   "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-24T18:03:33.000Z",
+   "g": {
+    "id": 300360721,
+    "genre": "Action",
+    "hue": 1
+   }
+  },
+  {
+   "id": 200800071,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-24T18:00:00.000Z",
+   "g": {
+    "id": 300567222,
+    "genre": "Action",
+    "hue": 222
+   }
+  },
+  {
+   "id": 200420180,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-24T17:36:37.000Z",
+   "g": {
+    "id": 300227190,
+    "genre": "Action",
+    "hue": 30
+   }
+  },
+  {
+   "id": 200435354,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "2026 was the year I got into MOBAs, but only one managed to stick",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-24T17:00:00.000Z",
+   "g": {
+    "id": 300847307,
+    "genre": "Action",
+    "hue": 227
+   }
+  },
+  {
+   "id": 200579812,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-24T16:00:00.000Z",
+   "g": {
+    "id": 300552394,
+    "genre": "Strategy",
+    "hue": 154
+   }
+  },
+  {
    "id": 200565379,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1912,81 +1971,6 @@
     "id": 300067687,
     "genre": "Action",
     "hue": 7
-   }
-  },
-  {
-   "id": 200234962,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-23T16:58:10.000Z",
-   "g": {
-    "id": 300471390,
-    "genre": "Action",
-    "hue": 150
-   }
-  },
-  {
-   "id": 200011892,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T15:57:53.000Z",
-   "g": {
-    "id": 300472434,
-    "genre": "Action",
-    "hue": 114
-   }
-  },
-  {
-   "id": 200490029,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Steam is a strip mall now",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T15:00:00.000Z",
-   "g": {
-    "id": 300882519,
-    "genre": "Action",
-    "hue": 159
-   }
-  },
-  {
-   "id": 200288937,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-23T12:00:30.000Z",
-   "g": {
-    "id": 300681898,
-    "genre": "Action",
-    "hue": 58
-   }
-  },
-  {
-   "id": 200563868,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "Best cheap PC controller deals",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T11:23:38.000Z",
-   "g": {
-    "id": 300015779,
-    "genre": "Action",
-    "hue": 299
    }
   }
  ],
@@ -2190,16 +2174,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4392,6 +4366,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
   },
   {
+   "id": 2973580,
+   "title": "Hidden FPS Shooting Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Shooter",
+   "hue": 167,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2973580/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4425,26 +4409,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 3357660,
-   "title": "Christmas Bazaar - Manager Simulator",
-   "usd": 5.99,
-   "usdNormal": 9.99,
+   "id": 5660860,
+   "title": "Chess Champs",
+   "usd": 0.59,
+   "usdNormal": 0.99,
    "off": 40,
-   "endsAt": 1799344810000,
-   "genre": "Simulation",
-   "hue": 27,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3357660/header.jpg"
-  },
-  {
-   "id": 5770790,
-   "title": "Drain The Pool!",
-   "usd": 2.99,
-   "usdNormal": 4.99,
-   "off": 40,
-   "endsAt": 1798740005000,
+   "endsAt": 1799344841000,
    "genre": "Action",
-   "hue": 150,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5770790/header.jpg"
+   "hue": 324,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5660860/header.jpg"
   },
   {
    "id": 1086940,
@@ -4524,17 +4497,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4078430/header.jpg"
   },
   {
-   "id": 2406770,
-   "title": "Bodycam",
-   "usd": 24.99,
-   "usdNormal": 33.32,
-   "off": 25,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 149,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
-  },
-  {
    "id": 3354280,
    "title": "MonGirl Conquest",
    "usd": 14.99,
@@ -4546,15 +4508,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3354280/header.jpg"
   },
   {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "usd": 15.99,
-   "usdNormal": 19.99,
-   "off": 20,
+   "id": 5380250,
+   "title": "Milk Frog, Love Me Again",
+   "usd": 8.24,
+   "usdNormal": 10.99,
+   "off": 25,
+   "endsAt": 1799344828000,
+   "genre": "Action",
+   "hue": 193,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5380250/header.jpg"
+  },
+  {
+   "id": 2406770,
+   "title": "Bodycam",
+   "usd": 24.99,
+   "usdNormal": 33.32,
+   "off": 25,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
+   "hue": 149,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
    "id": 4942400,
@@ -4568,37 +4541,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4942400/header.jpg"
   },
   {
-   "id": 5484670,
-   "title": "Needle In A Haystack Together",
-   "usd": 5.59,
-   "usdNormal": 6.99,
+   "id": 4942420,
+   "title": "RAIDEN FIGHTERS REMIX",
+   "usd": 10.39,
+   "usdNormal": 12.99,
    "off": 20,
-   "endsAt": 1799344858000,
+   "endsAt": 1799344822000,
    "genre": "Action",
-   "hue": 233,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5484670/header.jpg"
+   "hue": 84,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4942420/header.jpg"
   },
   {
-   "id": 5521270,
-   "title": "LingoCrew",
-   "usd": 15.99,
-   "usdNormal": 19.99,
+   "id": 4942440,
+   "title": "RAIDEN FIGHTERS JET REMIX",
+   "usd": 10.39,
+   "usdNormal": 12.99,
    "off": 20,
-   "endsAt": 1799344806000,
+   "endsAt": 1799344804000,
    "genre": "Action",
-   "hue": 178,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5521270/header.jpg"
-  },
-  {
-   "id": 5539230,
-   "title": "Wishing Well",
-   "usd": 6.39,
-   "usdNormal": 7.99,
-   "off": 20,
-   "endsAt": 1799344847000,
-   "genre": "Action",
-   "hue": 75,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5539230/header.jpg"
+   "hue": 101,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4942440/header.jpg"
   },
   {
    "id": 5714680,
@@ -4612,37 +4574,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5714680/header.jpg"
   },
   {
-   "id": 5733720,
-   "title": "Mountain Mover",
-   "usd": 3.19,
-   "usdNormal": 3.99,
+   "id": 5761910,
+   "title": "Lovin Lemons",
+   "usd": 3.99,
+   "usdNormal": 4.99,
    "off": 20,
-   "endsAt": 1798740016000,
+   "endsAt": 1799344841000,
    "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5733720/header.jpg"
+   "hue": 216,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5761910/header.jpg"
   },
   {
-   "id": 5736650,
-   "title": "Burning Boat",
-   "usd": 7.19,
-   "usdNormal": 8.99,
-   "off": 20,
-   "endsAt": 1799344823000,
-   "genre": "Action",
-   "hue": 269,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5736650/header.jpg"
-  },
-  {
-   "id": 3751260,
-   "title": "The Blood of Dawnwalker",
-   "usd": 55.99,
-   "usdNormal": 69.99,
+   "id": 1203620,
+   "title": "Enshrouded",
+   "usd": 31.99,
+   "usdNormal": 39.99,
    "off": 20,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 118,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751260/header.jpg"
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
+  },
+  {
+   "id": 1799840,
+   "title": "Queen's Domain",
+   "usd": 15.99,
+   "usdNormal": 19.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 166,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
    "id": 2607340,
@@ -4656,6 +4618,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2607340/header.jpg"
   },
   {
+   "id": 5137000,
+   "title": "Tidy & Bright: Together at the Christmas Market",
+   "usd": 4.24,
+   "usdNormal": 4.99,
+   "off": 15,
+   "endsAt": 1799344835000,
+   "genre": "Action",
+   "hue": 96,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5137000/header.jpg"
+  },
+  {
    "id": 5675690,
    "title": "Solarflare - Decks of Destiny",
    "usd": 12.74,
@@ -4665,6 +4638,17 @@
    "genre": "Action",
    "hue": 101,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5675690/header.jpg"
+  },
+  {
+   "id": 5685340,
+   "title": "CVLS: Cosmic Vessel Launch Simulator",
+   "usd": 16.99,
+   "usdNormal": 19.99,
+   "off": 15,
+   "endsAt": 1799344855000,
+   "genre": "Simulation",
+   "hue": 273,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5685340/header.jpg"
   },
   {
    "id": 5717110,
@@ -4678,15 +4662,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5717110/header.jpg"
   },
   {
-   "id": 3676550,
-   "title": "Isles of Rain",
-   "usd": 4.99,
-   "usdNormal": 5.55,
-   "off": 10,
-   "endsAt": 1798740034000,
+   "id": 5770280,
+   "title": "Polybreaker",
+   "usd": 3.39,
+   "usdNormal": 3.99,
+   "off": 15,
+   "endsAt": 1798740049000,
    "genre": "Action",
-   "hue": 85,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3676550/header.jpg"
+   "hue": 232,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5770280/header.jpg"
+  },
+  {
+   "id": 4706370,
+   "title": "银心",
+   "usd": 1.79,
+   "usdNormal": 1.99,
+   "off": 10,
+   "endsAt": 1798740011000,
+   "genre": "Action",
+   "hue": 309,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4706370/header.jpg"
   },
   {
    "id": 5064830,
@@ -4700,26 +4695,36 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5064830/header.jpg"
   },
   {
-   "id": 5503170,
-   "title": "Dungeons by the Book",
-   "usd": 8.99,
-   "usdNormal": 9.99,
+   "id": 5319540,
+   "title": "Sweet Hanfu",
+   "usd": 0.89,
+   "usdNormal": 0.99,
    "off": 10,
-   "endsAt": 1798740053000,
-   "genre": "RPG",
-   "hue": 170,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5503170/header.jpg"
+   "endsAt": 1799344812000,
+   "genre": "Action",
+   "hue": 204,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5319540/header.jpg"
   },
   {
-   "id": 5745410,
-   "title": "Go Simulator",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 5430090,
+   "title": "Worm Song",
+   "usd": 2.99,
+   "usdNormal": 3.33,
    "off": 10,
-   "endsAt": 1799344849000,
-   "genre": "Simulation",
-   "hue": 108,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5745410/header.jpg"
+   "endsAt": 1798740022000,
+   "genre": "Action",
+   "hue": 114,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5430090/header.jpg"
+  },
+  {
+   "id": 1675200,
+   "title": "Steam Deck",
+   "usd": 399,
+   "usdNormal": 399,
+   "off": 0,
+   "genre": "Action",
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
    "id": 2272360,
@@ -4772,14 +4777,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 4725420,
-   "title": "Super Magic Ball ! Home Run Derby",
-   "usd": 5,
-   "usdNormal": 5,
+   "id": 5499710,
+   "title": "Doodles Quiz Game",
+   "usd": 1.99,
+   "usdNormal": 1.99,
    "off": 0,
    "genre": "Action",
-   "hue": 338,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4725420/header.jpg"
+   "hue": 183,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5499710/header.jpg"
   },
   {
    "id": 5618090,
@@ -4792,14 +4797,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5618090/header.jpg"
   },
   {
-   "id": 5695990,
-   "title": "Lost Lands: Oblivion",
+   "id": 5702350,
+   "title": "Enigma 谜",
+   "usd": 9.77,
+   "usdNormal": 9.77,
+   "off": 0,
+   "genre": "Action",
+   "hue": 223,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5702350/header.jpg"
+  },
+  {
+   "id": 5795450,
+   "title": "Adaptors",
    "usd": 9.99,
    "usdNormal": 9.99,
    "off": 0,
    "genre": "Action",
-   "hue": 244,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695990/header.jpg"
+   "hue": 78,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5795450/header.jpg"
   }
  ]
 }
