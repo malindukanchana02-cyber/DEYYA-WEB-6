@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-25T15:50:40.440Z",
+ "updated": "2026-12-25T18:53:59.057Z",
  "rate": 333.16,
  "games": [
-  {
-   "id": 100299542,
-   "title": "Sea of Stars: Sunset Edition",
-   "genre": "Adventure",
-   "plat": "Epic",
-   "sale": 0,
-   "normal": 0,
-   "hue": 187,
-   "rating": 0,
-   "today": "free",
-   "endsAt": 1798214400000,
-   "img": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
-   "desc": "Sea of Stars: Sunset Edition",
-   "url": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97"
-  },
   {
    "id": 100039042,
    "title": "DEATHLOOP",
@@ -26,9 +11,8 @@
    "normal": 0,
    "hue": 288,
    "rating": 0,
-   "upcoming": true,
+   "today": "free",
    "endsAt": 1798300800000,
-   "startsAt": 1798214400000,
    "img": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
    "desc": "DEATHLOOP",
    "url": "https://store.epicgames.com/en-US/p/deathloop"
@@ -1765,6 +1749,111 @@
  ],
  "news": [
   {
+   "id": 200357348,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Genuine question: does anyone really care about DLSS 5 now?",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T18:00:00.000Z",
+   "g": {
+    "id": 300012847,
+    "genre": "RPG",
+    "hue": 247
+   }
+  },
+  {
+   "id": 200268423,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T18:00:00.000Z",
+   "g": {
+    "id": 300861614,
+    "genre": "Action",
+    "hue": 134
+   }
+  },
+  {
+   "id": 200559856,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "James' most anticipated PC games for 2027",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-25T17:00:00.000Z",
+   "g": {
+    "id": 300739424,
+    "genre": "Action",
+    "hue": 344
+   }
+  },
+  {
+   "id": 200584743,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T17:00:00.000Z",
+   "g": {
+    "id": 300585558,
+    "genre": "Action",
+    "hue": 198
+   }
+  },
+  {
+   "id": 200094743,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The RPS Selection Box: Julian's bonus games of the year 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-25T16:00:00.000Z",
+   "g": {
+    "id": 300893833,
+    "genre": "Action",
+    "hue": 313
+   }
+  },
+  {
+   "id": 200367621,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T16:00:00.000Z",
+   "g": {
+    "id": 300185158,
+    "genre": "Action",
+    "hue": 118
+   }
+  },
+  {
+   "id": 200483717,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T16:00:00.000Z",
+   "g": {
+    "id": 300605362,
+    "genre": "Action",
+    "hue": 202
+   }
+  },
+  {
    "id": 200392111,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1882,111 +1971,6 @@
     "id": 300556932,
     "genre": "Action",
     "hue": 12
-   }
-  },
-  {
-   "id": 200137863,
-   "cat": "REVIEW",
-   "col": "#b58aff",
-   "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T18:03:33.000Z",
-   "g": {
-    "id": 300360721,
-    "genre": "Action",
-    "hue": 1
-   }
-  },
-  {
-   "id": 200800071,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T18:00:00.000Z",
-   "g": {
-    "id": 300567222,
-    "genre": "Action",
-    "hue": 222
-   }
-  },
-  {
-   "id": 200420180,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T17:36:37.000Z",
-   "g": {
-    "id": 300227190,
-    "genre": "Action",
-    "hue": 30
-   }
-  },
-  {
-   "id": 200435354,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "2026 was the year I got into MOBAs, but only one managed to stick",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T17:00:00.000Z",
-   "g": {
-    "id": 300847307,
-    "genre": "Action",
-    "hue": 227
-   }
-  },
-  {
-   "id": 200579812,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T16:00:00.000Z",
-   "g": {
-    "id": 300552394,
-    "genre": "Strategy",
-    "hue": 154
-   }
-  },
-  {
-   "id": 200565379,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T14:00:00.000Z",
-   "g": {
-    "id": 300690475,
-    "genre": "Action",
-    "hue": 355
-   }
-  },
-  {
-   "id": 200472559,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-24T12:00:00.000Z",
-   "g": {
-    "id": 300457029,
-    "genre": "RPG",
-    "hue": 189
    }
   }
  ],
@@ -2190,16 +2174,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4392,6 +4366,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1915910/header.jpg"
   },
   {
+   "id": 2703210,
+   "title": "3D PUZZLE - Wild West",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 335,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4436,15 +4420,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1408080/header.jpg"
   },
   {
-   "id": 5578110,
-   "title": "Waterscape Atlas",
-   "usd": 5.99,
-   "usdNormal": 9.99,
+   "id": 5552760,
+   "title": "BlueTunes",
+   "usd": 1.19,
+   "usdNormal": 1.99,
    "off": 40,
-   "endsAt": 1799431259000,
+   "endsAt": 1799431220000,
    "genre": "Action",
-   "hue": 162,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5578110/header.jpg"
+   "hue": 57,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5552760/header.jpg"
+  },
+  {
+   "id": 5665460,
+   "title": "Destroy The Datacenter",
+   "usd": 2.99,
+   "usdNormal": 4.99,
+   "off": 40,
+   "endsAt": 1798826424000,
+   "genre": "Action",
+   "hue": 316,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5665460/header.jpg"
   },
   {
    "id": 1361330,
@@ -4502,17 +4497,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
-   "id": 5762770,
-   "title": "3D Wallpaper Desktop - 3D桌面壁纸 - Huiyu AI",
-   "usd": 4.19,
-   "usdNormal": 5.99,
-   "off": 30,
-   "endsAt": 1798826432000,
-   "genre": "Action",
-   "hue": 305,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5762770/header.jpg"
-  },
-  {
    "id": 5779910,
    "title": "Larp It",
    "usd": 4.89,
@@ -4522,6 +4506,17 @@
    "genre": "Action",
    "hue": 64,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5779910/header.jpg"
+  },
+  {
+   "id": 1903340,
+   "title": "Clair Obscur: Expedition 33",
+   "usd": 34.99,
+   "usdNormal": 49.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 122,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1903340/header.jpg"
   },
   {
    "id": 2288340,
@@ -4557,6 +4552,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
+   "id": 3129900,
+   "title": "Murmurs of Fear - A whisper of loneliness",
+   "usd": 6.74,
+   "usdNormal": 8.99,
+   "off": 25,
+   "endsAt": 1799431231000,
+   "genre": "Action",
+   "hue": 131,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3129900/header.jpg"
+  },
+  {
+   "id": 4770630,
+   "title": "Shelf Preservation",
+   "usd": 2.99,
+   "usdNormal": 3.99,
+   "off": 25,
+   "endsAt": 1798826432000,
+   "genre": "Action",
+   "hue": 138,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4770630/header.jpg"
+  },
+  {
    "id": 5788790,
    "title": "Dig Me Out",
    "usd": 4.49,
@@ -4590,37 +4607,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3476280/header.jpg"
   },
   {
-   "id": 4758540,
-   "title": "TL;DR",
-   "usd": 6.39,
-   "usdNormal": 7.99,
-   "off": 20,
-   "endsAt": 1798826411000,
-   "genre": "Action",
-   "hue": 9,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4758540/header.jpg"
-  },
-  {
-   "id": 5590960,
-   "title": "Biathlon Manager 2027",
+   "id": 5288740,
+   "title": "Lumi: A Cat in the Mist",
    "usd": 11.99,
    "usdNormal": 14.99,
    "off": 20,
-   "endsAt": 1799431225000,
+   "endsAt": 1799431214000,
    "genre": "Action",
-   "hue": 329,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5590960/header.jpg"
+   "hue": 99,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5288740/header.jpg"
   },
   {
-   "id": 3321460,
-   "title": "Crimson Desert Enhanced",
-   "usd": 55.99,
-   "usdNormal": 69.99,
+   "id": 5530100,
+   "title": "Kotatsu Cat",
+   "usd": 1.59,
+   "usdNormal": 1.99,
    "off": 20,
-   "endsAt": 1799085600000,
+   "endsAt": 1798826443000,
    "genre": "Action",
-   "hue": 80,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
+   "hue": 179,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5530100/header.jpg"
+  },
+  {
+   "id": 5685630,
+   "title": "After-Hours Dungeon",
+   "usd": 4.79,
+   "usdNormal": 5.99,
+   "off": 20,
+   "endsAt": 1798826407000,
+   "genre": "RPG",
+   "hue": 216,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5685630/header.jpg"
   },
   {
    "id": 4219000,
@@ -4645,15 +4662,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4832890/header.jpg"
   },
   {
-   "id": 4943900,
-   "title": "Enter the Villain",
-   "usd": 8.49,
-   "usdNormal": 9.99,
+   "id": 5448380,
+   "title": "MY WIFE IS A PORN STAR: TOKYO",
+   "usd": 6.79,
+   "usdNormal": 7.99,
    "off": 15,
-   "endsAt": 1799431209000,
+   "endsAt": 1799431204000,
    "genre": "Action",
-   "hue": 68,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4943900/header.jpg"
+   "hue": 91,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5448380/header.jpg"
   },
   {
    "id": 5525960,
@@ -4665,17 +4682,6 @@
    "genre": "Action",
    "hue": 338,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5525960/header.jpg"
-  },
-  {
-   "id": 5736290,
-   "title": "Starfall Mesa: Cozy Focus, Chill & Campfire",
-   "usd": 5.09,
-   "usdNormal": 5.99,
-   "off": 15,
-   "endsAt": 1798826439000,
-   "genre": "Action",
-   "hue": 203,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5736290/header.jpg"
   },
   {
    "id": 5770870,
@@ -4700,17 +4706,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5778650/header.jpg"
   },
   {
-   "id": 4669140,
-   "title": "The Real Guest",
-   "usd": 7.19,
-   "usdNormal": 7.99,
-   "off": 10,
-   "endsAt": 1798999233000,
-   "genre": "Action",
-   "hue": 157,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4669140/header.jpg"
-  },
-  {
    "id": 5577700,
    "title": "Wheels Optional",
    "usd": 4.49,
@@ -4722,26 +4717,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5577700/header.jpg"
   },
   {
-   "id": 5737360,
-   "title": "LIEDOKU",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 5651240,
+   "title": "Slacking Off: Idle Cultivation",
+   "usd": 1.8,
+   "usdNormal": 2,
    "off": 10,
-   "endsAt": 1798826414000,
+   "endsAt": 1799431237000,
    "genre": "Action",
-   "hue": 149,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5737360/header.jpg"
-  },
-  {
-   "id": 5774520,
-   "title": "Handjob Simulator",
-   "usd": 6.29,
-   "usdNormal": 6.99,
-   "off": 10,
-   "endsAt": 1799431220000,
-   "genre": "Simulation",
-   "hue": 346,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5774520/header.jpg"
+   "hue": 193,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5651240/header.jpg"
   },
   {
    "id": 5790540,
@@ -4785,6 +4769,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3584880/header.jpg"
   },
   {
+   "id": 4165890,
+   "title": "Steam Frame",
+   "usd": 1059,
+   "usdNormal": 1059,
+   "off": 0,
+   "genre": "Action",
+   "hue": 333,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
+  },
+  {
    "id": 4165910,
    "title": "Steam Machine",
    "usd": 1049,
@@ -4793,6 +4787,26 @@
    "genre": "Action",
    "hue": 71,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
+  },
+  {
+   "id": 5068300,
+   "title": "Quarter Mile",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 273,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5068300/header.jpg"
+  },
+  {
+   "id": 5208400,
+   "title": "Stovik",
+   "usd": 4.07,
+   "usdNormal": 4.07,
+   "off": 0,
+   "genre": "Action",
+   "hue": 250,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5208400/header.jpg"
   },
   {
    "id": 5531680,
@@ -4805,16 +4819,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5531680/header.jpg"
   },
   {
-   "id": 5564120,
-   "title": "Save The Shapes: Chapter 2 - Diamond's Revenge",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 236,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5564120/header.jpg"
-  },
-  {
    "id": 5593770,
    "title": "NekoPonPon",
    "usd": 7.99,
@@ -4823,26 +4827,6 @@
    "genre": "Action",
    "hue": 275,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5593770/header.jpg"
-  },
-  {
-   "id": 5796660,
-   "title": "デス内見",
-   "usd": 2.99,
-   "usdNormal": 2.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 280,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5796660/header.jpg"
-  },
-  {
-   "id": 5811840,
-   "title": "Sweet Pieces",
-   "usd": 0.99,
-   "usdNormal": 0.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 37,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5811840/header.jpg"
   }
  ]
 }
