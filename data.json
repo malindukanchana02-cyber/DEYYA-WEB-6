@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T21:46:46.890Z",
- "rate": 333.24,
+ "updated": "2026-12-25T01:10:44.398Z",
+ "rate": 333.16,
  "games": [
   {
    "id": 100299542,
@@ -39,7 +39,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 1330,
-   "normal": 13330,
+   "normal": 13320,
    "hue": 64,
    "rating": 4.6,
    "offers": [
@@ -71,7 +71,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 1330,
-   "normal": 13330,
+   "normal": 13320,
    "hue": 192,
    "rating": 4.3,
    "offers": [
@@ -98,7 +98,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 660,
-   "normal": 13330,
+   "normal": 13320,
    "hue": 301,
    "rating": 3.5,
    "offers": [
@@ -174,7 +174,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 660,
-   "normal": 13330,
+   "normal": 13320,
    "hue": 299,
    "rating": 4.3,
    "offers": [
@@ -196,7 +196,7 @@
    "genre": "RPG",
    "plat": "GameBillet",
    "sale": 2340,
-   "normal": 11660,
+   "normal": 11650,
    "hue": 359,
    "rating": 4.7,
    "offers": [
@@ -454,7 +454,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 400,
-   "normal": 5000,
+   "normal": 4990,
    "hue": 156,
    "rating": 4.65,
    "offers": [
@@ -465,7 +465,7 @@
     },
     {
      "store": "Gamesplanet",
-     "price": 5000,
+     "price": 4990,
      "url": "https://www.cheapshark.com/redirect?dealID=CdqCIlYM7hS74A7gasnXNFYEfDmfQMxNU9KlZX9ibYQ%3D"
     }
    ],
@@ -599,7 +599,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 830,
-   "normal": 16660,
+   "normal": 16650,
    "hue": 336,
    "rating": 3.55,
    "offers": [
@@ -654,7 +654,7 @@
     },
     {
      "store": "GameBillet",
-     "price": 5600,
+     "price": 5590,
      "url": "https://www.cheapshark.com/redirect?dealID=BvT8OhZrctaeov6sILtY4koD9ZiZx6PO%2F%2Fc250gq6D4%3D"
     },
     {
@@ -739,7 +739,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 660,
-   "normal": 13330,
+   "normal": 13320,
    "hue": 302,
    "rating": 4.15,
    "offers": [
@@ -825,7 +825,7 @@
    "genre": "Strategy",
    "plat": "WinGameStore",
    "sale": 830,
-   "normal": 13330,
+   "normal": 13320,
    "hue": 170,
    "rating": 4.7,
    "offers": [
@@ -879,7 +879,7 @@
    "genre": "Strategy",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 5000,
+   "normal": 4990,
    "hue": 14,
    "rating": 4.7,
    "offers": [
@@ -901,7 +901,7 @@
    "genre": "RPG",
    "plat": "GOG",
    "sale": 500,
-   "normal": 5000,
+   "normal": 4990,
    "hue": 127,
    "rating": 4.55,
    "offers": [
@@ -917,7 +917,7 @@
     },
     {
      "store": "GamersGate",
-     "price": 5000,
+     "price": 4990,
      "url": "https://www.cheapshark.com/redirect?dealID=otsknO0ePr8%2Bgnf9yAua1bi6D9bmStzY8Vb8Ackw9LY%3D"
     }
    ],
@@ -1137,7 +1137,7 @@
    "genre": "Adventure",
    "plat": "Steam",
    "sale": 500,
-   "normal": 5000,
+   "normal": 4990,
    "hue": 143,
    "rating": 4.55,
    "offers": [
@@ -1169,7 +1169,7 @@
    "genre": "Action",
    "plat": "GameBillet",
    "sale": 1370,
-   "normal": 16660,
+   "normal": 16650,
    "hue": 292,
    "rating": 4.25,
    "offers": [
@@ -1366,7 +1366,7 @@
    "genre": "Action",
    "plat": "GameBillet",
    "sale": 400,
-   "normal": 5000,
+   "normal": 4990,
    "hue": 204,
    "rating": 4.4,
    "offers": [
@@ -1430,7 +1430,7 @@
    "genre": "RPG",
    "plat": "GOG",
    "sale": 6660,
-   "normal": 16660,
+   "normal": 16650,
    "hue": 255,
    "rating": 4.8,
    "offers": [
@@ -1516,7 +1516,7 @@
    "genre": "Simulation",
    "plat": "Epic Games Store",
    "sale": 2500,
-   "normal": 16660,
+   "normal": 16650,
    "hue": 214,
    "rating": 3.9,
    "offers": [
@@ -1607,7 +1607,7 @@
    "genre": "Adventure",
    "plat": "GameBillet",
    "sale": 1080,
-   "normal": 13330,
+   "normal": 13320,
    "hue": 314,
    "rating": 4.4,
    "offers": [
@@ -1748,6 +1748,51 @@
   }
  ],
  "news": [
+  {
+   "id": 200684635,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-24T22:17:16.000Z",
+   "g": {
+    "id": 300604205,
+    "genre": "Action",
+    "hue": 125
+   }
+  },
+  {
+   "id": 200728989,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-24T22:02:10.000Z",
+   "g": {
+    "id": 300491070,
+    "genre": "Action",
+    "hue": 30
+   }
+  },
+  {
+   "id": 200027293,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-24T21:55:31.000Z",
+   "g": {
+    "id": 300598529,
+    "genre": "RPG",
+    "hue": 209
+   }
+  },
   {
    "id": 200813195,
    "cat": "NEWS",
@@ -1926,51 +1971,6 @@
     "id": 300083570,
     "genre": "Action",
     "hue": 50
-   }
-  },
-  {
-   "id": 200282380,
-   "cat": "UPCOMING",
-   "col": "#7ee0a0",
-   "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T18:29:09.000Z",
-   "g": {
-    "id": 300076030,
-    "genre": "Action",
-    "hue": 70
-   }
-  },
-  {
-   "id": 200472071,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T17:42:30.000Z",
-   "g": {
-    "id": 300802862,
-    "genre": "Action",
-    "hue": 62
-   }
-  },
-  {
-   "id": 200109686,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T17:23:59.000Z",
-   "g": {
-    "id": 300626403,
-    "genre": "Action",
-    "hue": 3
    }
   }
  ],
@@ -2174,16 +2174,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4376,6 +4366,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
   },
   {
+   "id": 2703220,
+   "title": "3D PUZZLE - World War II",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 260,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4409,26 +4409,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 5624770,
-   "title": "Politics Tycoon: Corrupt State",
-   "usd": 8.99,
-   "usdNormal": 14.99,
+   "id": 4741510,
+   "title": "DANJIRI RAMPAGE",
+   "usd": 4.79,
+   "usdNormal": 7.99,
    "off": 40,
-   "endsAt": 1799344817000,
-   "genre": "Simulation",
-   "hue": 73,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5624770/header.jpg"
+   "endsAt": 1799344809000,
+   "genre": "Action",
+   "hue": 92,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4741510/header.jpg"
   },
   {
-   "id": 5654140,
-   "title": "Master Assassin: Stealth Ops",
-   "usd": 2.39,
-   "usdNormal": 3.99,
+   "id": 5416430,
+   "title": "The Hero's Legacy",
+   "usd": 11.99,
+   "usdNormal": 19.99,
    "off": 40,
-   "endsAt": 1798740042000,
+   "endsAt": 1799258411000,
    "genre": "Action",
-   "hue": 68,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5654140/header.jpg"
+   "hue": 212,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5416430/header.jpg"
   },
   {
    "id": 5670360,
@@ -4440,17 +4440,6 @@
    "genre": "Action",
    "hue": 74,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5670360/header.jpg"
-  },
-  {
-   "id": 5805040,
-   "title": "NOT THIS TIME: Horde Survivors",
-   "usd": 2.99,
-   "usdNormal": 4.99,
-   "off": 40,
-   "endsAt": 1799344807000,
-   "genre": "Action",
-   "hue": 289,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5805040/header.jpg"
   },
   {
    "id": 1086940,
@@ -4519,17 +4508,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 3354280,
-   "title": "MonGirl Conquest",
-   "usd": 14.99,
-   "usdNormal": 19.99,
-   "off": 25,
-   "endsAt": 1799085600000,
-   "genre": "RPG",
-   "hue": 320,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3354280/header.jpg"
-  },
-  {
    "id": 4730460,
    "title": "Eternal Debt: Hatch and Gun",
    "usd": 6.74,
@@ -4552,15 +4530,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5562400/header.jpg"
   },
   {
-   "id": 4843520,
-   "title": "I Refuse the Bad Ending for fear of Muscle Loss",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1798740006000,
+   "id": 5664190,
+   "title": "Garden Toy Guard",
+   "usd": 1.5,
+   "usdNormal": 2,
+   "off": 25,
+   "endsAt": 1799344837000,
    "genre": "Action",
-   "hue": 32,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4843520/header.jpg"
+   "hue": 160,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5664190/header.jpg"
   },
   {
    "id": 5564230,
@@ -4585,15 +4563,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5669440/header.jpg"
   },
   {
-   "id": 5714680,
-   "title": "Autumn in Solmere: A Furry Saga",
-   "usd": 4.39,
-   "usdNormal": 5.49,
+   "id": 5707090,
+   "title": "Techmak Classic Games",
+   "usd": 2.39,
+   "usdNormal": 2.99,
    "off": 20,
-   "endsAt": 1799344836000,
+   "endsAt": 1799344827000,
    "genre": "Action",
-   "hue": 141,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5714680/header.jpg"
+   "hue": 252,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5707090/header.jpg"
   },
   {
    "id": 5761910,
@@ -4607,15 +4585,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5761910/header.jpg"
   },
   {
-   "id": 1203620,
-   "title": "Enshrouded",
-   "usd": 31.99,
-   "usdNormal": 39.99,
+   "id": 5771780,
+   "title": "Santa's Plush Sorter",
+   "usd": 6.39,
+   "usdNormal": 7.99,
    "off": 20,
-   "endsAt": 1799085600000,
+   "endsAt": 1799344853000,
    "genre": "Action",
-   "hue": 33,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
+   "hue": 4,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5771780/header.jpg"
   },
   {
    "id": 1799840,
@@ -4629,15 +4607,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 5676970,
-   "title": "Kakushigami | 隠し神",
-   "usd": 3.39,
-   "usdNormal": 3.99,
-   "off": 15,
-   "endsAt": 1799344847000,
+   "id": 3751260,
+   "title": "The Blood of Dawnwalker",
+   "usd": 55.99,
+   "usdNormal": 69.99,
+   "off": 20,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 165,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5676970/header.jpg"
+   "hue": 118,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751260/header.jpg"
   },
   {
    "id": 5685340,
@@ -4662,26 +4640,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5689490/header.jpg"
   },
   {
-   "id": 5770280,
-   "title": "Polybreaker",
-   "usd": 3.39,
-   "usdNormal": 3.99,
+   "id": 5765180,
+   "title": "The Ancients",
+   "usd": 4.24,
+   "usdNormal": 4.99,
    "off": 15,
-   "endsAt": 1798740049000,
+   "endsAt": 1798740033000,
    "genre": "Action",
-   "hue": 232,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5770280/header.jpg"
+   "hue": 210,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5765180/header.jpg"
   },
   {
-   "id": 5774950,
-   "title": "Promise Everything",
-   "usd": 16.99,
-   "usdNormal": 19.99,
-   "off": 15,
-   "endsAt": 1799344803000,
-   "genre": "Action",
-   "hue": 288,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5774950/header.jpg"
+   "id": 3564380,
+   "title": "The Echo of MeMe-For You Adrift in the Sea of Reveries",
+   "usd": 2.69,
+   "usdNormal": 2.99,
+   "off": 10,
+   "endsAt": 1798740043000,
+   "genre": "Racing",
+   "hue": 45,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3564380/header.jpg"
   },
   {
    "id": 4706370,
@@ -4695,15 +4673,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4706370/header.jpg"
   },
   {
-   "id": 5064830,
-   "title": "One More Volley",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 4732750,
+   "title": "Rose Guns Days -Season 3-",
+   "usd": 11.69,
+   "usdNormal": 12.99,
    "off": 10,
-   "endsAt": 1799344811000,
+   "endsAt": 1799344815000,
    "genre": "Action",
-   "hue": 158,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5064830/header.jpg"
+   "hue": 55,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4732750/header.jpg"
   },
   {
    "id": 5319540,
@@ -4728,6 +4706,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5430090/header.jpg"
   },
   {
+   "id": 5534330,
+   "title": "MIRROR MANNEQUINS",
+   "usd": 3.59,
+   "usdNormal": 3.99,
+   "off": 10,
+   "endsAt": 1798740028000,
+   "genre": "Action",
+   "hue": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5534330/header.jpg"
+  },
+  {
+   "id": 5535330,
+   "title": "sportsbook",
+   "usd": 2.69,
+   "usdNormal": 2.99,
+   "off": 10,
+   "endsAt": 1799344828000,
+   "genre": "Action",
+   "hue": 264,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5535330/header.jpg"
+  },
+  {
    "id": 5602400,
    "title": "Your Lovely Legs",
    "usd": 8.09,
@@ -4750,17 +4750,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5615030/header.jpg"
   },
   {
-   "id": 5765590,
-   "title": "履歴書書き山雛!!",
-   "usd": 6.29,
-   "usdNormal": 6.99,
-   "off": 10,
-   "endsAt": 1798740022000,
-   "genre": "Action",
-   "hue": 288,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5765590/header.jpg"
-  },
-  {
    "id": 1675200,
    "title": "Steam Deck",
    "usd": 399,
@@ -4779,16 +4768,6 @@
    "genre": "Action",
    "hue": 330,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2272360/header.jpg"
-  },
-  {
-   "id": 3171930,
-   "title": "SHOJING",
-   "usd": 3.99,
-   "usdNormal": 3.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 138,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3171930/header.jpg"
   },
   {
    "id": 4165890,
@@ -4821,6 +4800,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4600910/header.jpg"
   },
   {
+   "id": 5407410,
+   "title": "The Third Day: Resurrected",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 342,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5407410/header.jpg"
+  },
+  {
    "id": 5499710,
    "title": "Doodles Quiz Game",
    "usd": 1.99,
@@ -4831,6 +4820,46 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5499710/header.jpg"
   },
   {
+   "id": 5659450,
+   "title": "The Lighthouse at High Tide",
+   "usd": 0.99,
+   "usdNormal": 0.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 230,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5659450/header.jpg"
+  },
+  {
+   "id": 5676930,
+   "title": "Deflection Dancer",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 110,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5676930/header.jpg"
+  },
+  {
+   "id": 5686850,
+   "title": "Mugen",
+   "usd": 10.99,
+   "usdNormal": 10.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 328,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5686850/header.jpg"
+  },
+  {
+   "id": 5737280,
+   "title": "IMMORTAL WARRIOR",
+   "usd": 8.99,
+   "usdNormal": 8.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 301,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5737280/header.jpg"
+  },
+  {
    "id": 5769260,
    "title": "Thralls of Gauntmere",
    "usd": 9.99,
@@ -4839,16 +4868,6 @@
    "genre": "Action",
    "hue": 243,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5769260/header.jpg"
-  },
-  {
-   "id": 5795450,
-   "title": "Adaptors",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 78,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5795450/header.jpg"
   }
  ]
 }
