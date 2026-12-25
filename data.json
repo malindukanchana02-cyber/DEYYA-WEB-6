@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:55:21.095Z",
+ "updated": "2026-12-25T12:59:00.152Z",
  "rate": 333.16,
  "games": [
   {
@@ -474,38 +474,6 @@
    "desc": "The infamous, tough-as-nails platformer comes to Steam with a playable Head Crab character (Steam-exclusive)!",
    "rel": "2010-11-30",
    "url": "https://www.cheapshark.com/redirect?dealID=Fs%2BQgmFZf9VVUIOJkAyGLakgSUq%2BFTHMuSGkS6qrs34%3D"
-  },
-  {
-   "id": 204144,
-   "title": "Overpass",
-   "genre": "Racing",
-   "plat": "Steam",
-   "sale": 330,
-   "normal": 6660,
-   "hue": 245,
-   "rating": 4.5,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 330,
-     "url": "https://www.cheapshark.com/redirect?dealID=JoVleT02fU3pk8m6ekMmBTt8L4GMI2NP8Sj9ujTI6po%3D"
-    },
-    {
-     "store": "GamersGate",
-     "price": 500,
-     "url": "https://www.cheapshark.com/redirect?dealID=JkRPYh%2BjVvUPzx1z16XDFVhxSkIrtglaIIKxSrR6dHc%3D"
-    },
-    {
-     "store": "IndieGala",
-     "price": 1000,
-     "url": "https://www.cheapshark.com/redirect?dealID=WYTd5SKlcopCcgF%2F0WHKZbn%2F3IuJ3Hg1usE7dA0ompw%3D"
-    }
-   ],
-   "lowest": 330,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg",
-   "desc": "A rhythm adventure from a new perspective. Drive and drift to the beat on a futuristic road trip through the music, where the skyline is always in sync.",
-   "rel": "2019-08-15",
-   "url": "https://www.cheapshark.com/redirect?dealID=JoVleT02fU3pk8m6ekMmBTt8L4GMI2NP8Sj9ujTI6po%3D"
   },
   {
    "id": 57,
@@ -1066,6 +1034,38 @@
    "desc": "A dice-driven RPG, in a human and heartfelt sci-fi world. You are an escaped android, with a malfunctioning body, a price on your head and no memory of your past. Get a ship, find a crew, and take on contracts while you...",
    "rel": "2025-01-31",
    "url": "https://www.cheapshark.com/redirect?dealID=62Y2vslNvn%2BKj%2FejEBecYUGDnRpTIFvf63%2B7W102%2BqY%3D"
+  },
+  {
+   "id": 259611,
+   "title": "The Gap",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 1330,
+   "normal": 6660,
+   "hue": 103,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 1660,
+     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 6660,
+     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
+    }
+   ],
+   "lowest": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
+   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
+   "rel": "2023-10-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 141090,
@@ -1749,6 +1749,36 @@
  ],
  "news": [
   {
+   "id": 200692097,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T12:00:00.000Z",
+   "g": {
+    "id": 300092408,
+    "genre": "Action",
+    "hue": 248
+   }
+  },
+  {
+   "id": 200569883,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The first RPS Christmas Cracker 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-25T10:00:00.000Z",
+   "g": {
+    "id": 300367939,
+    "genre": "Action",
+    "hue": 19
+   }
+  },
+  {
    "id": 200684635,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1941,36 +1971,6 @@
     "id": 300609537,
     "genre": "Action",
     "hue": 57
-   }
-  },
-  {
-   "id": 200801276,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T23:59:30.000Z",
-   "g": {
-    "id": 300254517,
-    "genre": "Action",
-    "hue": 357
-   }
-  },
-  {
-   "id": 200700962,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-23T19:48:39.000Z",
-   "g": {
-    "id": 300083570,
-    "genre": "Action",
-    "hue": 50
    }
   }
  ],
@@ -2176,6 +2176,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
   },
   {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
+  },
+  {
    "id": 1160700,
    "title": "Particle Wars",
    "usd": 0.84,
@@ -2194,16 +2204,6 @@
    "genre": "Racing",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/621830/header.jpg"
-  },
-  {
-   "id": 773740,
-   "title": "Overpass",
-   "usd": 0.99,
-   "usdNormal": 19.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 245,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg"
   },
   {
    "id": 1233570,
@@ -4398,28 +4398,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 266410,
-   "title": "iRacing",
-   "usd": 4.63,
-   "usdNormal": 11.59,
-   "off": 60,
-   "endsAt": 1799085600000,
-   "genre": "Racing",
-   "hue": 79,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
-  },
-  {
-   "id": 5219030,
-   "title": "YumeGirl",
-   "usd": 0.99,
-   "usdNormal": 1.99,
-   "off": 50,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 144,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5219030/header.jpg"
-  },
-  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4440,17 +4418,6 @@
    "genre": "Action",
    "hue": 226,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4912320/header.jpg"
-  },
-  {
-   "id": 5409760,
-   "title": "Futa World: Flesh Farm of Futanari Dairy Cows",
-   "usd": 0.59,
-   "usdNormal": 0.99,
-   "off": 40,
-   "endsAt": 1799344828000,
-   "genre": "Action",
-   "hue": 336,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5409760/header.jpg"
   },
   {
    "id": 5578110,
@@ -4497,26 +4464,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 4172060,
-   "title": "DRAMAtical Murder re:code NITRO ARCHIVE",
-   "usd": 20.99,
-   "usdNormal": 29.99,
+   "id": 4435490,
+   "title": "Call of Duty®: Modern Warfare® 4",
+   "usd": 48.99,
+   "usdNormal": 69.99,
    "off": 30,
-   "endsAt": 1799344823000,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 201,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4172060/header.jpg"
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
-   "id": 5684340,
-   "title": "Filter Faker",
-   "usd": 2.44,
-   "usdNormal": 3.49,
+   "id": 5779910,
+   "title": "Larp It",
+   "usd": 4.89,
+   "usdNormal": 6.99,
    "off": 30,
-   "endsAt": 1798740028000,
+   "endsAt": 1799431231000,
    "genre": "Action",
-   "hue": 53,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5684340/header.jpg"
+   "hue": 64,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5779910/header.jpg"
+  },
+  {
+   "id": 1903340,
+   "title": "Clair Obscur: Expedition 33",
+   "usd": 34.99,
+   "usdNormal": 49.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 122,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1903340/header.jpg"
   },
   {
    "id": 2288340,
@@ -4541,6 +4519,39 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
+   "id": 1799840,
+   "title": "Queen's Domain",
+   "usd": 15.99,
+   "usdNormal": 19.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 166,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
+  },
+  {
+   "id": 2868840,
+   "title": "Slay the Spire 2",
+   "usd": 19.99,
+   "usdNormal": 24.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 163,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg"
+  },
+  {
+   "id": 3476280,
+   "title": "Brickrium",
+   "usd": 4,
+   "usdNormal": 5,
+   "off": 20,
+   "endsAt": 1799431242000,
+   "genre": "Action",
+   "hue": 248,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3476280/header.jpg"
+  },
+  {
    "id": 4258170,
    "title": "VRM Mate",
    "usd": 11.99,
@@ -4550,6 +4561,17 @@
    "genre": "Action",
    "hue": 340,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4258170/header.jpg"
+  },
+  {
+   "id": 4758540,
+   "title": "TL;DR",
+   "usd": 6.39,
+   "usdNormal": 7.99,
+   "off": 20,
+   "endsAt": 1798826411000,
+   "genre": "Action",
+   "hue": 9,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4758540/header.jpg"
   },
   {
    "id": 5046600,
@@ -4563,15 +4585,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5046600/header.jpg"
   },
   {
-   "id": 5608930,
-   "title": "Alchemage Re",
-   "usd": 7.19,
-   "usdNormal": 8.99,
+   "id": 5590960,
+   "title": "Biathlon Manager 2027",
+   "usd": 11.99,
+   "usdNormal": 14.99,
    "off": 20,
-   "endsAt": 1799344851000,
+   "endsAt": 1799431225000,
    "genre": "Action",
-   "hue": 4,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5608930/header.jpg"
+   "hue": 329,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5590960/header.jpg"
   },
   {
    "id": 5617150,
@@ -4607,15 +4629,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5763220/header.jpg"
   },
   {
-   "id": 4754730,
-   "title": "Cypris",
-   "usd": 10.61,
-   "usdNormal": 12.49,
-   "off": 15,
-   "endsAt": 1799344827000,
+   "id": 5778140,
+   "title": "Ticket to Eyva",
+   "usd": 1.59,
+   "usdNormal": 1.99,
+   "off": 20,
+   "endsAt": 1799431200000,
    "genre": "Action",
-   "hue": 274,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4754730/header.jpg"
+   "hue": 264,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5778140/header.jpg"
+  },
+  {
+   "id": 3751260,
+   "title": "The Blood of Dawnwalker",
+   "usd": 55.99,
+   "usdNormal": 69.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 118,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751260/header.jpg"
+  },
+  {
+   "id": 4943900,
+   "title": "Enter the Villain",
+   "usd": 8.49,
+   "usdNormal": 9.99,
+   "off": 15,
+   "endsAt": 1799431209000,
+   "genre": "Action",
+   "hue": 68,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4943900/header.jpg"
   },
   {
    "id": 5108340,
@@ -4651,6 +4695,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5609820/header.jpg"
   },
   {
+   "id": 5630760,
+   "title": "Don't Trust Her",
+   "usd": 2.54,
+   "usdNormal": 2.99,
+   "off": 15,
+   "endsAt": 1799431216000,
+   "genre": "Action",
+   "hue": 349,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5630760/header.jpg"
+  },
+  {
    "id": 5736290,
    "title": "Starfall Mesa: Cozy Focus, Chill & Campfire",
    "usd": 5.09,
@@ -4662,48 +4717,48 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5736290/header.jpg"
   },
   {
-   "id": 4644550,
-   "title": "Treug Dispute: Tabletop Interpretation",
-   "usd": 3.6,
-   "usdNormal": 4,
-   "off": 10,
-   "endsAt": 1798999249000,
+   "id": 5770870,
+   "title": "Makarov Engineering Suite",
+   "usd": 12.74,
+   "usdNormal": 14.99,
+   "off": 15,
+   "endsAt": 1798826438000,
    "genre": "Action",
-   "hue": 182,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4644550/header.jpg"
+   "hue": 154,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5770870/header.jpg"
   },
   {
-   "id": 4663870,
-   "title": "Bake Masters",
-   "usd": 8.99,
-   "usdNormal": 9.99,
-   "off": 10,
-   "endsAt": 1798740009000,
+   "id": 5778650,
+   "title": "The Last Blizzard",
+   "usd": 1.69,
+   "usdNormal": 1.99,
+   "off": 15,
+   "endsAt": 1799431230000,
    "genre": "Action",
-   "hue": 90,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4663870/header.jpg"
+   "hue": 31,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5778650/header.jpg"
   },
   {
-   "id": 4945920,
-   "title": "VIZZA",
-   "usd": 8.99,
-   "usdNormal": 9.99,
-   "off": 10,
-   "endsAt": 1798740040000,
-   "genre": "Action",
-   "hue": 14,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4945920/header.jpg"
+   "id": 5207200,
+   "title": "Turkish Casino Simulator",
+   "usd": 6.68,
+   "usdNormal": 7.77,
+   "off": 14,
+   "endsAt": 1798826420000,
+   "genre": "Simulation",
+   "hue": 317,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5207200/header.jpg"
   },
   {
-   "id": 5039610,
-   "title": "Paper Bride 8 Tree of Myriadborn",
-   "usd": 8.99,
-   "usdNormal": 9.99,
+   "id": 4669140,
+   "title": "The Real Guest",
+   "usd": 7.19,
+   "usdNormal": 7.99,
    "off": 10,
-   "endsAt": 1798740022000,
+   "endsAt": 1798999233000,
    "genre": "Action",
-   "hue": 128,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5039610/header.jpg"
+   "hue": 157,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4669140/header.jpg"
   },
   {
    "id": 5737360,
@@ -4728,44 +4783,35 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5784420/header.jpg"
   },
   {
-   "id": 1202520,
-   "title": "Fallout 1st",
-   "usd": 12.99,
-   "usdNormal": 12.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 269,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202520/header.jpg"
-  },
-  {
-   "id": 3660780,
-   "title": "Running Goo",
-   "usd": 1.99,
-   "usdNormal": 1.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 54,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3660780/header.jpg"
-  },
-  {
-   "id": 4165910,
-   "title": "Steam Machine",
-   "usd": 1049,
-   "usdNormal": 1049,
-   "off": 0,
-   "genre": "Action",
-   "hue": 71,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
-  },
-  {
-   "id": 4621840,
-   "title": "The Fun-gi Haven",
-   "usd": 5.99,
+   "id": 5790540,
+   "title": "Museum Curator",
+   "usd": 5.39,
    "usdNormal": 5.99,
+   "off": 10,
+   "endsAt": 1798826453000,
+   "genre": "Action",
+   "hue": 56,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5790540/header.jpg"
+  },
+  {
+   "id": 2272360,
+   "title": "Warhammer 40,000: Dawn of War IV",
+   "usd": 59.99,
+   "usdNormal": 59.99,
    "off": 0,
    "genre": "Action",
-   "hue": 61,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4621840/header.jpg"
+   "hue": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2272360/header.jpg"
+  },
+  {
+   "id": 4165890,
+   "title": "Steam Frame",
+   "usd": 1059,
+   "usdNormal": 1059,
+   "off": 0,
+   "genre": "Action",
+   "hue": 333,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
   },
   {
    "id": 5400200,
@@ -4776,26 +4822,6 @@
    "genre": "Action",
    "hue": 101,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5400200/header.jpg"
-  },
-  {
-   "id": 5663770,
-   "title": "Gorilla vs 100 Humans",
-   "usd": 1.99,
-   "usdNormal": 1.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 298,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5663770/header.jpg"
-  },
-  {
-   "id": 5715200,
-   "title": "Little Cast",
-   "usd": 0.99,
-   "usdNormal": 0.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 305,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5715200/header.jpg"
   }
  ]
 }
