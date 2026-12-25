@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:53:59.057Z",
+ "updated": "2026-12-25T21:45:14.988Z",
  "rate": 333.16,
  "games": [
   {
@@ -1749,6 +1749,21 @@
  ],
  "news": [
   {
+   "id": 200891232,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Boxing Day PC gaming deals 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T20:00:00.000Z",
+   "g": {
+    "id": 300315756,
+    "genre": "Action",
+    "hue": 36
+   }
+  },
+  {
    "id": 200357348,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1957,21 +1972,6 @@
     "genre": "RPG",
     "hue": 209
    }
-  },
-  {
-   "id": 200813195,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Fortnite players get another $48 million in refunds from the US government",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T19:33:04.000Z",
-   "g": {
-    "id": 300556932,
-    "genre": "Action",
-    "hue": 12
-   }
   }
  ],
  "keys": [
@@ -2174,6 +2174,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4366,16 +4376,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1915910/header.jpg"
   },
   {
-   "id": 2703210,
-   "title": "3D PUZZLE - Wild West",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 335,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4497,26 +4497,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
-   "id": 5779910,
-   "title": "Larp It",
-   "usd": 4.89,
-   "usdNormal": 6.99,
+   "id": 5579120,
+   "title": "Tower Defense Arsenal",
+   "usd": 2.1,
+   "usdNormal": 3,
    "off": 30,
-   "endsAt": 1799431231000,
-   "genre": "Action",
-   "hue": 64,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5779910/header.jpg"
-  },
-  {
-   "id": 1903340,
-   "title": "Clair Obscur: Expedition 33",
-   "usd": 34.99,
-   "usdNormal": 49.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 122,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1903340/header.jpg"
+   "endsAt": 1798826432000,
+   "genre": "Strategy",
+   "hue": 223,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5579120/header.jpg"
   },
   {
    "id": 2288340,
@@ -4574,17 +4563,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4770630/header.jpg"
   },
   {
-   "id": 5788790,
-   "title": "Dig Me Out",
-   "usd": 4.49,
-   "usdNormal": 5.99,
-   "off": 25,
-   "endsAt": 1799431228000,
-   "genre": "Action",
-   "hue": 148,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5788790/header.jpg"
-  },
-  {
    "id": 2483190,
    "title": "Forza Horizon 6",
    "usd": 52.49,
@@ -4605,6 +4583,17 @@
    "genre": "Action",
    "hue": 248,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3476280/header.jpg"
+  },
+  {
+   "id": 5053720,
+   "title": "My Naughty Nun: Forbidden Confession",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1799431249000,
+   "genre": "Action",
+   "hue": 223,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5053720/header.jpg"
   },
   {
    "id": 5288740,
@@ -4638,6 +4627,17 @@
    "genre": "RPG",
    "hue": 216,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5685630/header.jpg"
+  },
+  {
+   "id": 284160,
+   "title": "BeamNG.drive",
+   "usd": 19.99,
+   "usdNormal": 24.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 92,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/284160/header.jpg"
   },
   {
    "id": 4219000,
@@ -4684,17 +4684,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5525960/header.jpg"
   },
   {
-   "id": 5770870,
-   "title": "Makarov Engineering Suite",
-   "usd": 12.74,
-   "usdNormal": 14.99,
-   "off": 15,
-   "endsAt": 1798826438000,
-   "genre": "Action",
-   "hue": 154,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5770870/header.jpg"
-  },
-  {
    "id": 5778650,
    "title": "The Last Blizzard",
    "usd": 1.69,
@@ -4728,15 +4717,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5651240/header.jpg"
   },
   {
-   "id": 5790540,
-   "title": "Museum Curator",
-   "usd": 5.39,
-   "usdNormal": 5.99,
+   "id": 5655910,
+   "title": "The Simulation Project",
+   "usd": 4.49,
+   "usdNormal": 4.99,
    "off": 10,
-   "endsAt": 1798826453000,
+   "endsAt": 1798826452000,
+   "genre": "Simulation",
+   "hue": 167,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5655910/header.jpg"
+  },
+  {
+   "id": 5785770,
+   "title": "A Lot of Snow",
+   "usd": 3.59,
+   "usdNormal": 3.99,
+   "off": 10,
+   "endsAt": 1798826409000,
    "genre": "Action",
-   "hue": 56,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5790540/header.jpg"
+   "hue": 222,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5785770/header.jpg"
   },
   {
    "id": 1675200,
