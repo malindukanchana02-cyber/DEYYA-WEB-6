@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:59:00.152Z",
+ "updated": "2026-12-25T15:50:40.440Z",
  "rate": 333.16,
  "games": [
   {
@@ -19,18 +19,34 @@
   },
   {
    "id": 100039042,
-   "title": "Mystery Game 10 - Holiday Sale 2026",
+   "title": "DEATHLOOP",
    "genre": "Adventure",
    "plat": "Epic",
    "sale": 0,
    "normal": 0,
-   "hue": 260,
+   "hue": 288,
    "rating": 0,
    "upcoming": true,
    "endsAt": 1798300800000,
    "startsAt": 1798214400000,
+   "img": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+   "desc": "DEATHLOOP",
+   "url": "https://store.epicgames.com/en-US/p/deathloop"
+  },
+  {
+   "id": 100622547,
+   "title": "Mystery Game 11 - Holiday Sale 2026",
+   "genre": "Adventure",
+   "plat": "Epic",
+   "sale": 0,
+   "normal": 0,
+   "hue": 213,
+   "rating": 0,
+   "upcoming": true,
+   "endsAt": 1798387200000,
+   "startsAt": 1798300800000,
    "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-   "desc": "Mystery Game 10 - Holiday Sale 2026",
+   "desc": "Mystery Game 11 - Holiday Sale 2026",
    "url": "https://store.epicgames.com/en-US/p/[]"
   },
   {
@@ -1749,6 +1765,36 @@
  ],
  "news": [
   {
+   "id": 200392111,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T15:00:00.000Z",
+   "g": {
+    "id": 300036556,
+    "genre": "Action",
+    "hue": 196
+   }
+  },
+  {
+   "id": 200028275,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T14:00:00.000Z",
+   "g": {
+    "id": 300891361,
+    "genre": "Action",
+    "hue": 1
+   }
+  },
+  {
    "id": 200692097,
    "cat": "GUIDE",
    "col": "#ffb347",
@@ -1941,36 +1987,6 @@
     "id": 300457029,
     "genre": "RPG",
     "hue": 189
-   }
-  },
-  {
-   "id": 200185289,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Valve is terrorising its own MOBA with game-breaking items",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T10:39:11.000Z",
-   "g": {
-    "id": 300696943,
-    "genre": "Action",
-    "hue": 343
-   }
-  },
-  {
-   "id": 200790557,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T01:58:48.000Z",
-   "g": {
-    "id": 300609537,
-    "genre": "Action",
-    "hue": 57
    }
   }
  ],
@@ -2204,6 +2220,16 @@
    "genre": "Racing",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/621830/header.jpg"
+  },
+  {
+   "id": 773740,
+   "title": "Overpass",
+   "usd": 0.99,
+   "usdNormal": 19.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 245,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg"
   },
   {
    "id": 1233570,
@@ -4366,16 +4392,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1915910/header.jpg"
   },
   {
-   "id": 2703210,
-   "title": "3D PUZZLE - Wild West",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 335,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703210/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4409,15 +4425,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 4912320,
-   "title": "Forturia: Trade Route Pioneers",
-   "usd": 9,
-   "usdNormal": 15,
+   "id": 1408080,
+   "title": "Minigame Madness",
+   "usd": 5.99,
+   "usdNormal": 9.99,
    "off": 40,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 226,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4912320/header.jpg"
+   "hue": 80,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1408080/header.jpg"
   },
   {
    "id": 5578110,
@@ -4431,15 +4447,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5578110/header.jpg"
   },
   {
-   "id": 5588330,
-   "title": "纸牌矿工",
-   "usd": 2.39,
-   "usdNormal": 3.99,
-   "off": 40,
-   "endsAt": 1799431237000,
+   "id": 1361330,
+   "title": "Симулятор Бухания Online",
+   "usd": 0.6,
+   "usdNormal": 0.99,
+   "off": 39,
+   "endsAt": 1799431203000,
    "genre": "Action",
-   "hue": 26,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5588330/header.jpg"
+   "hue": 250,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1361330/header.jpg"
   },
   {
    "id": 1086940,
@@ -4464,6 +4480,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
+   "id": 5669820,
+   "title": "ASHBOUND: The Ember Oath",
+   "usd": 2,
+   "usdNormal": 2.99,
+   "off": 33,
+   "endsAt": 1799431239000,
+   "genre": "Action",
+   "hue": 316,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5669820/header.jpg"
+  },
+  {
    "id": 4435490,
    "title": "Call of Duty®: Modern Warfare® 4",
    "usd": 48.99,
@@ -4473,6 +4500,17 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
+  },
+  {
+   "id": 5762770,
+   "title": "3D Wallpaper Desktop - 3D桌面壁纸 - Huiyu AI",
+   "usd": 4.19,
+   "usdNormal": 5.99,
+   "off": 30,
+   "endsAt": 1798826432000,
+   "genre": "Action",
+   "hue": 305,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5762770/header.jpg"
   },
   {
    "id": 5779910,
@@ -4486,17 +4524,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5779910/header.jpg"
   },
   {
-   "id": 1903340,
-   "title": "Clair Obscur: Expedition 33",
-   "usd": 34.99,
-   "usdNormal": 49.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 122,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1903340/header.jpg"
-  },
-  {
    "id": 2288340,
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
@@ -4506,6 +4533,17 @@
    "genre": "Action",
    "hue": 318,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
+  },
+  {
+   "id": 4078430,
+   "title": "STAR WARS: Galactic Racer™",
+   "usd": 41.99,
+   "usdNormal": 59.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 272,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4078430/header.jpg"
   },
   {
    "id": 2406770,
@@ -4519,26 +4557,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "usd": 15.99,
-   "usdNormal": 19.99,
-   "off": 20,
-   "endsAt": 1799085600000,
+   "id": 5788790,
+   "title": "Dig Me Out",
+   "usd": 4.49,
+   "usdNormal": 5.99,
+   "off": 25,
+   "endsAt": 1799431228000,
    "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
+   "hue": 148,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5788790/header.jpg"
   },
   {
-   "id": 2868840,
-   "title": "Slay the Spire 2",
-   "usd": 19.99,
-   "usdNormal": 24.99,
-   "off": 20,
+   "id": 2483190,
+   "title": "Forza Horizon 6",
+   "usd": 52.49,
+   "usdNormal": 69.99,
+   "off": 25,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 163,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg"
+   "hue": 65,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2483190/header.jpg"
   },
   {
    "id": 3476280,
@@ -4552,17 +4590,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3476280/header.jpg"
   },
   {
-   "id": 4258170,
-   "title": "VRM Mate",
-   "usd": 11.99,
-   "usdNormal": 14.99,
-   "off": 20,
-   "endsAt": 1799344831000,
-   "genre": "Action",
-   "hue": 340,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4258170/header.jpg"
-  },
-  {
    "id": 4758540,
    "title": "TL;DR",
    "usd": 6.39,
@@ -4572,17 +4599,6 @@
    "genre": "Action",
    "hue": 9,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4758540/header.jpg"
-  },
-  {
-   "id": 5046600,
-   "title": "BunnyGalSanta",
-   "usd": 7.19,
-   "usdNormal": 8.99,
-   "off": 20,
-   "endsAt": 1799344833000,
-   "genre": "Action",
-   "hue": 185,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5046600/header.jpg"
   },
   {
    "id": 5590960,
@@ -4596,59 +4612,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5590960/header.jpg"
   },
   {
-   "id": 5617150,
-   "title": "Shardfall",
-   "usd": 15.99,
-   "usdNormal": 19.99,
-   "off": 20,
-   "endsAt": 1799344800000,
-   "genre": "Action",
-   "hue": 169,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5617150/header.jpg"
-  },
-  {
-   "id": 5656660,
-   "title": "Tela Shuttle",
-   "usd": 8.79,
-   "usdNormal": 10.99,
-   "off": 20,
-   "endsAt": 1798740028000,
-   "genre": "Action",
-   "hue": 71,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5656660/header.jpg"
-  },
-  {
-   "id": 5763220,
-   "title": "Just Fuck My Shit Up",
-   "usd": 8.79,
-   "usdNormal": 10.99,
-   "off": 20,
-   "endsAt": 1799344810000,
-   "genre": "Action",
-   "hue": 156,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5763220/header.jpg"
-  },
-  {
-   "id": 5778140,
-   "title": "Ticket to Eyva",
-   "usd": 1.59,
-   "usdNormal": 1.99,
-   "off": 20,
-   "endsAt": 1799431200000,
-   "genre": "Action",
-   "hue": 264,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5778140/header.jpg"
-  },
-  {
-   "id": 3751260,
-   "title": "The Blood of Dawnwalker",
+   "id": 3321460,
+   "title": "Crimson Desert Enhanced",
    "usd": 55.99,
    "usdNormal": 69.99,
    "off": 20,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 118,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751260/header.jpg"
+   "hue": 80,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
+  },
+  {
+   "id": 4219000,
+   "title": "World without Time",
+   "usd": 16.59,
+   "usdNormal": 19.99,
+   "off": 17,
+   "endsAt": 1799431255000,
+   "genre": "Action",
+   "hue": 99,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4219000/header.jpg"
+  },
+  {
+   "id": 4832890,
+   "title": "A Healer's Almanac",
+   "usd": 12.74,
+   "usdNormal": 14.99,
+   "off": 15,
+   "endsAt": 1799431231000,
+   "genre": "Action",
+   "hue": 201,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4832890/header.jpg"
   },
   {
    "id": 4943900,
@@ -4662,48 +4656,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4943900/header.jpg"
   },
   {
-   "id": 5108340,
-   "title": "Duck Duck Grenade",
-   "usd": 3.39,
-   "usdNormal": 3.99,
+   "id": 5525960,
+   "title": "Crown & Claw",
+   "usd": 21.24,
+   "usdNormal": 24.99,
    "off": 15,
-   "endsAt": 1798740002000,
+   "endsAt": 1799431242000,
    "genre": "Action",
-   "hue": 142,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5108340/header.jpg"
-  },
-  {
-   "id": 5493390,
-   "title": "Starship vs Everything",
-   "usd": 6.79,
-   "usdNormal": 7.99,
-   "off": 15,
-   "endsAt": 1799431202000,
-   "genre": "Action",
-   "hue": 260,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5493390/header.jpg"
-  },
-  {
-   "id": 5609820,
-   "title": "Filthy Rich: Click Click Clean!",
-   "usd": 3.39,
-   "usdNormal": 3.99,
-   "off": 15,
-   "endsAt": 1799085611000,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5609820/header.jpg"
-  },
-  {
-   "id": 5630760,
-   "title": "Don't Trust Her",
-   "usd": 2.54,
-   "usdNormal": 2.99,
-   "off": 15,
-   "endsAt": 1799431216000,
-   "genre": "Action",
-   "hue": 349,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5630760/header.jpg"
+   "hue": 338,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5525960/header.jpg"
   },
   {
    "id": 5736290,
@@ -4739,17 +4700,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5778650/header.jpg"
   },
   {
-   "id": 5207200,
-   "title": "Turkish Casino Simulator",
-   "usd": 6.68,
-   "usdNormal": 7.77,
-   "off": 14,
-   "endsAt": 1798826420000,
-   "genre": "Simulation",
-   "hue": 317,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5207200/header.jpg"
-  },
-  {
    "id": 4669140,
    "title": "The Real Guest",
    "usd": 7.19,
@@ -4759,6 +4709,17 @@
    "genre": "Action",
    "hue": 157,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4669140/header.jpg"
+  },
+  {
+   "id": 5577700,
+   "title": "Wheels Optional",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1799431240000,
+   "genre": "Action",
+   "hue": 320,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5577700/header.jpg"
   },
   {
    "id": 5737360,
@@ -4772,15 +4733,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5737360/header.jpg"
   },
   {
-   "id": 5784420,
-   "title": "That Mini Putt Game",
-   "usd": 8.99,
-   "usdNormal": 9.99,
+   "id": 5774520,
+   "title": "Handjob Simulator",
+   "usd": 6.29,
+   "usdNormal": 6.99,
    "off": 10,
-   "endsAt": 1798826458000,
-   "genre": "Action",
-   "hue": 309,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5784420/header.jpg"
+   "endsAt": 1799431220000,
+   "genre": "Simulation",
+   "hue": 346,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5774520/header.jpg"
   },
   {
    "id": 5790540,
@@ -4794,6 +4755,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5790540/header.jpg"
   },
   {
+   "id": 1675200,
+   "title": "Steam Deck",
+   "usd": 399,
+   "usdNormal": 399,
+   "off": 0,
+   "genre": "Action",
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
+  },
+  {
    "id": 2272360,
    "title": "Warhammer 40,000: Dawn of War IV",
    "usd": 59.99,
@@ -4804,24 +4775,74 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2272360/header.jpg"
   },
   {
-   "id": 4165890,
-   "title": "Steam Frame",
-   "usd": 1059,
-   "usdNormal": 1059,
+   "id": 3584880,
+   "title": "L7 PROJECT",
+   "usd": 7,
+   "usdNormal": 7,
    "off": 0,
    "genre": "Action",
-   "hue": 333,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
+   "hue": 172,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3584880/header.jpg"
   },
   {
-   "id": 5400200,
-   "title": "Spring Breeze Shokudo",
-   "usd": 9.99,
-   "usdNormal": 9.99,
+   "id": 4165910,
+   "title": "Steam Machine",
+   "usd": 1049,
+   "usdNormal": 1049,
    "off": 0,
    "genre": "Action",
-   "hue": 101,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5400200/header.jpg"
+   "hue": 71,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
+  },
+  {
+   "id": 5531680,
+   "title": "Chop to the Top",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 219,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5531680/header.jpg"
+  },
+  {
+   "id": 5564120,
+   "title": "Save The Shapes: Chapter 2 - Diamond's Revenge",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 236,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5564120/header.jpg"
+  },
+  {
+   "id": 5593770,
+   "title": "NekoPonPon",
+   "usd": 7.99,
+   "usdNormal": 7.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 275,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5593770/header.jpg"
+  },
+  {
+   "id": 5796660,
+   "title": "デス内見",
+   "usd": 2.99,
+   "usdNormal": 2.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 280,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5796660/header.jpg"
+  },
+  {
+   "id": 5811840,
+   "title": "Sweet Pieces",
+   "usd": 0.99,
+   "usdNormal": 0.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 37,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5811840/header.jpg"
   }
  ]
 }
