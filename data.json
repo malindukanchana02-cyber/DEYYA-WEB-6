@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:45:58.033Z",
+ "updated": "2026-12-26T12:57:43.753Z",
  "rate": 333.24,
  "games": [
   {
@@ -638,6 +638,38 @@
    "url": "https://www.cheapshark.com/redirect?dealID=khSrhkgpaxgOWWEYV9MdKid%2FcDzIGa0zHzvh5j73lLo%3D"
   },
   {
+   "id": 259611,
+   "title": "The Gap",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 1330,
+   "normal": 6660,
+   "hue": 103,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 1660,
+     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 6660,
+     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
+    }
+   ],
+   "lowest": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
+   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
+   "rel": "2023-10-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+  },
+  {
    "id": 170049,
    "title": "Wolfenstein II: The New Colossus",
    "genre": "Action",
@@ -728,14 +760,14 @@
    "title": "Sid Meiers Civilization VI",
    "genre": "Adventure",
    "plat": "GameBillet",
-   "sale": 1680,
+   "sale": 1690,
    "normal": 19990,
    "hue": 297,
    "rating": 4.25,
    "offers": [
     {
      "store": "GameBillet",
-     "price": 1680,
+     "price": 1690,
      "url": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D"
     },
     {
@@ -759,21 +791,21 @@
    "id": 204911,
    "title": "Valfaris",
    "genre": "Action",
-   "plat": "IndieGala",
-   "sale": 700,
+   "plat": "GameBillet",
+   "sale": 690,
    "normal": 8330,
    "hue": 328,
    "rating": 4.25,
    "offers": [
     {
+     "store": "GameBillet",
+     "price": 690,
+     "url": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D"
+    },
+    {
      "store": "IndieGala",
      "price": 700,
      "url": "https://www.cheapshark.com/redirect?dealID=AimE3rsevIwRCkXQTWfjIEfwKcb%2Ft6G3a2IL%2Fvi5nWg%3D"
-    },
-    {
-     "store": "GameBillet",
-     "price": 730,
-     "url": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D"
     },
     {
      "store": "Steam",
@@ -785,7 +817,7 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/600130/header.jpg",
    "desc": "Set in a far corner of space, Valfaris is a heavy metal infused 2D action-platformer and the next game from the team behind Unity Awards finalist, Slain: Back From Hell. Brutal combat. Deadly enemies. Stunning pixel...",
    "rel": "2019-10-10",
-   "url": "https://www.cheapshark.com/redirect?dealID=AimE3rsevIwRCkXQTWfjIEfwKcb%2Ft6G3a2IL%2Fvi5nWg%3D"
+   "url": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D"
   },
   {
    "id": 158443,
@@ -1072,14 +1104,14 @@
    "title": "Prison Architect",
    "genre": "Strategy",
    "plat": "GameBillet",
-   "sale": 810,
+   "sale": 890,
    "normal": 9990,
    "hue": 304,
    "rating": 4.4,
    "offers": [
     {
      "store": "GameBillet",
-     "price": 810,
+     "price": 890,
      "url": "https://www.cheapshark.com/redirect?dealID=8iT7YayV%2BVkYbIrHIbAQpdRhg0BzDjrIzwOZ3bZQ5wQ%3D"
     },
     {
@@ -1713,41 +1745,69 @@
    "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
    "rel": "2007-06-05",
    "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
-  },
-  {
-   "id": 247663,
-   "title": "Marvels Midnight Suns",
-   "genre": "Action",
-   "plat": "GameBillet",
-   "sale": 1690,
-   "normal": 19990,
-   "hue": 91,
-   "rating": 4.15,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 1690,
-     "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
-    },
-    {
-     "store": "Fanatical",
-     "price": 1700,
-     "url": "https://www.cheapshark.com/redirect?dealID=xOo1qExffdlm9T0Fc7t2N9H7c1QHd9V1s1bTBeur8ws%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 1740,
-     "url": "https://www.cheapshark.com/redirect?dealID=9unHxDjIZfGumDQhZkb8j02LGSvH6Lao2ICicJN7ASI%3D"
-    }
-   ],
-   "lowest": 1680,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/368260/header.jpg",
-   "desc": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
-   "rel": "2022-12-01",
-   "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
   }
  ],
  "news": [
+  {
+   "id": 200830130,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "Best deals on gaming laptops",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T12:15:06.000Z",
+   "g": {
+    "id": 300631604,
+    "genre": "Action",
+    "hue": 164
+   }
+  },
+  {
+   "id": 200178755,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The RPS 100: Reader Edition (2025) - your favourite games of all time",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-26T12:00:00.000Z",
+   "g": {
+    "id": 300362755,
+    "genre": "Action",
+    "hue": 235
+   }
+  },
+  {
+   "id": 200398342,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T12:00:00.000Z",
+   "g": {
+    "id": 300439418,
+    "genre": "Action",
+    "hue": 218
+   }
+  },
+  {
+   "id": 200111857,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The second RPS Christmas Cracker 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-26T10:00:00.000Z",
+   "g": {
+    "id": 300614497,
+    "genre": "Action",
+    "hue": 337
+   }
+  },
   {
    "id": 200179425,
    "cat": "NEWS",
@@ -1854,21 +1914,6 @@
    }
   },
   {
-   "id": 200367621,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T16:00:00.000Z",
-   "g": {
-    "id": 300185158,
-    "genre": "Action",
-    "hue": 118
-   }
-  },
-  {
    "id": 200483717,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1881,6 +1926,21 @@
     "id": 300605362,
     "genre": "Action",
     "hue": 202
+   }
+  },
+  {
+   "id": 200367621,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T16:00:00.000Z",
+   "g": {
+    "id": 300185158,
+    "genre": "Action",
+    "hue": 118
    }
   },
   {
@@ -1911,66 +1971,6 @@
     "id": 300891361,
     "genre": "Action",
     "hue": 1
-   }
-  },
-  {
-   "id": 200692097,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T12:00:00.000Z",
-   "g": {
-    "id": 300092408,
-    "genre": "Action",
-    "hue": 248
-   }
-  },
-  {
-   "id": 200569883,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The first RPS Christmas Cracker 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-25T10:00:00.000Z",
-   "g": {
-    "id": 300367939,
-    "genre": "Action",
-    "hue": 19
-   }
-  },
-  {
-   "id": 200684635,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T22:17:16.000Z",
-   "g": {
-    "id": 300604205,
-    "genre": "Action",
-    "hue": 125
-   }
-  },
-  {
-   "id": 200728989,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-24T22:02:10.000Z",
-   "g": {
-    "id": 300491070,
-    "genre": "Action",
-    "hue": 30
    }
   }
  ],
@@ -2174,6 +2174,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -2594,26 +2604,6 @@
    "genre": "Action",
    "hue": 243,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2067030/header.jpg"
-  },
-  {
-   "id": 1703640,
-   "title": "BattleGrounds : War, Tanks And Nukes",
-   "usd": 0.99,
-   "usdNormal": 19.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 328,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1703640/header.jpg"
-  },
-  {
-   "id": 2599320,
-   "title": "Battlegrounds : At Enemy Gates",
-   "usd": 0.99,
-   "usdNormal": 19.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 197,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2599320/header.jpg"
   },
   {
    "id": 468490,
@@ -3416,16 +3406,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4043270/header.jpg"
   },
   {
-   "id": 4689160,
-   "title": "Fruit Snake Arena",
-   "usd": 1.49,
-   "usdNormal": 29.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 139,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4689160/header.jpg"
-  },
-  {
    "id": 3006040,
    "title": "Asha Empire: Exodus",
    "usd": 1.49,
@@ -4126,16 +4106,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2374570/header.jpg"
   },
   {
-   "id": 2387820,
-   "title": "Beach Gas Gas",
-   "usd": 4.99,
-   "usdNormal": 99.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 173,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2387820/header.jpg"
-  },
-  {
    "id": 3730630,
    "title": "Sorcerers Fortitude",
    "usd": 4.99,
@@ -4216,16 +4186,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3895760/header.jpg"
   },
   {
-   "id": 2400760,
-   "title": "Bike Offroad Simulator",
-   "usd": 4.99,
-   "usdNormal": 99.99,
-   "off": 95,
-   "genre": "Simulation",
-   "hue": 116,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2400760/header.jpg"
-  },
-  {
    "id": 3912150,
    "title": "Cosmic Rescue",
    "usd": 4.99,
@@ -4284,26 +4244,6 @@
    "genre": "Action",
    "hue": 164,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3895770/header.jpg"
-  },
-  {
-   "id": 1927540,
-   "title": "The Hidden Ghost",
-   "usd": 4.99,
-   "usdNormal": 99.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 304,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1927540/header.jpg"
-  },
-  {
-   "id": 2394600,
-   "title": "Last Day of Zombies",
-   "usd": 4.99,
-   "usdNormal": 99.99,
-   "off": 95,
-   "genre": "Horror",
-   "hue": 258,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2394600/header.jpg"
   },
   {
    "id": 1547500,
@@ -4376,6 +4316,66 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703220/header.jpg"
   },
   {
+   "id": 2973580,
+   "title": "Hidden FPS Shooting Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Shooter",
+   "hue": 167,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2973580/header.jpg"
+  },
+  {
+   "id": 2973540,
+   "title": "3D PUZZLE - Hospital 2",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 186,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2973540/header.jpg"
+  },
+  {
+   "id": 2973550,
+   "title": "3D PUZZLE - Hospital 3",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 187,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2973550/header.jpg"
+  },
+  {
+   "id": 2703230,
+   "title": "3D PUZZLE - Hangar",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 337,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2703230/header.jpg"
+  },
+  {
+   "id": 3079400,
+   "title": "3D PUZZLE - Abandoned Prison",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 197,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3079400/header.jpg"
+  },
+  {
+   "id": 3079410,
+   "title": "3D PUZZLE - Sun Temple",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 7,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3079410/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4407,6 +4407,17 @@
    "genre": "Action",
    "hue": 246,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
+  },
+  {
+   "id": 5342180,
+   "title": "Shovel That Snow: Nordic Cleaner",
+   "usd": 4.79,
+   "usdNormal": 7.99,
+   "off": 40,
+   "endsAt": 1799517624000,
+   "genre": "Action",
+   "hue": 48,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5342180/header.jpg"
   },
   {
    "id": 5633730,
@@ -4475,6 +4486,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
+   "id": 5690530,
+   "title": "Jiggliest Jelly",
+   "usd": 2.79,
+   "usdNormal": 3.99,
+   "off": 30,
+   "endsAt": 1799517601000,
+   "genre": "Action",
+   "hue": 64,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5690530/header.jpg"
+  },
+  {
    "id": 5793640,
    "title": "Trust Me, I'm a Builder",
    "usd": 4.89,
@@ -4486,17 +4508,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5793640/header.jpg"
   },
   {
-   "id": 1903340,
-   "title": "Clair Obscur: Expedition 33",
-   "usd": 34.99,
-   "usdNormal": 49.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 122,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1903340/header.jpg"
-  },
-  {
    "id": 2288340,
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
@@ -4506,17 +4517,6 @@
    "genre": "Action",
    "hue": 318,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
-  },
-  {
-   "id": 4078430,
-   "title": "STAR WARS: Galactic Racer™",
-   "usd": 41.99,
-   "usdNormal": 59.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 272,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4078430/header.jpg"
   },
   {
    "id": 2406770,
@@ -4618,6 +4618,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
+   "id": 3321460,
+   "title": "Crimson Desert Enhanced",
+   "usd": 55.99,
+   "usdNormal": 69.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 80,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
+  },
+  {
+   "id": 3751260,
+   "title": "The Blood of Dawnwalker",
+   "usd": 55.99,
+   "usdNormal": 69.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 118,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751260/header.jpg"
+  },
+  {
    "id": 4598920,
    "title": "The Pyroxene Ages",
    "usd": 5.94,
@@ -4651,28 +4673,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5443930/header.jpg"
   },
   {
-   "id": 5789620,
-   "title": "Micro Bench",
-   "usd": 12.74,
-   "usdNormal": 14.99,
-   "off": 15,
-   "endsAt": 1799431257000,
-   "genre": "Action",
-   "hue": 28,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5789620/header.jpg"
-  },
-  {
-   "id": 4939110,
-   "title": "Chaos Cinema",
-   "usd": 10.79,
-   "usdNormal": 11.99,
-   "off": 10,
-   "endsAt": 1798826441000,
-   "genre": "Action",
-   "hue": 249,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4939110/header.jpg"
-  },
-  {
    "id": 5178860,
    "title": "Super Monster Tag",
    "usd": 8.09,
@@ -4693,6 +4693,28 @@
    "genre": "Action",
    "hue": 228,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5188910/header.jpg"
+  },
+  {
+   "id": 5673770,
+   "title": "Bloom Match",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1799517619000,
+   "genre": "Action",
+   "hue": 64,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673770/header.jpg"
+  },
+  {
+   "id": 5737190,
+   "title": "MOTHERSHIP Defence",
+   "usd": 5.39,
+   "usdNormal": 5.99,
+   "off": 10,
+   "endsAt": 1799517624000,
+   "genre": "Action",
+   "hue": 63,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5737190/header.jpg"
   },
   {
    "id": 1675200,
@@ -4735,16 +4757,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4356870/header.jpg"
   },
   {
-   "id": 4427770,
-   "title": "The Falling Skies",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 191,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4427770/header.jpg"
-  },
-  {
    "id": 4908860,
    "title": "Kanade Escape",
    "usd": 12.99,
@@ -4753,16 +4765,6 @@
    "genre": "Action",
    "hue": 55,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4908860/header.jpg"
-  },
-  {
-   "id": 5129020,
-   "title": "Operation Night Shift 2",
-   "usd": 2.99,
-   "usdNormal": 2.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 59,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5129020/header.jpg"
   },
   {
    "id": 5234260,
@@ -4775,16 +4777,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5234260/header.jpg"
   },
   {
-   "id": 5429600,
-   "title": "Sea Adventure",
-   "usd": 14.99,
-   "usdNormal": 14.99,
-   "off": 0,
-   "genre": "Adventure",
-   "hue": 199,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5429600/header.jpg"
-  },
-  {
    "id": 5525850,
    "title": "Lunar Legend",
    "usd": 4.99,
@@ -4793,16 +4785,6 @@
    "genre": "Action",
    "hue": 143,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5525850/header.jpg"
-  },
-  {
-   "id": 5601650,
-   "title": "Saint Hallow",
-   "usd": 3.99,
-   "usdNormal": 3.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 312,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5601650/header.jpg"
   },
   {
    "id": 5672160,
