@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:41:57.896Z",
+ "updated": "2026-12-26T18:51:53.515Z",
  "rate": 333.24,
  "games": [
   {
@@ -19,21 +19,6 @@
    "url": "https://store.epicgames.com/en-US/p/[]"
   },
   {
-   "id": 100039042,
-   "title": "DEATHLOOP",
-   "genre": "Adventure",
-   "plat": "Epic",
-   "sale": 0,
-   "normal": 0,
-   "hue": 288,
-   "rating": 0,
-   "today": "free",
-   "endsAt": 1798300800000,
-   "img": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
-   "desc": "DEATHLOOP",
-   "url": "https://store.epicgames.com/en-US/p/deathloop"
-  },
-  {
    "id": 100622547,
    "title": "UNBEATABLE",
    "genre": "Adventure",
@@ -42,9 +27,8 @@
    "normal": 0,
    "hue": 41,
    "rating": 0,
-   "upcoming": true,
+   "today": "free",
    "endsAt": 1798387200000,
-   "startsAt": 1798300800000,
    "img": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
    "desc": "UNBEATABLE",
    "url": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49"
@@ -652,6 +636,38 @@
    "desc": "With over 6 million units sold and unprecedented critical acclaim from fans and press around the world, Sid Meier's Civilization is recognized as one of the greatest PC game franchises of all-time. Now, Sid Meier and...",
    "rel": "2006-10-25",
    "url": "https://www.cheapshark.com/redirect?dealID=khSrhkgpaxgOWWEYV9MdKid%2FcDzIGa0zHzvh5j73lLo%3D"
+  },
+  {
+   "id": 259611,
+   "title": "The Gap",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 1330,
+   "normal": 6660,
+   "hue": 103,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 1660,
+     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 6660,
+     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
+    }
+   ],
+   "lowest": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
+   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
+   "rel": "2023-10-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 170049,
@@ -1729,41 +1745,114 @@
    "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
    "rel": "2007-06-05",
    "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
-  },
-  {
-   "id": 247663,
-   "title": "Marvels Midnight Suns",
-   "genre": "Action",
-   "plat": "GameBillet",
-   "sale": 1690,
-   "normal": 19990,
-   "hue": 91,
-   "rating": 4.15,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 1690,
-     "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
-    },
-    {
-     "store": "Fanatical",
-     "price": 1700,
-     "url": "https://www.cheapshark.com/redirect?dealID=xOo1qExffdlm9T0Fc7t2N9H7c1QHd9V1s1bTBeur8ws%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 1740,
-     "url": "https://www.cheapshark.com/redirect?dealID=9unHxDjIZfGumDQhZkb8j02LGSvH6Lao2ICicJN7ASI%3D"
-    }
-   ],
-   "lowest": 1680,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/368260/header.jpg",
-   "desc": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
-   "rel": "2022-12-01",
-   "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
   }
  ],
  "news": [
+  {
+   "id": 200482173,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T18:29:55.000Z",
+   "g": {
+    "id": 300421109,
+    "genre": "Action",
+    "hue": 269
+   }
+  },
+  {
+   "id": 200775054,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T18:00:00.000Z",
+   "g": {
+    "id": 300282915,
+    "genre": "Action",
+    "hue": 315
+   }
+  },
+  {
+   "id": 200340108,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T18:00:00.000Z",
+   "g": {
+    "id": 300186752,
+    "genre": "Action",
+    "hue": 272
+   }
+  },
+  {
+   "id": 200870704,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T17:00:00.000Z",
+   "g": {
+    "id": 300188864,
+    "genre": "Shooter",
+    "hue": 224
+   }
+  },
+  {
+   "id": 200694083,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-26T16:00:00.000Z",
+   "g": {
+    "id": 300248328,
+    "genre": "Action",
+    "hue": 288
+   }
+  },
+  {
+   "id": 200351546,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T16:00:00.000Z",
+   "g": {
+    "id": 300727395,
+    "genre": "Action",
+    "hue": 195
+   }
+  },
+  {
+   "id": 200635368,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T16:00:00.000Z",
+   "g": {
+    "id": 300583181,
+    "genre": "Action",
+    "hue": 341
+   }
+  },
   {
    "id": 200849163,
    "cat": "NEWS",
@@ -1882,111 +1971,6 @@
     "id": 300290239,
     "genre": "Action",
     "hue": 79
-   }
-  },
-  {
-   "id": 200891232,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Boxing Day PC gaming deals 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T20:00:00.000Z",
-   "g": {
-    "id": 300315756,
-    "genre": "Action",
-    "hue": 36
-   }
-  },
-  {
-   "id": 200357348,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Genuine question: does anyone really care about DLSS 5 now?",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T18:00:00.000Z",
-   "g": {
-    "id": 300012847,
-    "genre": "RPG",
-    "hue": 247
-   }
-  },
-  {
-   "id": 200268423,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T18:00:00.000Z",
-   "g": {
-    "id": 300861614,
-    "genre": "Action",
-    "hue": 134
-   }
-  },
-  {
-   "id": 200559856,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "James' most anticipated PC games for 2027",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-25T17:00:00.000Z",
-   "g": {
-    "id": 300739424,
-    "genre": "Action",
-    "hue": 344
-   }
-  },
-  {
-   "id": 200584743,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T17:00:00.000Z",
-   "g": {
-    "id": 300585558,
-    "genre": "Action",
-    "hue": 198
-   }
-  },
-  {
-   "id": 200094743,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The RPS Selection Box: Julian's bonus games of the year 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-25T16:00:00.000Z",
-   "g": {
-    "id": 300893833,
-    "genre": "Action",
-    "hue": 313
-   }
-  },
-  {
-   "id": 200483717,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T16:00:00.000Z",
-   "g": {
-    "id": 300605362,
-    "genre": "Action",
-    "hue": 202
    }
   }
  ],
@@ -2192,6 +2176,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
   },
   {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
+  },
+  {
    "id": 1160700,
    "title": "Particle Wars",
    "usd": 0.84,
@@ -2210,16 +2204,6 @@
    "genre": "Racing",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/621830/header.jpg"
-  },
-  {
-   "id": 773740,
-   "title": "Overpass",
-   "usd": 0.99,
-   "usdNormal": 19.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 245,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg"
   },
   {
    "id": 1233570,
@@ -4436,15 +4420,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5342180/header.jpg"
   },
   {
-   "id": 5633730,
-   "title": "Montamon",
-   "usd": 0.59,
-   "usdNormal": 0.99,
+   "id": 5582350,
+   "title": "ALDERIC",
+   "usd": 3.59,
+   "usdNormal": 5.99,
    "off": 40,
-   "endsAt": 1799431244000,
+   "endsAt": 1799431209000,
    "genre": "Action",
-   "hue": 355,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5633730/header.jpg"
+   "hue": 352,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5582350/header.jpg"
+  },
+  {
+   "id": 5697060,
+   "title": "Life of Dotheg",
+   "usd": 5.99,
+   "usdNormal": 9.99,
+   "off": 40,
+   "endsAt": 1799172043000,
+   "genre": "Action",
+   "hue": 302,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5697060/header.jpg"
   },
   {
    "id": 1086940,
@@ -4469,17 +4464,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 3625250,
-   "title": "Square Off",
-   "usd": 5.59,
-   "usdNormal": 7.99,
-   "off": 30,
-   "endsAt": 1799431202000,
-   "genre": "Action",
-   "hue": 52,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3625250/header.jpg"
-  },
-  {
    "id": 4074240,
    "title": "Combo Smith",
    "usd": 5.59,
@@ -4489,17 +4473,6 @@
    "genre": "Action",
    "hue": 297,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4074240/header.jpg"
-  },
-  {
-   "id": 4435490,
-   "title": "Call of Duty®: Modern Warfare® 4",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
    "id": 5690530,
@@ -4535,6 +4508,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
+   "id": 3156770,
+   "title": "Witchfire",
+   "usd": 27.99,
+   "usdNormal": 39.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 165,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
+  },
+  {
+   "id": 5589210,
+   "title": "Nonogram Kingdom",
+   "usd": 2.24,
+   "usdNormal": 2.99,
+   "off": 25,
+   "endsAt": 1799517622000,
+   "genre": "Action",
+   "hue": 340,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5589210/header.jpg"
+  },
+  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4544,17 +4539,6 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
-  },
-  {
-   "id": 2483190,
-   "title": "Forza Horizon 6",
-   "usd": 52.49,
-   "usdNormal": 69.99,
-   "off": 25,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 65,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2483190/header.jpg"
   },
   {
    "id": 3686020,
@@ -4579,6 +4563,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5043970/header.jpg"
   },
   {
+   "id": 5309380,
+   "title": "Hidden Front",
+   "usd": 4.79,
+   "usdNormal": 5.99,
+   "off": 20,
+   "endsAt": 1798912852000,
+   "genre": "Action",
+   "hue": 211,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5309380/header.jpg"
+  },
+  {
+   "id": 5425390,
+   "title": "Nebula",
+   "usd": 15.2,
+   "usdNormal": 19,
+   "off": 20,
+   "endsAt": 1799517633000,
+   "genre": "Action",
+   "hue": 119,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5425390/header.jpg"
+  },
+  {
    "id": 5428300,
    "title": "MOI",
    "usd": 2.39,
@@ -4588,17 +4594,6 @@
    "genre": "Action",
    "hue": 199,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5428300/header.jpg"
-  },
-  {
-   "id": 5519820,
-   "title": "BUBBA PEG SURVIVORS",
-   "usd": 2.39,
-   "usdNormal": 2.99,
-   "off": 20,
-   "endsAt": 1799431234000,
-   "genre": "Action",
-   "hue": 37,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5519820/header.jpg"
   },
   {
    "id": 5772680,
@@ -4634,6 +4629,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5789790/header.jpg"
   },
   {
+   "id": 1203620,
+   "title": "Enshrouded",
+   "usd": 31.99,
+   "usdNormal": 39.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
+  },
+  {
    "id": 1799840,
    "title": "Queen's Domain",
    "usd": 15.99,
@@ -4645,37 +4651,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 3321460,
-   "title": "Crimson Desert Enhanced",
-   "usd": 55.99,
-   "usdNormal": 69.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 80,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
+   "id": 5070490,
+   "title": "PhD Simulator",
+   "usd": 2.45,
+   "usdNormal": 2.99,
+   "off": 18,
+   "endsAt": 1798912826000,
+   "genre": "Simulation",
+   "hue": 64,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5070490/header.jpg"
   },
   {
-   "id": 4598920,
-   "title": "The Pyroxene Ages",
+   "id": 5343140,
+   "title": "A.M.B.E.R. PROTOCOL",
+   "usd": 3.39,
+   "usdNormal": 3.99,
+   "off": 15,
+   "endsAt": 1798912803000,
+   "genre": "Action",
+   "hue": 217,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5343140/header.jpg"
+  },
+  {
+   "id": 5792360,
+   "title": "Don't Lowball My Art",
    "usd": 5.94,
    "usdNormal": 6.99,
    "off": 15,
-   "endsAt": 1799431234000,
+   "endsAt": 1798912817000,
    "genre": "Action",
-   "hue": 259,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4598920/header.jpg"
-  },
-  {
-   "id": 5443930,
-   "title": "Idle Dojo",
-   "usd": 6.79,
-   "usdNormal": 7.99,
-   "off": 15,
-   "endsAt": 1799431244000,
-   "genre": "Action",
-   "hue": 36,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5443930/header.jpg"
+   "hue": 60,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5792360/header.jpg"
   },
   {
    "id": 5066730,
@@ -4711,6 +4717,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5737190/header.jpg"
   },
   {
+   "id": 810340,
+   "title": "World of Islands",
+   "usd": 10.99,
+   "usdNormal": 10.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 155,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/810340/header.jpg"
+  },
+  {
    "id": 1675200,
    "title": "Steam Deck",
    "usd": 399,
@@ -4721,14 +4737,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
-   "id": 4165890,
-   "title": "Steam Frame",
-   "usd": 1059,
-   "usdNormal": 1059,
+   "id": 2769870,
+   "title": "Pinch N Roll",
+   "usd": 6.99,
+   "usdNormal": 6.99,
    "off": 0,
    "genre": "Action",
-   "hue": 333,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
+   "hue": 93,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2769870/header.jpg"
   },
   {
    "id": 4165910,
@@ -4751,6 +4767,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4337870/header.jpg"
   },
   {
+   "id": 4490930,
+   "title": "Escape from Tarkov: TarCoin Ingame Currency",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4490930/header.jpg"
+  },
+  {
    "id": 4740410,
    "title": "A Game About Clicking A Rock",
    "usd": 4.99,
@@ -4761,46 +4787,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4740410/header.jpg"
   },
   {
-   "id": 4908860,
-   "title": "Kanade Escape",
-   "usd": 12.99,
-   "usdNormal": 12.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 55,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4908860/header.jpg"
-  },
-  {
-   "id": 5234260,
-   "title": "Akami Karubi's Hectic Burger Shop",
-   "usd": 6.99,
-   "usdNormal": 6.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 240,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5234260/header.jpg"
-  },
-  {
-   "id": 5672160,
-   "title": "Space Beans: Crystal Calamity",
-   "usd": 1.99,
-   "usdNormal": 1.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 301,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5672160/header.jpg"
-  },
-  {
-   "id": 5772990,
-   "title": "Salty Pop!",
-   "usd": 1,
-   "usdNormal": 1,
-   "off": 0,
-   "genre": "Action",
-   "hue": 101,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5772990/header.jpg"
-  },
-  {
    "id": 5783210,
    "title": "Cursor Premier",
    "usd": 8.99,
@@ -4809,16 +4795,6 @@
    "genre": "Action",
    "hue": 138,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5783210/header.jpg"
-  },
-  {
-   "id": 5786040,
-   "title": "Pencilman Legend",
-   "usd": 0.99,
-   "usdNormal": 0.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 176,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5786040/header.jpg"
   }
  ]
 }
