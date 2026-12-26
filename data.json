@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:07:47.139Z",
+ "updated": "2026-12-26T03:53:36.210Z",
  "rate": 333.24,
  "games": [
   {
@@ -636,6 +636,38 @@
    "desc": "With over 6 million units sold and unprecedented critical acclaim from fans and press around the world, Sid Meier's Civilization is recognized as one of the greatest PC game franchises of all-time. Now, Sid Meier and...",
    "rel": "2006-10-25",
    "url": "https://www.cheapshark.com/redirect?dealID=khSrhkgpaxgOWWEYV9MdKid%2FcDzIGa0zHzvh5j73lLo%3D"
+  },
+  {
+   "id": 259611,
+   "title": "The Gap",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 1330,
+   "normal": 6660,
+   "hue": 103,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 1660,
+     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 6660,
+     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
+    }
+   ],
+   "lowest": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
+   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
+   "rel": "2023-10-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 170049,
@@ -1713,38 +1745,6 @@
    "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
    "rel": "2007-06-05",
    "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
-  },
-  {
-   "id": 247663,
-   "title": "Marvels Midnight Suns",
-   "genre": "Action",
-   "plat": "GameBillet",
-   "sale": 1630,
-   "normal": 19990,
-   "hue": 91,
-   "rating": 4.15,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 1630,
-     "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
-    },
-    {
-     "store": "Fanatical",
-     "price": 1700,
-     "url": "https://www.cheapshark.com/redirect?dealID=xOo1qExffdlm9T0Fc7t2N9H7c1QHd9V1s1bTBeur8ws%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 1740,
-     "url": "https://www.cheapshark.com/redirect?dealID=9unHxDjIZfGumDQhZkb8j02LGSvH6Lao2ICicJN7ASI%3D"
-    }
-   ],
-   "lowest": 1680,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/368260/header.jpg",
-   "desc": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
-   "rel": "2022-12-01",
-   "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
   }
  ],
  "news": [
@@ -1839,21 +1839,6 @@
    }
   },
   {
-   "id": 200367621,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T16:00:00.000Z",
-   "g": {
-    "id": 300185158,
-    "genre": "Action",
-    "hue": 118
-   }
-  },
-  {
    "id": 200483717,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1866,6 +1851,21 @@
     "id": 300605362,
     "genre": "Action",
     "hue": 202
+   }
+  },
+  {
+   "id": 200367621,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-25T16:00:00.000Z",
+   "g": {
+    "id": 300185158,
+    "genre": "Action",
+    "hue": 118
    }
   },
   {
@@ -2176,6 +2176,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
   },
   {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
+  },
+  {
    "id": 1160700,
    "title": "Particle Wars",
    "usd": 0.84,
@@ -2194,16 +2204,6 @@
    "genre": "Racing",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/621830/header.jpg"
-  },
-  {
-   "id": 773740,
-   "title": "Overpass",
-   "usd": 0.99,
-   "usdNormal": 19.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 245,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg"
   },
   {
    "id": 1233570,
@@ -4409,17 +4409,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 1408080,
-   "title": "Minigame Madness",
-   "usd": 5.99,
-   "usdNormal": 9.99,
-   "off": 40,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 80,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1408080/header.jpg"
-  },
-  {
    "id": 5552760,
    "title": "BlueTunes",
    "usd": 1.19,
@@ -4431,15 +4420,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5552760/header.jpg"
   },
   {
-   "id": 5665460,
-   "title": "Destroy The Datacenter",
-   "usd": 2.99,
-   "usdNormal": 4.99,
+   "id": 5633730,
+   "title": "Montamon",
+   "usd": 0.59,
+   "usdNormal": 0.99,
    "off": 40,
-   "endsAt": 1798826424000,
+   "endsAt": 1799431244000,
    "genre": "Action",
-   "hue": 316,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5665460/header.jpg"
+   "hue": 355,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5633730/header.jpg"
   },
   {
    "id": 1086940,
@@ -4475,17 +4464,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
-   "id": 5579120,
-   "title": "Tower Defense Arsenal",
-   "usd": 2.1,
-   "usdNormal": 3,
-   "off": 30,
-   "endsAt": 1798826432000,
-   "genre": "Strategy",
-   "hue": 223,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5579120/header.jpg"
-  },
-  {
    "id": 2288340,
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
@@ -4495,6 +4473,17 @@
    "genre": "Action",
    "hue": 318,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
+  },
+  {
+   "id": 3156770,
+   "title": "Witchfire",
+   "usd": 27.99,
+   "usdNormal": 39.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 165,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
   },
   {
    "id": 4078430,
@@ -4541,6 +4530,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4770630/header.jpg"
   },
   {
+   "id": 4849600,
+   "title": "The Rise Of The Slime King",
+   "usd": 1.49,
+   "usdNormal": 1.99,
+   "off": 25,
+   "endsAt": 1799431250000,
+   "genre": "Action",
+   "hue": 87,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4849600/header.jpg"
+  },
+  {
    "id": 5053720,
    "title": "My Naughty Nun: Forbidden Confession",
    "usd": 7.99,
@@ -4574,6 +4574,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5360810/header.jpg"
   },
   {
+   "id": 5519820,
+   "title": "BUBBA PEG SURVIVORS",
+   "usd": 2.39,
+   "usdNormal": 2.99,
+   "off": 20,
+   "endsAt": 1799431234000,
+   "genre": "Action",
+   "hue": 37,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5519820/header.jpg"
+  },
+  {
    "id": 5530100,
    "title": "Kotatsu Cat",
    "usd": 1.59,
@@ -4583,17 +4594,6 @@
    "genre": "Action",
    "hue": 179,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5530100/header.jpg"
-  },
-  {
-   "id": 5552600,
-   "title": "Desktop Building Manager",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1799431227000,
-   "genre": "Action",
-   "hue": 197,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5552600/header.jpg"
   },
   {
    "id": 5631290,
@@ -4618,17 +4618,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673730/header.jpg"
   },
   {
-   "id": 284160,
-   "title": "BeamNG.drive",
-   "usd": 19.99,
-   "usdNormal": 24.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 92,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/284160/header.jpg"
-  },
-  {
    "id": 1799840,
    "title": "Queen's Domain",
    "usd": 15.99,
@@ -4638,6 +4627,17 @@
    "genre": "Action",
    "hue": 166,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
+  },
+  {
+   "id": 4598920,
+   "title": "The Pyroxene Ages",
+   "usd": 5.94,
+   "usdNormal": 6.99,
+   "off": 15,
+   "endsAt": 1799431234000,
+   "genre": "Action",
+   "hue": 259,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4598920/header.jpg"
   },
   {
    "id": 4810470,
@@ -4662,6 +4662,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5448380/header.jpg"
   },
   {
+   "id": 5789620,
+   "title": "Micro Bench",
+   "usd": 12.74,
+   "usdNormal": 14.99,
+   "off": 15,
+   "endsAt": 1799431257000,
+   "genre": "Action",
+   "hue": 28,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5789620/header.jpg"
+  },
+  {
    "id": 4415430,
    "title": "Achievement Atelier",
    "usd": 0.89,
@@ -4671,6 +4682,28 @@
    "genre": "Action",
    "hue": 219,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4415430/header.jpg"
+  },
+  {
+   "id": 4939110,
+   "title": "Chaos Cinema",
+   "usd": 10.79,
+   "usdNormal": 11.99,
+   "off": 10,
+   "endsAt": 1798826441000,
+   "genre": "Action",
+   "hue": 249,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4939110/header.jpg"
+  },
+  {
+   "id": 5178860,
+   "title": "Super Monster Tag",
+   "usd": 8.09,
+   "usdNormal": 8.99,
+   "off": 10,
+   "endsAt": 1798826402000,
+   "genre": "Action",
+   "hue": 359,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5178860/header.jpg"
   },
   {
    "id": 5188910,
@@ -4704,28 +4737,6 @@
    "genre": "Action",
    "hue": 274,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5625470/header.jpg"
-  },
-  {
-   "id": 5638120,
-   "title": "Shape",
-   "usd": 2.69,
-   "usdNormal": 2.99,
-   "off": 10,
-   "endsAt": 1798826444000,
-   "genre": "Action",
-   "hue": 17,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5638120/header.jpg"
-  },
-  {
-   "id": 5651240,
-   "title": "Slacking Off: Idle Cultivation",
-   "usd": 1.8,
-   "usdNormal": 2,
-   "off": 10,
-   "endsAt": 1799431237000,
-   "genre": "Action",
-   "hue": 193,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5651240/header.jpg"
   },
   {
    "id": 5785770,
@@ -4779,6 +4790,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
+   "id": 4356870,
+   "title": "ENTER NETAI",
+   "usd": 0.99,
+   "usdNormal": 0.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 293,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4356870/header.jpg"
+  },
+  {
    "id": 4427770,
    "title": "The Falling Skies",
    "usd": 4.99,
@@ -4787,16 +4808,6 @@
    "genre": "Action",
    "hue": 191,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4427770/header.jpg"
-  },
-  {
-   "id": 5068300,
-   "title": "Quarter Mile",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 273,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5068300/header.jpg"
   },
   {
    "id": 5129020,
@@ -4819,14 +4830,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5429600/header.jpg"
   },
   {
-   "id": 5593770,
-   "title": "NekoPonPon",
-   "usd": 7.99,
-   "usdNormal": 7.99,
+   "id": 5525850,
+   "title": "Lunar Legend",
+   "usd": 4.99,
+   "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 275,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5593770/header.jpg"
+   "hue": 143,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5525850/header.jpg"
   },
   {
    "id": 5601650,
