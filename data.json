@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:51:53.515Z",
+ "updated": "2026-12-26T21:41:28.716Z",
  "rate": 333.24,
  "games": [
   {
@@ -636,38 +636,6 @@
    "desc": "With over 6 million units sold and unprecedented critical acclaim from fans and press around the world, Sid Meier's Civilization is recognized as one of the greatest PC game franchises of all-time. Now, Sid Meier and...",
    "rel": "2006-10-25",
    "url": "https://www.cheapshark.com/redirect?dealID=khSrhkgpaxgOWWEYV9MdKid%2FcDzIGa0zHzvh5j73lLo%3D"
-  },
-  {
-   "id": 259611,
-   "title": "The Gap",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 1330,
-   "normal": 6660,
-   "hue": 103,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 1330,
-     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 1660,
-     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
-    },
-    {
-     "store": "Epic Games Store",
-     "price": 6660,
-     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
-    }
-   ],
-   "lowest": 350,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
-   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
-   "rel": "2023-10-19",
-   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 170049,
@@ -1745,9 +1713,56 @@
    "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
    "rel": "2007-06-05",
    "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
+  },
+  {
+   "id": 247663,
+   "title": "Marvels Midnight Suns",
+   "genre": "Action",
+   "plat": "GameBillet",
+   "sale": 1690,
+   "normal": 19990,
+   "hue": 91,
+   "rating": 4.15,
+   "offers": [
+    {
+     "store": "GameBillet",
+     "price": 1690,
+     "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 1700,
+     "url": "https://www.cheapshark.com/redirect?dealID=xOo1qExffdlm9T0Fc7t2N9H7c1QHd9V1s1bTBeur8ws%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 1740,
+     "url": "https://www.cheapshark.com/redirect?dealID=9unHxDjIZfGumDQhZkb8j02LGSvH6Lao2ICicJN7ASI%3D"
+    }
+   ],
+   "lowest": 1680,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/368260/header.jpg",
+   "desc": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
+   "rel": "2022-12-01",
+   "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
   }
  ],
  "news": [
+  {
+   "id": 200236456,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T19:44:26.000Z",
+   "g": {
+    "id": 300501742,
+    "genre": "Racing",
+    "hue": 262
+   }
+  },
   {
    "id": 200482173,
    "cat": "NEWS",
@@ -1956,21 +1971,6 @@
     "id": 300614497,
     "genre": "Action",
     "hue": 337
-   }
-  },
-  {
-   "id": 200179425,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "What are we all playing this weekend?",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-26T08:00:00.000Z",
-   "g": {
-    "id": 300290239,
-    "genre": "Action",
-    "hue": 79
    }
   }
  ],
@@ -2204,6 +2204,16 @@
    "genre": "Racing",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/621830/header.jpg"
+  },
+  {
+   "id": 773740,
+   "title": "Overpass",
+   "usd": 0.99,
+   "usdNormal": 19.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 245,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/773740/header.jpg"
   },
   {
    "id": 1233570,
@@ -4366,16 +4376,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3079410/header.jpg"
   },
   {
-   "id": 3120290,
-   "title": "3D PUZZLE - Courtyard",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 127,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120290/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4420,17 +4420,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5342180/header.jpg"
   },
   {
-   "id": 5582350,
-   "title": "ALDERIC",
-   "usd": 3.59,
-   "usdNormal": 5.99,
-   "off": 40,
-   "endsAt": 1799431209000,
-   "genre": "Action",
-   "hue": 352,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5582350/header.jpg"
-  },
-  {
    "id": 5697060,
    "title": "Life of Dotheg",
    "usd": 5.99,
@@ -4464,15 +4453,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 4074240,
-   "title": "Combo Smith",
-   "usd": 5.59,
-   "usdNormal": 7.99,
+   "id": 4435490,
+   "title": "Call of Duty®: Modern Warfare® 4",
+   "usd": 48.99,
+   "usdNormal": 69.99,
    "off": 30,
-   "endsAt": 1798826458000,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 297,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4074240/header.jpg"
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
    "id": 5690530,
@@ -4486,28 +4475,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5690530/header.jpg"
   },
   {
-   "id": 5793640,
-   "title": "Trust Me, I'm a Builder",
-   "usd": 4.89,
-   "usdNormal": 6.99,
-   "off": 30,
-   "endsAt": 1799517647000,
-   "genre": "Simulation",
-   "hue": 95,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5793640/header.jpg"
-  },
-  {
-   "id": 2288340,
-   "title": "ACE COMBAT 8: WINGS OF THEVE",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
-  },
-  {
    "id": 3156770,
    "title": "Witchfire",
    "usd": 27.99,
@@ -4517,17 +4484,6 @@
    "genre": "Action",
    "hue": 165,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
-  },
-  {
-   "id": 5589210,
-   "title": "Nonogram Kingdom",
-   "usd": 2.24,
-   "usdNormal": 2.99,
-   "off": 25,
-   "endsAt": 1799517622000,
-   "genre": "Action",
-   "hue": 340,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5589210/header.jpg"
   },
   {
    "id": 2406770,
@@ -4541,26 +4497,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 3686020,
-   "title": "Cozy Trails",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1798826434000,
+   "id": 5589210,
+   "title": "Nonogram Kingdom",
+   "usd": 2.24,
+   "usdNormal": 2.99,
+   "off": 25,
+   "endsAt": 1799517622000,
    "genre": "Action",
-   "hue": 210,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3686020/header.jpg"
-  },
-  {
-   "id": 5043970,
-   "title": "Splitbeat",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1798826412000,
-   "genre": "Action",
-   "hue": 304,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5043970/header.jpg"
+   "hue": 340,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5589210/header.jpg"
   },
   {
    "id": 5309380,
@@ -4585,17 +4530,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5425390/header.jpg"
   },
   {
-   "id": 5428300,
-   "title": "MOI",
-   "usd": 2.39,
-   "usdNormal": 2.99,
-   "off": 20,
-   "endsAt": 1798826438000,
-   "genre": "Action",
-   "hue": 199,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5428300/header.jpg"
-  },
-  {
    "id": 5772680,
    "title": "Diecast Collector: Tidy Up",
    "usd": 4.79,
@@ -4607,17 +4541,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5772680/header.jpg"
   },
   {
-   "id": 5772870,
-   "title": "Pocket Lives",
-   "usd": 10.39,
-   "usdNormal": 12.99,
-   "off": 20,
-   "endsAt": 1798912826000,
-   "genre": "Action",
-   "hue": 37,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5772870/header.jpg"
-  },
-  {
    "id": 5789790,
    "title": "The Rite of Quellath",
    "usd": 8.79,
@@ -4627,6 +4550,28 @@
    "genre": "Action",
    "hue": 212,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5789790/header.jpg"
+  },
+  {
+   "id": 5807630,
+   "title": "Vector Siege",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1799517607000,
+   "genre": "Action",
+   "hue": 56,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5807630/header.jpg"
+  },
+  {
+   "id": 284160,
+   "title": "BeamNG.drive",
+   "usd": 19.99,
+   "usdNormal": 24.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 92,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/284160/header.jpg"
   },
   {
    "id": 1203620,
@@ -4662,6 +4607,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5070490/header.jpg"
   },
   {
+   "id": 5030960,
+   "title": "PAWN SHIFT",
+   "usd": 3.39,
+   "usdNormal": 3.99,
+   "off": 15,
+   "endsAt": 1798912817000,
+   "genre": "Action",
+   "hue": 162,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5030960/header.jpg"
+  },
+  {
    "id": 5343140,
    "title": "A.M.B.E.R. PROTOCOL",
    "usd": 3.39,
@@ -4673,6 +4629,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5343140/header.jpg"
   },
   {
+   "id": 5783200,
+   "title": "Boom and Bust: A Minister's Dilemma",
+   "usd": 16.99,
+   "usdNormal": 19.99,
+   "off": 15,
+   "endsAt": 1798912829000,
+   "genre": "Action",
+   "hue": 323,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5783200/header.jpg"
+  },
+  {
    "id": 5792360,
    "title": "Don't Lowball My Art",
    "usd": 5.94,
@@ -4682,6 +4649,28 @@
    "genre": "Action",
    "hue": 60,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5792360/header.jpg"
+  },
+  {
+   "id": 5823570,
+   "title": "Survival Tidy Up",
+   "usd": 4.14,
+   "usdNormal": 4.88,
+   "off": 15,
+   "endsAt": 1798912857000,
+   "genre": "Action",
+   "hue": 15,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5823570/header.jpg"
+  },
+  {
+   "id": 4635690,
+   "title": "Sky, Grass, My Little Fish",
+   "usd": 3.59,
+   "usdNormal": 3.99,
+   "off": 10,
+   "endsAt": 1798912807000,
+   "genre": "Action",
+   "hue": 147,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4635690/header.jpg"
   },
   {
    "id": 5066730,
@@ -4704,17 +4693,6 @@
    "genre": "Action",
    "hue": 64,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673770/header.jpg"
-  },
-  {
-   "id": 5737190,
-   "title": "MOTHERSHIP Defence",
-   "usd": 5.39,
-   "usdNormal": 5.99,
-   "off": 10,
-   "endsAt": 1799517624000,
-   "genre": "Action",
-   "hue": 63,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5737190/header.jpg"
   },
   {
    "id": 810340,
@@ -4787,14 +4765,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4740410/header.jpg"
   },
   {
-   "id": 5783210,
-   "title": "Cursor Premier",
-   "usd": 8.99,
-   "usdNormal": 8.99,
+   "id": 4849700,
+   "title": "Game Studio Clicker",
+   "usd": 4.99,
+   "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 138,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5783210/header.jpg"
+   "hue": 249,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4849700/header.jpg"
+  },
+  {
+   "id": 4984210,
+   "title": "ASCII Dungeon Crawl: Doorfall",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "RPG",
+   "hue": 353,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4984210/header.jpg"
   }
  ]
 }
