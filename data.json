@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-26T12:57:43.753Z",
+ "updated": "2026-12-26T15:41:57.896Z",
  "rate": 333.24,
  "games": [
+  {
+   "id": 100683348,
+   "title": "Mystery Game 12 - Holiday Sale 2026",
+   "genre": "Adventure",
+   "plat": "Epic",
+   "sale": 0,
+   "normal": 0,
+   "hue": 166,
+   "rating": 0,
+   "upcoming": true,
+   "endsAt": 1798473600000,
+   "startsAt": 1798387200000,
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "desc": "Mystery Game 12 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/p/[]"
+  },
   {
    "id": 100039042,
    "title": "DEATHLOOP",
@@ -19,19 +35,19 @@
   },
   {
    "id": 100622547,
-   "title": "Mystery Game 11 - Holiday Sale 2026",
+   "title": "UNBEATABLE",
    "genre": "Adventure",
    "plat": "Epic",
    "sale": 0,
    "normal": 0,
-   "hue": 213,
+   "hue": 41,
    "rating": 0,
    "upcoming": true,
    "endsAt": 1798387200000,
    "startsAt": 1798300800000,
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-   "desc": "Mystery Game 11 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/p/[]"
+   "img": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+   "desc": "UNBEATABLE",
+   "url": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49"
   },
   {
    "id": 227942,
@@ -636,38 +652,6 @@
    "desc": "With over 6 million units sold and unprecedented critical acclaim from fans and press around the world, Sid Meier's Civilization is recognized as one of the greatest PC game franchises of all-time. Now, Sid Meier and...",
    "rel": "2006-10-25",
    "url": "https://www.cheapshark.com/redirect?dealID=khSrhkgpaxgOWWEYV9MdKid%2FcDzIGa0zHzvh5j73lLo%3D"
-  },
-  {
-   "id": 259611,
-   "title": "The Gap",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 1330,
-   "normal": 6660,
-   "hue": 103,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 1330,
-     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 1660,
-     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
-    },
-    {
-     "store": "Epic Games Store",
-     "price": 6660,
-     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
-    }
-   ],
-   "lowest": 350,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
-   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
-   "rel": "2023-10-19",
-   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 170049,
@@ -1745,9 +1729,86 @@
    "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
    "rel": "2007-06-05",
    "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
+  },
+  {
+   "id": 247663,
+   "title": "Marvels Midnight Suns",
+   "genre": "Action",
+   "plat": "GameBillet",
+   "sale": 1690,
+   "normal": 19990,
+   "hue": 91,
+   "rating": 4.15,
+   "offers": [
+    {
+     "store": "GameBillet",
+     "price": 1690,
+     "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 1700,
+     "url": "https://www.cheapshark.com/redirect?dealID=xOo1qExffdlm9T0Fc7t2N9H7c1QHd9V1s1bTBeur8ws%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 1740,
+     "url": "https://www.cheapshark.com/redirect?dealID=9unHxDjIZfGumDQhZkb8j02LGSvH6Lao2ICicJN7ASI%3D"
+    }
+   ],
+   "lowest": 1680,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/368260/header.jpg",
+   "desc": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
+   "rel": "2022-12-01",
+   "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
   }
  ],
  "news": [
+  {
+   "id": 200849163,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Remember when copy protection was fun?",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T15:00:00.000Z",
+   "g": {
+    "id": 300634630,
+    "genre": "Action",
+    "hue": 310
+   }
+  },
+  {
+   "id": 200284639,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T14:00:00.000Z",
+   "g": {
+    "id": 300022961,
+    "genre": "Action",
+    "hue": 281
+   }
+  },
+  {
+   "id": 200765402,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T14:00:00.000Z",
+   "g": {
+    "id": 300772414,
+    "genre": "Action",
+    "hue": 214
+   }
+  },
   {
    "id": 200830130,
    "cat": "GUIDE",
@@ -1767,15 +1828,15 @@
    "id": 200178755,
    "cat": "NEWS",
    "col": "var(--lime)",
-   "title": "The RPS 100: Reader Edition (2025) - your favourite games of all time",
+   "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
    "sum": "",
    "nolink": true,
    "src": "Rock Paper Shotgun",
    "date": "2026-12-26T12:00:00.000Z",
    "g": {
-    "id": 300362755,
+    "id": 300728516,
     "genre": "Action",
-    "hue": 235
+    "hue": 236
    }
   },
   {
@@ -1926,51 +1987,6 @@
     "id": 300605362,
     "genre": "Action",
     "hue": 202
-   }
-  },
-  {
-   "id": 200367621,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T16:00:00.000Z",
-   "g": {
-    "id": 300185158,
-    "genre": "Action",
-    "hue": 118
-   }
-  },
-  {
-   "id": 200392111,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T15:00:00.000Z",
-   "g": {
-    "id": 300036556,
-    "genre": "Action",
-    "hue": 196
-   }
-  },
-  {
-   "id": 200028275,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-25T14:00:00.000Z",
-   "g": {
-    "id": 300891361,
-    "genre": "Action",
-    "hue": 1
    }
   }
  ],
@@ -2174,16 +2190,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4376,6 +4382,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3079410/header.jpg"
   },
   {
+   "id": 3120290,
+   "title": "3D PUZZLE - Courtyard",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 127,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120290/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4530,15 +4546,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 4849600,
-   "title": "The Rise Of The Slime King",
-   "usd": 1.49,
-   "usdNormal": 1.99,
+   "id": 2483190,
+   "title": "Forza Horizon 6",
+   "usd": 52.49,
+   "usdNormal": 69.99,
    "off": 25,
-   "endsAt": 1799431250000,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 87,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4849600/header.jpg"
+   "hue": 65,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2483190/header.jpg"
   },
   {
    "id": 3686020,
@@ -4585,26 +4601,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5519820/header.jpg"
   },
   {
-   "id": 5625270,
-   "title": "Hentai Clicker: Holly is streaming",
-   "usd": 2.39,
-   "usdNormal": 2.99,
+   "id": 5772680,
+   "title": "Diecast Collector: Tidy Up",
+   "usd": 4.79,
+   "usdNormal": 5.99,
    "off": 20,
-   "endsAt": 1798826416000,
+   "endsAt": 1799517645000,
    "genre": "Action",
-   "hue": 288,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5625270/header.jpg"
+   "hue": 143,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5772680/header.jpg"
   },
   {
-   "id": 5673730,
-   "title": "Hentai Age Forest",
-   "usd": 0.79,
-   "usdNormal": 0.99,
+   "id": 5772870,
+   "title": "Pocket Lives",
+   "usd": 10.39,
+   "usdNormal": 12.99,
    "off": 20,
-   "endsAt": 1799431250000,
+   "endsAt": 1798912826000,
    "genre": "Action",
-   "hue": 115,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673730/header.jpg"
+   "hue": 37,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5772870/header.jpg"
+  },
+  {
+   "id": 5789790,
+   "title": "The Rite of Quellath",
+   "usd": 8.79,
+   "usdNormal": 10.99,
+   "off": 20,
+   "endsAt": 1799085657000,
+   "genre": "Action",
+   "hue": 212,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5789790/header.jpg"
   },
   {
    "id": 1799840,
@@ -4629,17 +4656,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
   },
   {
-   "id": 3751260,
-   "title": "The Blood of Dawnwalker",
-   "usd": 55.99,
-   "usdNormal": 69.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 118,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751260/header.jpg"
-  },
-  {
    "id": 4598920,
    "title": "The Pyroxene Ages",
    "usd": 5.94,
@@ -4649,17 +4665,6 @@
    "genre": "Action",
    "hue": 259,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4598920/header.jpg"
-  },
-  {
-   "id": 4810470,
-   "title": "Once Apond a Time",
-   "usd": 3.39,
-   "usdNormal": 3.99,
-   "off": 15,
-   "endsAt": 1798826404000,
-   "genre": "Action",
-   "hue": 133,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4810470/header.jpg"
   },
   {
    "id": 5443930,
@@ -4673,26 +4678,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5443930/header.jpg"
   },
   {
-   "id": 5178860,
-   "title": "Super Monster Tag",
-   "usd": 8.09,
-   "usdNormal": 8.99,
-   "off": 10,
-   "endsAt": 1798826402000,
-   "genre": "Action",
-   "hue": 359,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5178860/header.jpg"
-  },
-  {
-   "id": 5188910,
-   "title": "Mokkoji",
+   "id": 5066730,
+   "title": "Look Again",
    "usd": 4.49,
    "usdNormal": 4.99,
    "off": 10,
-   "endsAt": 1798826405000,
+   "endsAt": 1798912814000,
    "genre": "Action",
-   "hue": 228,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5188910/header.jpg"
+   "hue": 159,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5066730/header.jpg"
   },
   {
    "id": 5673770,
@@ -4727,14 +4721,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
-   "id": 2272360,
-   "title": "Warhammer 40,000: Dawn of War IV",
-   "usd": 59.99,
-   "usdNormal": 59.99,
+   "id": 4165890,
+   "title": "Steam Frame",
+   "usd": 1059,
+   "usdNormal": 1059,
    "off": 0,
    "genre": "Action",
-   "hue": 330,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2272360/header.jpg"
+   "hue": 333,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
   },
   {
    "id": 4165910,
@@ -4747,14 +4741,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 4356870,
-   "title": "ENTER NETAI",
-   "usd": 0.99,
-   "usdNormal": 0.99,
+   "id": 4337870,
+   "title": "FOED - Fantasy Of Everlasting Dream",
+   "usd": 9.99,
+   "usdNormal": 9.99,
    "off": 0,
    "genre": "Action",
-   "hue": 293,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4356870/header.jpg"
+   "hue": 189,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4337870/header.jpg"
+  },
+  {
+   "id": 4740410,
+   "title": "A Game About Clicking A Rock",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 240,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4740410/header.jpg"
   },
   {
    "id": 4908860,
@@ -4775,16 +4779,6 @@
    "genre": "Action",
    "hue": 240,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5234260/header.jpg"
-  },
-  {
-   "id": 5525850,
-   "title": "Lunar Legend",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 143,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5525850/header.jpg"
   },
   {
    "id": 5672160,
