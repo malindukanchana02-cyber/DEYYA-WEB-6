@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:52:30.922Z",
+ "updated": "2026-12-27T21:41:27.004Z",
  "rate": 333.24,
  "games": [
   {
@@ -2174,6 +2174,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4366,16 +4376,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3079410/header.jpg"
   },
   {
-   "id": 3120290,
-   "title": "3D PUZZLE - Courtyard",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 127,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120290/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4420,26 +4420,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 3127090,
-   "title": "SphereFront",
-   "usd": 3.59,
-   "usdNormal": 5.99,
+   "id": 5770260,
+   "title": "Arcade Collection: Snake, Brick Breaker, Falling Blocks, Tank Maze, Pinball, Maze Lights",
+   "usd": 4.19,
+   "usdNormal": 6.99,
    "off": 40,
-   "endsAt": 1799517633000,
+   "endsAt": 1799604021000,
    "genre": "Action",
-   "hue": 36,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3127090/header.jpg"
-  },
-  {
-   "id": 5573650,
-   "title": "ProtoForge",
-   "usd": 1.19,
-   "usdNormal": 1.99,
-   "off": 40,
-   "endsAt": 1799517608000,
-   "genre": "Action",
-   "hue": 311,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5573650/header.jpg"
+   "hue": 307,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5770260/header.jpg"
   },
   {
    "id": 5797490,
@@ -4451,17 +4440,6 @@
    "genre": "Action",
    "hue": 279,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5797490/header.jpg"
-  },
-  {
-   "id": 5811120,
-   "title": "NEONOVA Puzzle: Yellow",
-   "usd": 1.79,
-   "usdNormal": 2.99,
-   "off": 40,
-   "endsAt": 1799604052000,
-   "genre": "Action",
-   "hue": 172,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5811120/header.jpg"
   },
   {
    "id": 1086940,
@@ -4497,15 +4475,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
-   "id": 2075800,
-   "title": "STAR WARS Zero Company™",
-   "usd": 34.99,
-   "usdNormal": 49.99,
+   "id": 2288340,
+   "title": "ACE COMBAT 8: WINGS OF THEVE",
+   "usd": 48.99,
+   "usdNormal": 69.99,
    "off": 30,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 286,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2075800/header.jpg"
+   "hue": 318,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
    "id": 2406770,
@@ -4541,17 +4519,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5611750/header.jpg"
   },
   {
-   "id": 5647400,
-   "title": "Glitch: Living Patch",
-   "usd": 5.99,
-   "usdNormal": 7.99,
-   "off": 25,
-   "endsAt": 1799258446000,
-   "genre": "Action",
-   "hue": 244,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5647400/header.jpg"
-  },
-  {
    "id": 5794980,
    "title": "Flowerbank: Roots to Riches",
    "usd": 7.49,
@@ -4561,6 +4528,28 @@
    "genre": "Action",
    "hue": 51,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794980/header.jpg"
+  },
+  {
+   "id": 5797990,
+   "title": "展界奇旅 - Unfold The Cubic Realms",
+   "usd": 3.89,
+   "usdNormal": 5.12,
+   "off": 24,
+   "endsAt": 1798999234000,
+   "genre": "Action",
+   "hue": 289,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5797990/header.jpg"
+  },
+  {
+   "id": 5354980,
+   "title": "Goodnight Hotline",
+   "usd": 2.33,
+   "usdNormal": 2.99,
+   "off": 22,
+   "endsAt": 1799604016000,
+   "genre": "Action",
+   "hue": 284,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5354980/header.jpg"
   },
   {
    "id": 4914290,
@@ -4596,6 +4585,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5321580/header.jpg"
   },
   {
+   "id": 5539370,
+   "title": "Bankside",
+   "usd": 6.39,
+   "usdNormal": 7.99,
+   "off": 20,
+   "endsAt": 1798999241000,
+   "genre": "Action",
+   "hue": 283,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5539370/header.jpg"
+  },
+  {
    "id": 5732400,
    "title": "Dead Friendly",
    "usd": 3.19,
@@ -4605,6 +4605,17 @@
    "genre": "Action",
    "hue": 151,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5732400/header.jpg"
+  },
+  {
+   "id": 5783910,
+   "title": "Hanabing! ~Firework Weaver~",
+   "usd": 6.39,
+   "usdNormal": 7.99,
+   "off": 20,
+   "endsAt": 1799604058000,
+   "genre": "Action",
+   "hue": 248,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5783910/header.jpg"
   },
   {
    "id": 1203620,
@@ -4651,15 +4662,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4812600/header.jpg"
   },
   {
-   "id": 5109620,
-   "title": "Esports Dynasty Manager",
-   "usd": 12.74,
-   "usdNormal": 14.99,
+   "id": 5049610,
+   "title": "The Varitav",
+   "usd": 4.24,
+   "usdNormal": 4.99,
    "off": 15,
-   "endsAt": 1799517648000,
+   "endsAt": 1799604011000,
    "genre": "Action",
-   "hue": 137,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5109620/header.jpg"
+   "hue": 200,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5049610/header.jpg"
   },
   {
    "id": 3791760,
@@ -4673,15 +4684,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3791760/header.jpg"
   },
   {
-   "id": 5445570,
-   "title": "The Hardest Game Ever",
+   "id": 5654950,
+   "title": "Texas Hold'em Coach",
    "usd": 3.59,
    "usdNormal": 3.99,
    "off": 10,
-   "endsAt": 1798912858000,
+   "endsAt": 1798999208000,
    "genre": "Action",
-   "hue": 96,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5445570/header.jpg"
+   "hue": 251,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5654950/header.jpg"
   },
   {
    "id": 5660850,
@@ -4768,6 +4779,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
+   "id": 4309990,
+   "title": "Grinnel",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 29,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4309990/header.jpg"
+  },
+  {
    "id": 4825220,
    "title": "Theseus' Cycle",
    "usd": 3.99,
@@ -4776,26 +4797,6 @@
    "genre": "Action",
    "hue": 28,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4825220/header.jpg"
-  },
-  {
-   "id": 5607980,
-   "title": "Slender Baddie",
-   "usd": 5.99,
-   "usdNormal": 5.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 140,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5607980/header.jpg"
-  },
-  {
-   "id": 5614050,
-   "title": "Conveni",
-   "usd": 5.99,
-   "usdNormal": 5.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 348,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5614050/header.jpg"
   },
   {
    "id": 5615890,
