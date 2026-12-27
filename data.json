@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:42:22.966Z",
+ "updated": "2026-12-27T18:52:30.922Z",
  "rate": 333.24,
  "games": [
   {
@@ -11,27 +11,11 @@
    "normal": 0,
    "hue": 123,
    "rating": 0,
-   "upcoming": true,
+   "today": "free",
    "endsAt": 1798473600000,
-   "startsAt": 1798387200000,
    "img": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
    "desc": "Monument Valley 3",
    "url": "https://store.epicgames.com/en-US/p/monument-valley-3-e8f642"
-  },
-  {
-   "id": 100622547,
-   "title": "UNBEATABLE",
-   "genre": "Adventure",
-   "plat": "Epic",
-   "sale": 0,
-   "normal": 0,
-   "hue": 41,
-   "rating": 0,
-   "today": "free",
-   "endsAt": 1798387200000,
-   "img": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
-   "desc": "UNBEATABLE",
-   "url": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49"
   },
   {
    "id": 100404594,
@@ -544,6 +528,38 @@
    "desc": "Uncertain of his sister's fate, a boy enters LIMBO",
    "rel": "2011-08-02",
    "url": "https://www.cheapshark.com/redirect?dealID=X9XEB%2Fw3H%2BmI80UYR458fzGB9zWEHde%2Bz2e8vPvNWl4%3D"
+  },
+  {
+   "id": 259611,
+   "title": "The Gap",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 1330,
+   "normal": 6660,
+   "hue": 103,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 1660,
+     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 6660,
+     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
+    }
+   ],
+   "lowest": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
+   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
+   "rel": "2023-10-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 334,
@@ -1729,41 +1745,129 @@
    "desc": "Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting...",
    "rel": "2016-02-25",
    "url": "https://www.cheapshark.com/redirect?dealID=%2BvURJX%2FPIgxP3pVDtO5AtytvWi9HKRVwZqUrjlL00IQ%3D"
-  },
-  {
-   "id": 456,
-   "title": "Tomb Raider: Anniversary",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 330,
-   "normal": 3000,
-   "hue": 219,
-   "rating": 3.9,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 330,
-     "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 330,
-     "url": "https://www.cheapshark.com/redirect?dealID=3zucYvHbJS202YS97ITT1PU%2BA%2Fl2RdF52OChuSszomU%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 3000,
-     "url": "https://www.cheapshark.com/redirect?dealID=x1tWXn4JqhymGpDor5yB1eZIgyS2ZACkeRcD5unj4Zk%3D"
-    }
-   ],
-   "lowest": 270,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/8000/header.jpg",
-   "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
-   "rel": "2007-06-05",
-   "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
   }
  ],
  "news": [
+  {
+   "id": 200387062,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-27T18:03:36.000Z",
+   "g": {
+    "id": 300881020,
+    "genre": "Action",
+    "hue": 100
+   }
+  },
+  {
+   "id": 200239372,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-27T18:01:35.000Z",
+   "g": {
+    "id": 300177389,
+    "genre": "Action",
+    "hue": 269
+   }
+  },
+  {
+   "id": 200078223,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-27T18:00:00.000Z",
+   "g": {
+    "id": 300536408,
+    "genre": "Action",
+    "hue": 8
+   }
+  },
+  {
+   "id": 200366934,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Julian's most anticipated PC games for 2027",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-27T17:00:00.000Z",
+   "g": {
+    "id": 300764770,
+    "genre": "Action",
+    "hue": 130
+   }
+  },
+  {
+   "id": 200670716,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-27T17:00:00.000Z",
+   "g": {
+    "id": 300065009,
+    "genre": "Action",
+    "hue": 209
+   }
+  },
+  {
+   "id": 200662511,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The RPS Selection Box: Mark's bonus games of the year 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-27T16:00:00.000Z",
+   "g": {
+    "id": 300188401,
+    "genre": "Action",
+    "hue": 121
+   }
+  },
+  {
+   "id": 200886139,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Games are better when they don't worry whether you'll see everything",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-27T16:00:00.000Z",
+   "g": {
+    "id": 300253159,
+    "genre": "Action",
+    "hue": 79
+   }
+  },
+  {
+   "id": 200104561,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-27T16:00:00.000Z",
+   "g": {
+    "id": 300114871,
+    "genre": "Action",
+    "hue": 31
+   }
+  },
   {
    "id": 200130057,
    "cat": "NEWS",
@@ -1858,135 +1962,15 @@
    "id": 200482173,
    "cat": "NEWS",
    "col": "var(--lime)",
-   "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+   "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases",
    "sum": "",
    "nolink": true,
    "src": "PC Gamer",
    "date": "2026-12-26T18:29:55.000Z",
    "g": {
-    "id": 300421109,
+    "id": 300180515,
     "genre": "Action",
-    "hue": 269
-   }
-  },
-  {
-   "id": 200775054,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T18:00:00.000Z",
-   "g": {
-    "id": 300282915,
-    "genre": "Action",
-    "hue": 315
-   }
-  },
-  {
-   "id": 200340108,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T18:00:00.000Z",
-   "g": {
-    "id": 300186752,
-    "genre": "Action",
-    "hue": 272
-   }
-  },
-  {
-   "id": 200870704,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T17:00:00.000Z",
-   "g": {
-    "id": 300188864,
-    "genre": "Shooter",
-    "hue": 224
-   }
-  },
-  {
-   "id": 200694083,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-26T16:00:00.000Z",
-   "g": {
-    "id": 300248328,
-    "genre": "Action",
-    "hue": 288
-   }
-  },
-  {
-   "id": 200351546,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T16:00:00.000Z",
-   "g": {
-    "id": 300727395,
-    "genre": "Action",
-    "hue": 195
-   }
-  },
-  {
-   "id": 200635368,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T16:00:00.000Z",
-   "g": {
-    "id": 300583181,
-    "genre": "Action",
-    "hue": 341
-   }
-  },
-  {
-   "id": 200849163,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Remember when copy protection was fun?",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T15:00:00.000Z",
-   "g": {
-    "id": 300634630,
-    "genre": "Action",
-    "hue": 310
-   }
-  },
-  {
-   "id": 200284639,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T14:00:00.000Z",
-   "g": {
-    "id": 300022961,
-    "genre": "Action",
-    "hue": 281
+    "hue": 155
    }
   }
  ],
@@ -4447,17 +4431,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3127090/header.jpg"
   },
   {
-   "id": 5205550,
-   "title": "SEDUCTION GYM",
-   "usd": 7.19,
-   "usdNormal": 11.99,
-   "off": 40,
-   "endsAt": 1799517624000,
-   "genre": "Action",
-   "hue": 271,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5205550/header.jpg"
-  },
-  {
    "id": 5573650,
    "title": "ProtoForge",
    "usd": 1.19,
@@ -4469,15 +4442,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5573650/header.jpg"
   },
   {
-   "id": 5606800,
-   "title": "Improper Ideology, Proper Affair",
-   "usd": 2.39,
-   "usdNormal": 3.99,
+   "id": 5797490,
+   "title": "CATSKTOP",
+   "usd": 1.19,
+   "usdNormal": 1.99,
    "off": 40,
-   "endsAt": 1799517627000,
+   "endsAt": 1799604009000,
    "genre": "Action",
-   "hue": 111,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5606800/header.jpg"
+   "hue": 279,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5797490/header.jpg"
   },
   {
    "id": 5811120,
@@ -4546,6 +4519,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
+   "id": 3673110,
+   "title": "FUNROOMS",
+   "usd": 1.49,
+   "usdNormal": 1.99,
+   "off": 25,
+   "endsAt": 1799604035000,
+   "genre": "Action",
+   "hue": 137,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3673110/header.jpg"
+  },
+  {
+   "id": 5611750,
+   "title": "Royal Pawn Chess",
+   "usd": 3.74,
+   "usdNormal": 4.99,
+   "off": 25,
+   "endsAt": 1799604053000,
+   "genre": "Action",
+   "hue": 49,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5611750/header.jpg"
+  },
+  {
    "id": 5647400,
    "title": "Glitch: Living Patch",
    "usd": 5.99,
@@ -4557,37 +4552,59 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5647400/header.jpg"
   },
   {
-   "id": 5425390,
-   "title": "Nebula",
-   "usd": 15.2,
-   "usdNormal": 19,
-   "off": 20,
-   "endsAt": 1799517633000,
+   "id": 5794980,
+   "title": "Flowerbank: Roots to Riches",
+   "usd": 7.49,
+   "usdNormal": 9.99,
+   "off": 25,
+   "endsAt": 1799604036000,
    "genre": "Action",
-   "hue": 119,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5425390/header.jpg"
+   "hue": 51,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794980/header.jpg"
   },
   {
-   "id": 5615040,
-   "title": "핵심간호술기 시뮬레이터 (CNSS)",
-   "usd": 8,
-   "usdNormal": 10,
-   "off": 20,
-   "endsAt": 1798912823000,
-   "genre": "Action",
-   "hue": 359,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5615040/header.jpg"
-  },
-  {
-   "id": 5807630,
-   "title": "Vector Siege",
+   "id": 4914290,
+   "title": "Exclusive Training of Female Officer",
    "usd": 7.99,
    "usdNormal": 9.99,
    "off": 20,
-   "endsAt": 1799517607000,
+   "endsAt": 1799604011000,
    "genre": "Action",
-   "hue": 56,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5807630/header.jpg"
+   "hue": 159,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4914290/header.jpg"
+  },
+  {
+   "id": 4924050,
+   "title": "My Highly Educated Sub: Female Dean",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1799604049000,
+   "genre": "Action",
+   "hue": 216,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4924050/header.jpg"
+  },
+  {
+   "id": 5321580,
+   "title": "Trolley Problem Is Not Problem",
+   "usd": 6.39,
+   "usdNormal": 7.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 144,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5321580/header.jpg"
+  },
+  {
+   "id": 5732400,
+   "title": "Dead Friendly",
+   "usd": 3.19,
+   "usdNormal": 3.99,
+   "off": 20,
+   "endsAt": 1798999256000,
+   "genre": "Action",
+   "hue": 151,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5732400/header.jpg"
   },
   {
    "id": 1203620,
@@ -4623,15 +4640,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
   },
   {
-   "id": 5030960,
-   "title": "PAWN SHIFT",
-   "usd": 3.39,
-   "usdNormal": 3.99,
+   "id": 4812600,
+   "title": "Pawns into the Dark",
+   "usd": 5.94,
+   "usdNormal": 6.99,
    "off": 15,
-   "endsAt": 1798912817000,
+   "endsAt": 1798999208000,
    "genre": "Action",
-   "hue": 162,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5030960/header.jpg"
+   "hue": 304,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4812600/header.jpg"
   },
   {
    "id": 5109620,
@@ -4645,28 +4662,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5109620/header.jpg"
   },
   {
-   "id": 5446640,
-   "title": "STATIC",
-   "usd": 4.24,
-   "usdNormal": 4.99,
-   "off": 15,
-   "endsAt": 1798912852000,
-   "genre": "Action",
-   "hue": 246,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5446640/header.jpg"
-  },
-  {
-   "id": 5783200,
-   "title": "Boom and Bust: A Minister's Dilemma",
-   "usd": 16.99,
-   "usdNormal": 19.99,
-   "off": 15,
-   "endsAt": 1798912829000,
-   "genre": "Action",
-   "hue": 323,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5783200/header.jpg"
-  },
-  {
    "id": 3791760,
    "title": "Your Fox Wife",
    "usd": 0.89,
@@ -4676,17 +4671,6 @@
    "genre": "Action",
    "hue": 199,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3791760/header.jpg"
-  },
-  {
-   "id": 4635690,
-   "title": "Sky, Grass, My Little Fish",
-   "usd": 3.59,
-   "usdNormal": 3.99,
-   "off": 10,
-   "endsAt": 1798912807000,
-   "genre": "Action",
-   "hue": 147,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4635690/header.jpg"
   },
   {
    "id": 5445570,
@@ -4700,6 +4684,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5445570/header.jpg"
   },
   {
+   "id": 5660850,
+   "title": "Snowfight",
+   "usd": 2.69,
+   "usdNormal": 2.99,
+   "off": 10,
+   "endsAt": 1798999251000,
+   "genre": "Action",
+   "hue": 213,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5660850/header.jpg"
+  },
+  {
    "id": 5699470,
    "title": "Animal Folk",
    "usd": 4.49,
@@ -4709,6 +4704,17 @@
    "genre": "Action",
    "hue": 100,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5699470/header.jpg"
+  },
+  {
+   "id": 5793160,
+   "title": "Frutiger Sportsplex",
+   "usd": 7.19,
+   "usdNormal": 7.99,
+   "off": 10,
+   "endsAt": 1798999234000,
+   "genre": "Action",
+   "hue": 192,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5793160/header.jpg"
   },
   {
    "id": 5795260,
@@ -4762,14 +4768,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 4984210,
-   "title": "ASCII Dungeon Crawl: Doorfall",
-   "usd": 4.99,
-   "usdNormal": 4.99,
+   "id": 4825220,
+   "title": "Theseus' Cycle",
+   "usd": 3.99,
+   "usdNormal": 3.99,
    "off": 0,
-   "genre": "RPG",
-   "hue": 353,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4984210/header.jpg"
+   "genre": "Action",
+   "hue": 28,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4825220/header.jpg"
   },
   {
    "id": 5607980,
@@ -4800,6 +4806,16 @@
    "genre": "Action",
    "hue": 168,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5615890/header.jpg"
+  },
+  {
+   "id": 5744520,
+   "title": "The Escape",
+   "usd": 2.99,
+   "usdNormal": 2.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 48,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5744520/header.jpg"
   }
  ]
 }
