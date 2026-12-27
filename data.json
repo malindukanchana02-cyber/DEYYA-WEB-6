@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:41:28.716Z",
+ "updated": "2026-12-27T01:07:51.183Z",
  "rate": 333.24,
  "games": [
   {
@@ -1011,7 +1011,7 @@
    "sale": 830,
    "normal": 8330,
    "hue": 97,
-   "rating": 4.55,
+   "rating": 4.5,
    "offers": [
     {
      "store": "Steam",
@@ -1690,7 +1690,7 @@
    "sale": 330,
    "normal": 3000,
    "hue": 219,
-   "rating": 3.95,
+   "rating": 3.9,
    "offers": [
     {
      "store": "Steam",
@@ -1779,21 +1779,6 @@
    }
   },
   {
-   "id": 200775054,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T18:00:00.000Z",
-   "g": {
-    "id": 300282915,
-    "genre": "Action",
-    "hue": 315
-   }
-  },
-  {
    "id": 200340108,
    "cat": "GUIDE",
    "col": "#ffb347",
@@ -1806,6 +1791,21 @@
     "id": 300186752,
     "genre": "Action",
     "hue": 272
+   }
+  },
+  {
+   "id": 200775054,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T18:00:00.000Z",
+   "g": {
+    "id": 300282915,
+    "genre": "Action",
+    "hue": 315
    }
   },
   {
@@ -1839,21 +1839,6 @@
    }
   },
   {
-   "id": 200351546,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T16:00:00.000Z",
-   "g": {
-    "id": 300727395,
-    "genre": "Action",
-    "hue": 195
-   }
-  },
-  {
    "id": 200635368,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1866,6 +1851,21 @@
     "id": 300583181,
     "genre": "Action",
     "hue": 341
+   }
+  },
+  {
+   "id": 200351546,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T16:00:00.000Z",
+   "g": {
+    "id": 300727395,
+    "genre": "Action",
+    "hue": 195
    }
   },
   {
@@ -1884,21 +1884,6 @@
    }
   },
   {
-   "id": 200284639,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T14:00:00.000Z",
-   "g": {
-    "id": 300022961,
-    "genre": "Action",
-    "hue": 281
-   }
-  },
-  {
    "id": 200765402,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1911,6 +1896,21 @@
     "id": 300772414,
     "genre": "Action",
     "hue": 214
+   }
+  },
+  {
+   "id": 200284639,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T14:00:00.000Z",
+   "g": {
+    "id": 300022961,
+    "genre": "Action",
+    "hue": 281
    }
   },
   {
@@ -2174,16 +2174,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4376,6 +4366,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3079410/header.jpg"
   },
   {
+   "id": 3120290,
+   "title": "3D PUZZLE - Courtyard",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 127,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120290/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4409,15 +4409,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 5342180,
-   "title": "Shovel That Snow: Nordic Cleaner",
-   "usd": 4.79,
-   "usdNormal": 7.99,
+   "id": 5205550,
+   "title": "SEDUCTION GYM",
+   "usd": 7.19,
+   "usdNormal": 11.99,
    "off": 40,
    "endsAt": 1799517624000,
    "genre": "Action",
-   "hue": 48,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5342180/header.jpg"
+   "hue": 271,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5205550/header.jpg"
+  },
+  {
+   "id": 5573650,
+   "title": "ProtoForge",
+   "usd": 1.19,
+   "usdNormal": 1.99,
+   "off": 40,
+   "endsAt": 1799517608000,
+   "genre": "Action",
+   "hue": 311,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5573650/header.jpg"
+  },
+  {
+   "id": 5634740,
+   "title": "Gnomebody At Home",
+   "usd": 5.99,
+   "usdNormal": 9.99,
+   "off": 40,
+   "endsAt": 1799517633000,
+   "genre": "Action",
+   "hue": 174,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5634740/header.jpg"
   },
   {
    "id": 5697060,
@@ -4475,17 +4497,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5690530/header.jpg"
   },
   {
-   "id": 3156770,
-   "title": "Witchfire",
-   "usd": 27.99,
-   "usdNormal": 39.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 165,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
-  },
-  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4495,17 +4506,6 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
-  },
-  {
-   "id": 5589210,
-   "title": "Nonogram Kingdom",
-   "usd": 2.24,
-   "usdNormal": 2.99,
-   "off": 25,
-   "endsAt": 1799517622000,
-   "genre": "Action",
-   "hue": 340,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5589210/header.jpg"
   },
   {
    "id": 5309380,
@@ -4530,6 +4530,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5425390/header.jpg"
   },
   {
+   "id": 5615040,
+   "title": "핵심간호술기 시뮬레이터 (CNSS)",
+   "usd": 8,
+   "usdNormal": 10,
+   "off": 20,
+   "endsAt": 1798912823000,
+   "genre": "Action",
+   "hue": 359,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5615040/header.jpg"
+  },
+  {
    "id": 5772680,
    "title": "Diecast Collector: Tidy Up",
    "usd": 4.79,
@@ -4539,28 +4550,6 @@
    "genre": "Action",
    "hue": 143,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5772680/header.jpg"
-  },
-  {
-   "id": 5789790,
-   "title": "The Rite of Quellath",
-   "usd": 8.79,
-   "usdNormal": 10.99,
-   "off": 20,
-   "endsAt": 1799085657000,
-   "genre": "Action",
-   "hue": 212,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5789790/header.jpg"
-  },
-  {
-   "id": 5807630,
-   "title": "Vector Siege",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1799517607000,
-   "genre": "Action",
-   "hue": 56,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5807630/header.jpg"
   },
   {
    "id": 284160,
@@ -4596,6 +4585,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
+   "id": 3751260,
+   "title": "The Blood of Dawnwalker",
+   "usd": 55.99,
+   "usdNormal": 69.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 118,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751260/header.jpg"
+  },
+  {
    "id": 5070490,
    "title": "PhD Simulator",
    "usd": 2.45,
@@ -4627,6 +4627,28 @@
    "genre": "Action",
    "hue": 217,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5343140/header.jpg"
+  },
+  {
+   "id": 5446640,
+   "title": "STATIC",
+   "usd": 4.24,
+   "usdNormal": 4.99,
+   "off": 15,
+   "endsAt": 1798912852000,
+   "genre": "Action",
+   "hue": 246,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5446640/header.jpg"
+  },
+  {
+   "id": 5687070,
+   "title": "Victory's Grave: Air Cav",
+   "usd": 8.49,
+   "usdNormal": 9.99,
+   "off": 15,
+   "endsAt": 1799517626000,
+   "genre": "Action",
+   "hue": 153,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5687070/header.jpg"
   },
   {
    "id": 5783200,
@@ -4684,15 +4706,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5066730/header.jpg"
   },
   {
-   "id": 5673770,
-   "title": "Bloom Match",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 5714360,
+   "title": "Prison Market",
+   "usd": 16.19,
+   "usdNormal": 17.99,
    "off": 10,
-   "endsAt": 1799517619000,
+   "endsAt": 1799517648000,
    "genre": "Action",
-   "hue": 64,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673770/header.jpg"
+   "hue": 89,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5714360/header.jpg"
   },
   {
    "id": 810340,
@@ -4715,14 +4737,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
-   "id": 2769870,
-   "title": "Pinch N Roll",
-   "usd": 6.99,
-   "usdNormal": 6.99,
+   "id": 4165890,
+   "title": "Steam Frame",
+   "usd": 1059,
+   "usdNormal": 1059,
    "off": 0,
    "genre": "Action",
-   "hue": 93,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2769870/header.jpg"
+   "hue": 333,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
   },
   {
    "id": 4165910,
@@ -4743,16 +4765,6 @@
    "genre": "Action",
    "hue": 189,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4337870/header.jpg"
-  },
-  {
-   "id": 4490930,
-   "title": "Escape from Tarkov: TarCoin Ingame Currency",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 350,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4490930/header.jpg"
   },
   {
    "id": 4740410,
