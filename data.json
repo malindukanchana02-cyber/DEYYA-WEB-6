@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:02:36.912Z",
+ "updated": "2026-12-27T09:47:41.063Z",
  "rate": 333.24,
  "games": [
   {
@@ -496,6 +496,70 @@
    "desc": "Uncertain of his sister's fate, a boy enters LIMBO",
    "rel": "2011-08-02",
    "url": "https://www.cheapshark.com/redirect?dealID=X9XEB%2Fw3H%2BmI80UYR458fzGB9zWEHde%2Bz2e8vPvNWl4%3D"
+  },
+  {
+   "id": 334,
+   "title": "Hitman 2: Silent Assassin",
+   "genre": "Action",
+   "plat": "Steam",
+   "sale": 300,
+   "normal": 3000,
+   "hue": 337,
+   "rating": 3.9,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 300,
+     "url": "https://www.cheapshark.com/redirect?dealID=9LFlfPPXEpdvcFz68YG4VUutBRsMNuc2at1lcODyQYk%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 300,
+     "url": "https://www.cheapshark.com/redirect?dealID=02BngC2eerCKDu6td3LDoognymPLwY5pWbigLzanh5I%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 3000,
+     "url": "https://www.cheapshark.com/redirect?dealID=sR5HktniFHAX4Kvkn3gR70%2BzY0hJ%2FyNiYeAvph%2FjkLg%3D"
+    }
+   ],
+   "lowest": 300,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/6850/header.jpg",
+   "desc": "Enter the realm of a retired assassin, forced back into action by treason. You may be a hired killer but you still have a sense of loyalty and justice. Visit the dark recesses of a world corrupted by crime, greed,...",
+   "rel": "2007-03-15",
+   "url": "https://www.cheapshark.com/redirect?dealID=9LFlfPPXEpdvcFz68YG4VUutBRsMNuc2at1lcODyQYk%3D"
+  },
+  {
+   "id": 207139,
+   "title": "Unity of Command II",
+   "genre": "Strategy",
+   "plat": "Steam",
+   "sale": 1000,
+   "normal": 9990,
+   "hue": 251,
+   "rating": 4,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1000,
+     "url": "https://www.cheapshark.com/redirect?dealID=fwNwzWaH9FmEtHMgvo6sAC3Rh%2BYLdvHR2LPBx21jh9U%3D"
+    },
+    {
+     "store": "GamersGate",
+     "price": 1000,
+     "url": "https://www.cheapshark.com/redirect?dealID=vrL3GEG4hfW4ygd8ciHwmz0%2F2OlDCMlR%2Fuf1ZjXjaGY%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 9990,
+     "url": "https://www.cheapshark.com/redirect?dealID=JiyofpdvaidhbrzNOH2ZNG7vrWK9yjWBO%2FDly3nnhjA%3D"
+    }
+   ],
+   "lowest": 1000,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/809230/header.jpg",
+   "desc": "Unity of Command II is the sequel to one of the most critically acclaimed strategy games of all time; a game critics called 'the perfect gateway' into computer war games.",
+   "rel": "2019-11-12",
+   "url": "https://www.cheapshark.com/redirect?dealID=fwNwzWaH9FmEtHMgvo6sAC3Rh%2BYLdvHR2LPBx21jh9U%3D"
   },
   {
    "id": 187449,
@@ -1820,21 +1884,6 @@
    }
   },
   {
-   "id": 200284639,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T14:00:00.000Z",
-   "g": {
-    "id": 300022961,
-    "genre": "Action",
-    "hue": 281
-   }
-  },
-  {
    "id": 200765402,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1847,6 +1896,21 @@
     "id": 300772414,
     "genre": "Action",
     "hue": 214
+   }
+  },
+  {
+   "id": 200284639,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-26T14:00:00.000Z",
+   "g": {
+    "id": 300022961,
+    "genre": "Action",
+    "hue": 281
    }
   },
   {
@@ -4334,6 +4398,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
+   "id": 266410,
+   "title": "iRacing",
+   "usd": 4.63,
+   "usdNormal": 11.59,
+   "off": 60,
+   "endsAt": 1799085600000,
+   "genre": "Racing",
+   "hue": 79,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
+  },
+  {
    "id": 1144200,
    "title": "Ready or Not",
    "usd": 19.99,
@@ -4411,17 +4486,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5634740/header.jpg"
   },
   {
-   "id": 3164500,
-   "title": "Schedule I",
-   "usd": 11.99,
-   "usdNormal": 19.99,
-   "off": 40,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 72,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3164500/header.jpg"
-  },
-  {
    "id": 1086940,
    "title": "Baldur's Gate 3",
    "usd": 38.99,
@@ -4444,28 +4508,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 4435490,
-   "title": "Call of Duty®: Modern Warfare® 4",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
-   "id": 2288340,
-   "title": "ACE COMBAT 8: WINGS OF THEVE",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
-  },
-  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4475,6 +4517,17 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
+  },
+  {
+   "id": 5647400,
+   "title": "Glitch: Living Patch",
+   "usd": 5.99,
+   "usdNormal": 7.99,
+   "off": 25,
+   "endsAt": 1799258446000,
+   "genre": "Action",
+   "hue": 244,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5647400/header.jpg"
   },
   {
    "id": 5309380,
@@ -4510,17 +4563,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5615040/header.jpg"
   },
   {
-   "id": 5772680,
-   "title": "Diecast Collector: Tidy Up",
-   "usd": 4.79,
-   "usdNormal": 5.99,
-   "off": 20,
-   "endsAt": 1799517645000,
-   "genre": "Action",
-   "hue": 143,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5772680/header.jpg"
-  },
-  {
    "id": 5807630,
    "title": "Vector Siege",
    "usd": 7.99,
@@ -4530,17 +4572,6 @@
    "genre": "Action",
    "hue": 56,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5807630/header.jpg"
-  },
-  {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "usd": 15.99,
-   "usdNormal": 19.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
    "id": 5030960,
@@ -4631,15 +4662,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4635690/header.jpg"
   },
   {
-   "id": 5066730,
-   "title": "Look Again",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 5445570,
+   "title": "The Hardest Game Ever",
+   "usd": 3.59,
+   "usdNormal": 3.99,
    "off": 10,
-   "endsAt": 1798912814000,
+   "endsAt": 1798912858000,
    "genre": "Action",
-   "hue": 159,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5066730/header.jpg"
+   "hue": 96,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5445570/header.jpg"
   },
   {
    "id": 5714360,
@@ -4653,6 +4684,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5714360/header.jpg"
   },
   {
+   "id": 5795260,
+   "title": "Unknit This Island!",
+   "usd": 2.69,
+   "usdNormal": 2.99,
+   "off": 10,
+   "endsAt": 1799604058000,
+   "genre": "Action",
+   "hue": 27,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5795260/header.jpg"
+  },
+  {
    "id": 810340,
    "title": "World of Islands",
    "usd": 10.99,
@@ -4663,14 +4705,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/810340/header.jpg"
   },
   {
-   "id": 1675200,
-   "title": "Steam Deck",
-   "usd": 399,
-   "usdNormal": 399,
+   "id": 1202520,
+   "title": "Fallout 1st",
+   "usd": 12.99,
+   "usdNormal": 12.99,
    "off": 0,
    "genre": "Action",
-   "hue": 281,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
+   "hue": 269,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202520/header.jpg"
   },
   {
    "id": 4165890,
@@ -4701,16 +4743,6 @@
    "genre": "Action",
    "hue": 189,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4337870/header.jpg"
-  },
-  {
-   "id": 4740410,
-   "title": "A Game About Clicking A Rock",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 240,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4740410/header.jpg"
   },
   {
    "id": 4849700,
