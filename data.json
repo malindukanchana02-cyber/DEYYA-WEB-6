@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T21:41:27.004Z",
- "rate": 333.24,
+ "updated": "2026-12-28T01:16:45.995Z",
+ "rate": 333.36,
  "games": [
   {
    "id": 100683348,
@@ -142,7 +142,7 @@
    "genre": "Simulation",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 9990,
+   "normal": 10000,
    "hue": 251,
    "rating": 4.7,
    "offers": [
@@ -309,44 +309,12 @@
    "url": "https://www.cheapshark.com/redirect?dealID=o35o2DS12hd%2BlYrHgmxPiMry13keOtIO83Cziy6I2l8%3D"
   },
   {
-   "id": 296392,
-   "title": "Far Away",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 1950,
-   "normal": 4330,
-   "hue": 231,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 1950,
-     "url": "https://www.cheapshark.com/redirect?dealID=fg%2BKsvFGwegJkbrd6o7k67FLdzFUDZpnexNKkUoLpE0%3D"
-    },
-    {
-     "store": "Fanatical",
-     "price": 2900,
-     "url": "https://www.cheapshark.com/redirect?dealID=wu0Ew3sDV5OZHzsAYFbhwh4%2FDOQUbySM2Q%2FHYmLHeoM%3D"
-    },
-    {
-     "store": "Gamesplanet",
-     "price": 3000,
-     "url": "https://www.cheapshark.com/redirect?dealID=nfJ7%2BQ9IUQE4f%2BMAB2364LgfadD%2B%2BJywj10NBJqQGvA%3D"
-    }
-   ],
-   "lowest": 1950,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1250760/header.jpg",
-   "desc": "Far Away is a visual novel full of dark humor depicting immersive storylines rather than romantic drama. You will play as Krosa, a typical girl who experiences gang conflicts, crimes, conspiracies, and family grudges in...",
-   "rel": "2021-08-17",
-   "url": "https://www.cheapshark.com/redirect?dealID=fg%2BKsvFGwegJkbrd6o7k67FLdzFUDZpnexNKkUoLpE0%3D"
-  },
-  {
    "id": 61,
    "title": "Sid Meier's Civilization V",
    "genre": "Strategy",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 9990,
+   "normal": 10000,
    "hue": 15,
    "rating": 4.75,
    "offers": [
@@ -530,38 +498,6 @@
    "url": "https://www.cheapshark.com/redirect?dealID=X9XEB%2Fw3H%2BmI80UYR458fzGB9zWEHde%2Bz2e8vPvNWl4%3D"
   },
   {
-   "id": 259611,
-   "title": "The Gap",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 1330,
-   "normal": 6660,
-   "hue": 103,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 1330,
-     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 1660,
-     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
-    },
-    {
-     "store": "Epic Games Store",
-     "price": 6660,
-     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
-    }
-   ],
-   "lowest": 350,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
-   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
-   "rel": "2023-10-19",
-   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
-  },
-  {
    "id": 334,
    "title": "Hitman 2: Silent Assassin",
    "genre": "Action",
@@ -599,7 +535,7 @@
    "genre": "Strategy",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 9990,
+   "normal": 10000,
    "hue": 251,
    "rating": 4,
    "offers": [
@@ -615,7 +551,7 @@
     },
     {
      "store": "Fanatical",
-     "price": 9990,
+     "price": 10000,
      "url": "https://www.cheapshark.com/redirect?dealID=JiyofpdvaidhbrzNOH2ZNG7vrWK9yjWBO%2FDly3nnhjA%3D"
     }
    ],
@@ -707,7 +643,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 1600,
-   "normal": 19990,
+   "normal": 20000,
    "hue": 284,
    "rating": 3.9,
    "offers": [
@@ -793,7 +729,7 @@
    "genre": "Adventure",
    "plat": "GameBillet",
    "sale": 1690,
-   "normal": 19990,
+   "normal": 20000,
    "hue": 297,
    "rating": 4.25,
    "offers": [
@@ -889,7 +825,7 @@
    "genre": "Horror",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 9990,
+   "normal": 10000,
    "hue": 206,
    "rating": 4.6,
    "offers": [
@@ -965,7 +901,7 @@
    "genre": "Simulation",
    "plat": "Fanatical",
    "sale": 800,
-   "normal": 9990,
+   "normal": 10000,
    "hue": 358,
    "rating": 4.6,
    "offers": [
@@ -1051,7 +987,7 @@
    "genre": "Horror",
    "plat": "Steam",
    "sale": 2000,
-   "normal": 19990,
+   "normal": 20000,
    "hue": 202,
    "rating": 4.45,
    "offers": [
@@ -1137,7 +1073,7 @@
    "genre": "Strategy",
    "plat": "GameBillet",
    "sale": 890,
-   "normal": 9990,
+   "normal": 10000,
    "hue": 304,
    "rating": 4.4,
    "offers": [
@@ -1287,7 +1223,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 2000,
-   "normal": 19990,
+   "normal": 20000,
    "hue": 102,
    "rating": 4.55,
    "offers": [
@@ -1309,7 +1245,7 @@
    "genre": "Horror",
    "plat": "Steam",
    "sale": 2000,
-   "normal": 19990,
+   "normal": 20000,
    "hue": 197,
    "rating": 3.6,
    "offers": [
@@ -1368,7 +1304,7 @@
    "genre": "Action",
    "plat": "IndieGala",
    "sale": 2500,
-   "normal": 19990,
+   "normal": 20000,
    "hue": 198,
    "rating": 4.4,
    "offers": [
@@ -1745,6 +1681,70 @@
    "desc": "Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting...",
    "rel": "2016-02-25",
    "url": "https://www.cheapshark.com/redirect?dealID=%2BvURJX%2FPIgxP3pVDtO5AtytvWi9HKRVwZqUrjlL00IQ%3D"
+  },
+  {
+   "id": 456,
+   "title": "Tomb Raider: Anniversary",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 330,
+   "normal": 3000,
+   "hue": 219,
+   "rating": 3.95,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=3zucYvHbJS202YS97ITT1PU%2BA%2Fl2RdF52OChuSszomU%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 3000,
+     "url": "https://www.cheapshark.com/redirect?dealID=x1tWXn4JqhymGpDor5yB1eZIgyS2ZACkeRcD5unj4Zk%3D"
+    }
+   ],
+   "lowest": 270,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/8000/header.jpg",
+   "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
+   "rel": "2007-06-05",
+   "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
+  },
+  {
+   "id": 247663,
+   "title": "Marvels Midnight Suns",
+   "genre": "Action",
+   "plat": "GameBillet",
+   "sale": 1690,
+   "normal": 20000,
+   "hue": 91,
+   "rating": 4.15,
+   "offers": [
+    {
+     "store": "GameBillet",
+     "price": 1690,
+     "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 1700,
+     "url": "https://www.cheapshark.com/redirect?dealID=xOo1qExffdlm9T0Fc7t2N9H7c1QHd9V1s1bTBeur8ws%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 1740,
+     "url": "https://www.cheapshark.com/redirect?dealID=9unHxDjIZfGumDQhZkb8j02LGSvH6Lao2ICicJN7ASI%3D"
+    }
+   ],
+   "lowest": 1680,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/368260/header.jpg",
+   "desc": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
+   "rel": "2022-12-01",
+   "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
   }
  ],
  "news": [
@@ -2174,16 +2174,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4376,6 +4366,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3079410/header.jpg"
   },
   {
+   "id": 3120290,
+   "title": "3D PUZZLE - Courtyard",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 127,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120290/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4431,15 +4431,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5770260/header.jpg"
   },
   {
-   "id": 5797490,
-   "title": "CATSKTOP",
-   "usd": 1.19,
-   "usdNormal": 1.99,
+   "id": 3164500,
+   "title": "Schedule I",
+   "usd": 11.99,
+   "usdNormal": 19.99,
    "off": 40,
-   "endsAt": 1799604009000,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 279,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5797490/header.jpg"
+   "hue": 72,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3164500/header.jpg"
   },
   {
    "id": 1086940,
@@ -4473,17 +4473,6 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
-   "id": 2288340,
-   "title": "ACE COMBAT 8: WINGS OF THEVE",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
    "id": 2406770,
@@ -4530,17 +4519,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794980/header.jpg"
   },
   {
-   "id": 5797990,
-   "title": "展界奇旅 - Unfold The Cubic Realms",
-   "usd": 3.89,
-   "usdNormal": 5.12,
-   "off": 24,
-   "endsAt": 1798999234000,
-   "genre": "Action",
-   "hue": 289,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5797990/header.jpg"
-  },
-  {
    "id": 5354980,
    "title": "Goodnight Hotline",
    "usd": 2.33,
@@ -4550,6 +4528,17 @@
    "genre": "Action",
    "hue": 284,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5354980/header.jpg"
+  },
+  {
+   "id": 1203620,
+   "title": "Enshrouded",
+   "usd": 31.99,
+   "usdNormal": 39.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
   },
   {
    "id": 4914290,
@@ -4596,6 +4585,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5539370/header.jpg"
   },
   {
+   "id": 5556410,
+   "title": "Taxi: On Duty – A Taxi Simulator",
+   "usd": 5.76,
+   "usdNormal": 7.21,
+   "off": 20,
+   "endsAt": 1799604047000,
+   "genre": "Simulation",
+   "hue": 187,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5556410/header.jpg"
+  },
+  {
    "id": 5732400,
    "title": "Dead Friendly",
    "usd": 3.19,
@@ -4616,17 +4616,6 @@
    "genre": "Action",
    "hue": 248,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5783910/header.jpg"
-  },
-  {
-   "id": 1203620,
-   "title": "Enshrouded",
-   "usd": 31.99,
-   "usdNormal": 39.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 33,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
   },
   {
    "id": 1799840,
@@ -4673,6 +4662,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5049610/header.jpg"
   },
   {
+   "id": 5460950,
+   "title": "Grind With Your Friends",
+   "usd": 13.59,
+   "usdNormal": 15.99,
+   "off": 15,
+   "endsAt": 1799604028000,
+   "genre": "Action",
+   "hue": 222,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5460950/header.jpg"
+  },
+  {
    "id": 3791760,
    "title": "Your Fox Wife",
    "usd": 0.89,
@@ -4682,6 +4682,17 @@
    "genre": "Action",
    "hue": 199,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3791760/header.jpg"
+  },
+  {
+   "id": 5335700,
+   "title": "In a Deep Green Drop",
+   "usd": 1.79,
+   "usdNormal": 1.99,
+   "off": 10,
+   "endsAt": 1798999247000,
+   "genre": "Action",
+   "hue": 358,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335700/header.jpg"
   },
   {
    "id": 5654950,
@@ -4728,17 +4739,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5793160/header.jpg"
   },
   {
-   "id": 5795260,
-   "title": "Unknit This Island!",
-   "usd": 2.69,
-   "usdNormal": 2.99,
-   "off": 10,
-   "endsAt": 1799604058000,
-   "genre": "Action",
-   "hue": 27,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5795260/header.jpg"
-  },
-  {
    "id": 1675200,
    "title": "Steam Deck",
    "usd": 399,
@@ -4749,6 +4749,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
+   "id": 2836310,
+   "title": "Refrega",
+   "usd": 7.99,
+   "usdNormal": 7.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 128,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2836310/header.jpg"
+  },
+  {
    "id": 3662260,
    "title": "High Tide",
    "usd": 9.99,
@@ -4757,16 +4767,6 @@
    "genre": "Action",
    "hue": 124,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3662260/header.jpg"
-  },
-  {
-   "id": 4165890,
-   "title": "Steam Frame",
-   "usd": 1059,
-   "usdNormal": 1059,
-   "off": 0,
-   "genre": "Action",
-   "hue": 333,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
   },
   {
    "id": 4165910,
@@ -4799,6 +4799,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4825220/header.jpg"
   },
   {
+   "id": 5275590,
+   "title": "Dirt Town",
+   "usd": 24.99,
+   "usdNormal": 24.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 219,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5275590/header.jpg"
+  },
+  {
+   "id": 5568970,
+   "title": "Quiet Stacks",
+   "usd": 5.99,
+   "usdNormal": 5.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 127,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5568970/header.jpg"
+  },
+  {
    "id": 5615890,
    "title": "Pinsolvent",
    "usd": 5.86,
@@ -4807,16 +4827,6 @@
    "genre": "Action",
    "hue": 168,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5615890/header.jpg"
-  },
-  {
-   "id": 5744520,
-   "title": "The Escape",
-   "usd": 2.99,
-   "usdNormal": 2.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 48,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5744520/header.jpg"
   }
  ]
 }
