@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:58:32.075Z",
+ "updated": "2026-12-28T21:47:23.305Z",
  "rate": 333.36,
  "games": [
   {
@@ -371,6 +371,38 @@
    "desc": "One gloomy night, Bulb Boy wakes suddenly from a frightening nightmare to discover that evil has overshadowed the Bulbhouse. His family has disappeared and there are horrid monsters lurking in the shadows. Gather the...",
    "rel": "2015-10-29",
    "url": "https://www.cheapshark.com/redirect?dealID=LPczpAHwTLjRLu1Ra1OOPHZXhyZwArQtkODNCvrt4Q8%3D"
+  },
+  {
+   "id": 259611,
+   "title": "The Gap",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 1330,
+   "normal": 6660,
+   "hue": 103,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 1660,
+     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 6660,
+     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
+    }
+   ],
+   "lowest": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
+   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
+   "rel": "2023-10-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 36,
@@ -862,6 +894,33 @@
    "desc": "Delivering a visceral WWII gaming experience, Company of Heroes redefines RTS by bringing the sacrifice of heroic soldiers, war-ravaged environments, and dynamic battlefields to life. This legacy version also grants...",
    "rel": "2007-07-17",
    "url": "https://www.cheapshark.com/redirect?dealID=jMk%2BhjGpIo9Go5VfAYi1PHYlp%2FFpcax2ABPgj4Gj%2FPo%3D"
+  },
+  {
+   "id": 88250,
+   "title": "Inversion",
+   "genre": "Action",
+   "plat": "Steam",
+   "sale": 500,
+   "normal": 3330,
+   "hue": 147,
+   "rating": 3,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 500,
+     "url": "https://www.cheapshark.com/redirect?dealID=iBeQV4O0NaOIgrU9bYxkJz9VGCFNBef9yyhyPpbvVjk%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 1660,
+     "url": "https://www.cheapshark.com/redirect?dealID=3e61Q%2BH%2FFLuXgH7YvyRZoJGS2cQ2pCFmhOk07RGWN%2Fs%3D"
+    }
+   ],
+   "lowest": 90,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/212410/header.jpg",
+   "desc": "Don't just defy gravity. Command it. Master the fundamental forces of gravity and save the world.",
+   "rel": "2012-07-26",
+   "url": "https://www.cheapshark.com/redirect?dealID=iBeQV4O0NaOIgrU9bYxkJz9VGCFNBef9yyhyPpbvVjk%3D"
   },
   {
    "id": 99739,
@@ -1681,70 +1740,6 @@
    "desc": "Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting...",
    "rel": "2016-02-25",
    "url": "https://www.cheapshark.com/redirect?dealID=%2BvURJX%2FPIgxP3pVDtO5AtytvWi9HKRVwZqUrjlL00IQ%3D"
-  },
-  {
-   "id": 456,
-   "title": "Tomb Raider: Anniversary",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 330,
-   "normal": 3000,
-   "hue": 219,
-   "rating": 3.95,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 330,
-     "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 330,
-     "url": "https://www.cheapshark.com/redirect?dealID=3zucYvHbJS202YS97ITT1PU%2BA%2Fl2RdF52OChuSszomU%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 3000,
-     "url": "https://www.cheapshark.com/redirect?dealID=x1tWXn4JqhymGpDor5yB1eZIgyS2ZACkeRcD5unj4Zk%3D"
-    }
-   ],
-   "lowest": 270,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/8000/header.jpg",
-   "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
-   "rel": "2007-06-05",
-   "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
-  },
-  {
-   "id": 247663,
-   "title": "Marvels Midnight Suns",
-   "genre": "Action",
-   "plat": "GameBillet",
-   "sale": 1690,
-   "normal": 20000,
-   "hue": 91,
-   "rating": 4.15,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 1690,
-     "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
-    },
-    {
-     "store": "Fanatical",
-     "price": 1700,
-     "url": "https://www.cheapshark.com/redirect?dealID=xOo1qExffdlm9T0Fc7t2N9H7c1QHd9V1s1bTBeur8ws%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 1740,
-     "url": "https://www.cheapshark.com/redirect?dealID=9unHxDjIZfGumDQhZkb8j02LGSvH6Lao2ICicJN7ASI%3D"
-    }
-   ],
-   "lowest": 1680,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/368260/header.jpg",
-   "desc": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
-   "rel": "2022-12-01",
-   "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
   }
  ],
  "news": [
@@ -2174,6 +2169,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4366,16 +4371,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120300/header.jpg"
   },
   {
-   "id": 1912710,
-   "title": "Hidden Post-Apocalyptic Top-Down 3D",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 233,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912710/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4398,17 +4393,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 2215430,
-   "title": "Ghost of Tsushima DIRECTOR'S CUT",
-   "usd": 29.99,
-   "usdNormal": 59.99,
-   "off": 50,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 152,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2215430/header.jpg"
-  },
-  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4429,6 +4413,17 @@
    "genre": "Action",
    "hue": 339,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5415010/header.jpg"
+  },
+  {
+   "id": 3164500,
+   "title": "Schedule I",
+   "usd": 11.99,
+   "usdNormal": 19.99,
+   "off": 40,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 72,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3164500/header.jpg"
   },
   {
    "id": 1086940,
@@ -4530,26 +4525,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5662250/header.jpg"
   },
   {
-   "id": 5717390,
-   "title": "Trinity Frame",
-   "usd": 11.99,
-   "usdNormal": 14.99,
+   "id": 5770110,
+   "title": "GameClip Lab: Video Tagging Software",
+   "usd": 4.39,
+   "usdNormal": 5.49,
    "off": 20,
-   "endsAt": 1799085649000,
+   "endsAt": 1799690413000,
    "genre": "Action",
-   "hue": 336,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5717390/header.jpg"
-  },
-  {
-   "id": 5769770,
-   "title": "Lamplighters",
-   "usd": 4.79,
-   "usdNormal": 5.99,
-   "off": 20,
-   "endsAt": 1799690438000,
-   "genre": "Action",
-   "hue": 288,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5769770/header.jpg"
+   "hue": 132,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5770110/header.jpg"
   },
   {
    "id": 5771220,
@@ -4629,17 +4613,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2489340/header.jpg"
   },
   {
-   "id": 4085280,
-   "title": "Paw Pop Breakout",
-   "usd": 5.94,
-   "usdNormal": 6.99,
-   "off": 15,
-   "endsAt": 1799690431000,
-   "genre": "Action",
-   "hue": 296,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4085280/header.jpg"
-  },
-  {
    "id": 4896780,
    "title": "Desktop Cat Clicker",
    "usd": 2.52,
@@ -4649,6 +4622,17 @@
    "genre": "Action",
    "hue": 15,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4896780/header.jpg"
+  },
+  {
+   "id": 5117530,
+   "title": "Look-Book-Worm!",
+   "usd": 2.54,
+   "usdNormal": 2.99,
+   "off": 15,
+   "endsAt": 1799085611000,
+   "genre": "Action",
+   "hue": 240,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5117530/header.jpg"
   },
   {
    "id": 5629820,
@@ -4662,26 +4646,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5629820/header.jpg"
   },
   {
-   "id": 5698220,
-   "title": "Supermarket Clean Up 2027",
-   "usd": 3.39,
-   "usdNormal": 3.99,
+   "id": 5652780,
+   "title": "A Game About Stealing RAM",
+   "usd": 5.94,
+   "usdNormal": 6.99,
    "off": 15,
-   "endsAt": 1799085601000,
+   "endsAt": 1799690447000,
    "genre": "Action",
-   "hue": 136,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5698220/header.jpg"
+   "hue": 187,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5652780/header.jpg"
   },
   {
-   "id": 5787680,
-   "title": "Unlawful Assembly",
-   "usd": 8.49,
-   "usdNormal": 9.99,
+   "id": 5768690,
+   "title": "Medieval Idle Prayer",
+   "usd": 5.09,
+   "usdNormal": 5.99,
    "off": 15,
-   "endsAt": 1799690454000,
+   "endsAt": 1799085602000,
    "genre": "Action",
-   "hue": 82,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5787680/header.jpg"
+   "hue": 308,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5768690/header.jpg"
   },
   {
    "id": 5798500,
@@ -4695,15 +4679,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5798500/header.jpg"
   },
   {
-   "id": 4158270,
-   "title": "AGENCY",
+   "id": 3660370,
+   "title": "Absorber 2",
    "usd": 4.49,
    "usdNormal": 4.99,
    "off": 10,
-   "endsAt": 1799690405000,
+   "endsAt": 1799085617000,
    "genre": "Action",
-   "hue": 109,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4158270/header.jpg"
+   "hue": 180,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3660370/header.jpg"
   },
   {
    "id": 4568480,
@@ -4717,37 +4701,48 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4568480/header.jpg"
   },
   {
-   "id": 5374380,
-   "title": "She's Coming Over & My Place is a Dump!",
-   "usd": 2.69,
-   "usdNormal": 2.99,
+   "id": 4861640,
+   "title": "That pricing Man",
+   "usd": 3.59,
+   "usdNormal": 3.99,
    "off": 10,
    "endsAt": 1799690458000,
    "genre": "Action",
-   "hue": 98,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5374380/header.jpg"
+   "hue": 191,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4861640/header.jpg"
   },
   {
-   "id": 5671860,
-   "title": "Tower Trainer",
-   "usd": 22.49,
-   "usdNormal": 24.99,
+   "id": 4900680,
+   "title": "CubeRPG",
+   "usd": 17.09,
+   "usdNormal": 18.99,
+   "off": 10,
+   "endsAt": 1799085659000,
+   "genre": "Action",
+   "hue": 92,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4900680/header.jpg"
+  },
+  {
+   "id": 5585920,
+   "title": "The Secret Beneath",
+   "usd": 13.49,
+   "usdNormal": 14.99,
    "off": 10,
    "endsAt": 1799085657000,
    "genre": "Action",
-   "hue": 102,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5671860/header.jpg"
+   "hue": 298,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5585920/header.jpg"
   },
   {
-   "id": 5792110,
-   "title": "MELT.exe",
+   "id": 5794190,
+   "title": "TenK Breakout",
    "usd": 7.19,
    "usdNormal": 7.99,
    "off": 10,
-   "endsAt": 1799085612000,
+   "endsAt": 1799085654000,
    "genre": "Action",
-   "hue": 196,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5792110/header.jpg"
+   "hue": 113,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794190/header.jpg"
   },
   {
    "id": 1675200,
@@ -4790,14 +4785,44 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 5554490,
-   "title": "I Got Appointed Sex Relief Officer at a Max-Libido Women's College: My Harem Sex Life",
-   "usd": 9.99,
-   "usdNormal": 9.99,
+   "id": 4962950,
+   "title": "Lab Rats",
+   "usd": 5.99,
+   "usdNormal": 5.99,
    "off": 0,
    "genre": "Action",
-   "hue": 242,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5554490/header.jpg"
+   "hue": 41,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4962950/header.jpg"
+  },
+  {
+   "id": 5409180,
+   "title": "Battlemental",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5409180/header.jpg"
+  },
+  {
+   "id": 5478930,
+   "title": "Mutant Farm",
+   "usd": 3.99,
+   "usdNormal": 3.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 251,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5478930/header.jpg"
+  },
+  {
+   "id": 5553060,
+   "title": "Sylvestar Sleuth: Space Mystery",
+   "usd": 10,
+   "usdNormal": 10,
+   "off": 0,
+   "genre": "Action",
+   "hue": 209,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5553060/header.jpg"
   },
   {
    "id": 5649650,
@@ -4808,6 +4833,16 @@
    "genre": "Action",
    "hue": 345,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5649650/header.jpg"
+  },
+  {
+   "id": 5766910,
+   "title": "Theatre of Steel",
+   "usd": 4.99,
+   "usdNormal": 4.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 227,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5766910/header.jpg"
   }
  ]
 }
