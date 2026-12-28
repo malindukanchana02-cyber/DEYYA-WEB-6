@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-28T15:57:47.892Z",
+ "updated": "2026-12-28T18:58:32.075Z",
  "rate": 333.36,
  "games": [
-  {
-   "id": 100683348,
-   "title": "Monument Valley 3",
-   "genre": "Adventure",
-   "plat": "Epic",
-   "sale": 0,
-   "normal": 0,
-   "hue": 123,
-   "rating": 0,
-   "today": "free",
-   "endsAt": 1798473600000,
-   "img": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
-   "desc": "Monument Valley 3",
-   "url": "https://store.epicgames.com/en-US/p/monument-valley-3-e8f642"
-  },
   {
    "id": 100404594,
    "title": "Alien: Isolation",
@@ -26,9 +11,8 @@
    "normal": 0,
    "hue": 169,
    "rating": 0,
-   "upcoming": true,
+   "today": "free",
    "endsAt": 1798560000000,
-   "startsAt": 1798473600000,
    "img": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
    "desc": "Alien: Isolation",
    "url": "https://store.epicgames.com/en-US/p/alien-isolation"
@@ -1765,6 +1749,81 @@
  ],
  "news": [
   {
+   "id": 200457130,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-28T17:29:20.000Z",
+   "g": {
+    "id": 300627001,
+    "genre": "Action",
+    "hue": 241
+   }
+  },
+  {
+   "id": 200368880,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Callum's most anticipated PC games for 2027",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-28T17:00:00.000Z",
+   "g": {
+    "id": 300642529,
+    "genre": "Action",
+    "hue": 289
+   }
+  },
+  {
+   "id": 200859303,
+   "cat": "REVIEW",
+   "col": "#b58aff",
+   "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-28T17:00:00.000Z",
+   "g": {
+    "id": 300222676,
+    "genre": "Action",
+    "hue": 196
+   }
+  },
+  {
+   "id": 200633302,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-28T16:00:00.000Z",
+   "g": {
+    "id": 300699274,
+    "genre": "Action",
+    "hue": 154
+   }
+  },
+  {
+   "id": 200320935,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-28T16:00:00.000Z",
+   "g": {
+    "id": 300800816,
+    "genre": "Adventure",
+    "hue": 176
+   }
+  },
+  {
    "id": 200278512,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1780,21 +1839,6 @@
    }
   },
   {
-   "id": 200853265,
-   "cat": "UPCOMING",
-   "col": "#7ee0a0",
-   "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-28T14:00:00.000Z",
-   "g": {
-    "id": 300554001,
-    "genre": "Action",
-    "hue": 321
-   }
-  },
-  {
    "id": 200090241,
    "cat": "GUIDE",
    "col": "#ffb347",
@@ -1807,6 +1851,21 @@
     "id": 300864419,
     "genre": "Action",
     "hue": 59
+   }
+  },
+  {
+   "id": 200853265,
+   "cat": "UPCOMING",
+   "col": "#7ee0a0",
+   "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-28T14:00:00.000Z",
+   "g": {
+    "id": 300554001,
+    "genre": "Action",
+    "hue": 321
    }
   },
   {
@@ -1912,81 +1971,6 @@
     "id": 300065009,
     "genre": "Action",
     "hue": 209
-   }
-  },
-  {
-   "id": 200662511,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The RPS Selection Box: Mark's bonus games of the year 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-27T16:00:00.000Z",
-   "g": {
-    "id": 300188401,
-    "genre": "Action",
-    "hue": 121
-   }
-  },
-  {
-   "id": 200104561,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-27T16:00:00.000Z",
-   "g": {
-    "id": 300114871,
-    "genre": "Action",
-    "hue": 31
-   }
-  },
-  {
-   "id": 200886139,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Games are better when they don't worry whether you'll see everything",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-27T16:00:00.000Z",
-   "g": {
-    "id": 300253159,
-    "genre": "Action",
-    "hue": 79
-   }
-  },
-  {
-   "id": 200130057,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-27T15:00:00.000Z",
-   "g": {
-    "id": 300338083,
-    "genre": "Action",
-    "hue": 43
-   }
-  },
-  {
-   "id": 200145034,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-27T14:00:00.000Z",
-   "g": {
-    "id": 300776995,
-    "genre": "Action",
-    "hue": 115
    }
   }
  ],
@@ -2190,16 +2174,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -3802,16 +3776,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238810/header.jpg"
   },
   {
-   "id": 1451950,
-   "title": "Street Outlaws 2: Winner Takes All",
-   "usd": 2.49,
-   "usdNormal": 49.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 30,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1451950/header.jpg"
-  },
-  {
    "id": 1924170,
    "title": "TT Isle of Man: Ride on the Edge 3",
    "usd": 2.49,
@@ -4392,6 +4356,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120290/header.jpg"
   },
   {
+   "id": 3120300,
+   "title": "3D PUZZLE - Pizza Shop 1",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 69,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120300/header.jpg"
+  },
+  {
+   "id": 1912710,
+   "title": "Hidden Post-Apocalyptic Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 233,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912710/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4436,15 +4420,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 5638910,
-   "title": "Village Brawl",
-   "usd": 2.39,
-   "usdNormal": 3.99,
+   "id": 5415010,
+   "title": "Cobblekin",
+   "usd": 4.79,
+   "usdNormal": 7.99,
    "off": 40,
-   "endsAt": 1799690420000,
+   "endsAt": 1799690415000,
    "genre": "Action",
-   "hue": 298,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5638910/header.jpg"
+   "hue": 339,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5415010/header.jpg"
   },
   {
    "id": 1086940,
@@ -4480,15 +4464,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
-   "id": 4475900,
-   "title": "CRO",
-   "usd": 3.49,
-   "usdNormal": 4.99,
+   "id": 4913850,
+   "title": "Ultradimensional",
+   "usd": 6.99,
+   "usdNormal": 9.99,
    "off": 30,
-   "endsAt": 1799085624000,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 48,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4475900/header.jpg"
+   "hue": 205,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4913850/header.jpg"
   },
   {
    "id": 2406770,
@@ -4502,26 +4486,48 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 5765450,
-   "title": "Keep the Light",
+   "id": 5521920,
+   "title": "Sift Happens: Idle Beach Treasure",
+   "usd": 2.61,
+   "usdNormal": 3.49,
+   "off": 25,
+   "endsAt": 1799690444000,
+   "genre": "Action",
+   "hue": 125,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5521920/header.jpg"
+  },
+  {
+   "id": 5591750,
+   "title": "Liquidators",
    "usd": 2.24,
    "usdNormal": 2.99,
    "off": 25,
-   "endsAt": 1799085644000,
+   "endsAt": 1799085613000,
    "genre": "Action",
-   "hue": 100,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5765450/header.jpg"
+   "hue": 25,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5591750/header.jpg"
   },
   {
-   "id": 5641230,
-   "title": "Planet Eater",
+   "id": 3650270,
+   "title": "Trade Up",
    "usd": 3.99,
    "usdNormal": 4.99,
    "off": 20,
-   "endsAt": 1799690436000,
+   "endsAt": 1799085609000,
    "genre": "Action",
-   "hue": 77,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5641230/header.jpg"
+   "hue": 103,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3650270/header.jpg"
+  },
+  {
+   "id": 5662250,
+   "title": "Web Buddy",
+   "usd": 2.39,
+   "usdNormal": 2.99,
+   "off": 20,
+   "endsAt": 1799690440000,
+   "genre": "Action",
+   "hue": 114,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5662250/header.jpg"
   },
   {
    "id": 5717390,
@@ -4535,26 +4541,48 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5717390/header.jpg"
   },
   {
-   "id": 5787260,
-   "title": "Do the Dishes - Tidy Up the Restaurant",
+   "id": 5769770,
+   "title": "Lamplighters",
    "usd": 4.79,
    "usdNormal": 5.99,
    "off": 20,
-   "endsAt": 1799690416000,
+   "endsAt": 1799690438000,
    "genre": "Action",
-   "hue": 298,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5787260/header.jpg"
+   "hue": 288,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5769770/header.jpg"
   },
   {
-   "id": 5798150,
-   "title": "Cash on the Loose",
+   "id": 5771220,
+   "title": "Gravity Overdrive",
    "usd": 4.79,
    "usdNormal": 5.99,
    "off": 20,
-   "endsAt": 1799690431000,
+   "endsAt": 1799085646000,
    "genre": "Action",
-   "hue": 179,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5798150/header.jpg"
+   "hue": 124,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5771220/header.jpg"
+  },
+  {
+   "id": 5793040,
+   "title": "The Incredible Gizmo",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1799085620000,
+   "genre": "Action",
+   "hue": 326,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5793040/header.jpg"
+  },
+  {
+   "id": 5852820,
+   "title": "PuzzleClicks",
+   "usd": 7.99,
+   "usdNormal": 9.99,
+   "off": 20,
+   "endsAt": 1799690448000,
+   "genre": "Action",
+   "hue": 257,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5852820/header.jpg"
   },
   {
    "id": 1203620,
@@ -4590,6 +4618,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
   },
   {
+   "id": 2489340,
+   "title": "The One Who Stands Behind",
+   "usd": 4.24,
+   "usdNormal": 4.99,
+   "off": 15,
+   "endsAt": 1799085605000,
+   "genre": "Action",
+   "hue": 10,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2489340/header.jpg"
+  },
+  {
    "id": 4085280,
    "title": "Paw Pop Breakout",
    "usd": 5.94,
@@ -4601,32 +4640,32 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4085280/header.jpg"
   },
   {
-   "id": 5659030,
-   "title": "Pay in Kind",
-   "usd": 6.79,
-   "usdNormal": 7.99,
+   "id": 4896780,
+   "title": "Desktop Cat Clicker",
+   "usd": 2.52,
+   "usdNormal": 2.97,
    "off": 15,
-   "endsAt": 1799690446000,
+   "endsAt": 1799690431000,
    "genre": "Action",
-   "hue": 23,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5659030/header.jpg"
+   "hue": 15,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4896780/header.jpg"
   },
   {
-   "id": 5692420,
-   "title": "Do You Intend to Become a Dragon?",
-   "usd": 6.79,
-   "usdNormal": 7.99,
+   "id": 5629820,
+   "title": "Flood Control Protocol",
+   "usd": 8.49,
+   "usdNormal": 9.99,
    "off": 15,
-   "endsAt": 1799690429000,
+   "endsAt": 1799085618000,
    "genre": "Action",
-   "hue": 267,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5692420/header.jpg"
+   "hue": 349,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5629820/header.jpg"
   },
   {
    "id": 5698220,
    "title": "Supermarket Clean Up 2027",
-   "usd": 4.24,
-   "usdNormal": 4.99,
+   "usd": 3.39,
+   "usdNormal": 3.99,
    "off": 15,
    "endsAt": 1799085601000,
    "genre": "Action",
@@ -4645,6 +4684,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5787680/header.jpg"
   },
   {
+   "id": 5798500,
+   "title": "Fab Spool",
+   "usd": 7.64,
+   "usdNormal": 8.99,
+   "off": 15,
+   "endsAt": 1799085639000,
+   "genre": "Action",
+   "hue": 110,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5798500/header.jpg"
+  },
+  {
    "id": 4158270,
    "title": "AGENCY",
    "usd": 4.49,
@@ -4656,26 +4706,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4158270/header.jpg"
   },
   {
-   "id": 4956700,
-   "title": "My Daughter Remilia",
-   "usd": 13.49,
-   "usdNormal": 14.99,
+   "id": 4568480,
+   "title": "Romance of Fangs: Part 1",
+   "usd": 10.79,
+   "usdNormal": 11.99,
    "off": 10,
-   "endsAt": 1799085604000,
+   "endsAt": 1799690422000,
    "genre": "Action",
-   "hue": 153,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4956700/header.jpg"
+   "hue": 137,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4568480/header.jpg"
   },
   {
-   "id": 5572880,
-   "title": "Feed All to a Black Hole",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 5374380,
+   "title": "She's Coming Over & My Place is a Dump!",
+   "usd": 2.69,
+   "usdNormal": 2.99,
    "off": 10,
-   "endsAt": 1799690453000,
+   "endsAt": 1799690458000,
    "genre": "Action",
-   "hue": 60,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5572880/header.jpg"
+   "hue": 98,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5374380/header.jpg"
   },
   {
    "id": 5671860,
@@ -4710,14 +4760,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
-   "id": 3952010,
-   "title": "Jump Frog",
-   "usd": 2.99,
-   "usdNormal": 2.99,
+   "id": 3259910,
+   "title": "WarOS",
+   "usd": 17.99,
+   "usdNormal": 17.99,
    "off": 0,
    "genre": "Action",
-   "hue": 270,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3952010/header.jpg"
+   "hue": 220,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3259910/header.jpg"
   },
   {
    "id": 4165890,
@@ -4740,34 +4790,24 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 5561670,
-   "title": "RAICER",
+   "id": 5554490,
+   "title": "I Got Appointed Sex Relief Officer at a Max-Libido Women's College: My Harem Sex Life",
    "usd": 9.99,
    "usdNormal": 9.99,
    "off": 0,
    "genre": "Action",
-   "hue": 78,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5561670/header.jpg"
+   "hue": 242,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5554490/header.jpg"
   },
   {
-   "id": 5597620,
-   "title": "Weekend at Ease",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 178,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5597620/header.jpg"
-  },
-  {
-   "id": 5668920,
-   "title": "DASH TO ORBIT",
+   "id": 5649650,
+   "title": "KFCO - Korean Flower Card Oracle",
    "usd": 3.99,
    "usdNormal": 3.99,
    "off": 0,
    "genre": "Action",
-   "hue": 195,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5668920/header.jpg"
+   "hue": 345,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5649650/header.jpg"
   }
  ]
 }
