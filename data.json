@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:35:52.406Z",
+ "updated": "2026-12-28T10:09:43.605Z",
  "rate": 333.36,
  "games": [
   {
@@ -1000,7 +1000,7 @@
    "lowest": 2000,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1693980/header.jpg",
    "desc": "The sci-fi survival-horror classic returns, completely rebuilt to offer an even more immersive experience — including visual, audio, and gameplay improvements — while staying faithful to the original game’s thrilling...",
-   "rel": "2023-01-27",
+   "rel": "2023-01-28",
    "url": "https://www.cheapshark.com/redirect?dealID=NzJzHgicjW1oluhWnkaHFCrkXSCErxxb2C6nWU2drY8%3D"
   },
   {
@@ -1749,6 +1749,21 @@
  ],
  "news": [
   {
+   "id": 200115563,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The fourth RPS Christmas Cracker 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-28T10:00:00.000Z",
+   "g": {
+    "id": 300618203,
+    "genre": "Action",
+    "hue": 83
+   }
+  },
+  {
    "id": 200387062,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1839,21 +1854,6 @@
    }
   },
   {
-   "id": 200104561,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-27T16:00:00.000Z",
-   "g": {
-    "id": 300114871,
-    "genre": "Action",
-    "hue": 31
-   }
-  },
-  {
    "id": 200886139,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1866,6 +1866,21 @@
     "id": 300253159,
     "genre": "Action",
     "hue": 79
+   }
+  },
+  {
+   "id": 200104561,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-27T16:00:00.000Z",
+   "g": {
+    "id": 300114871,
+    "genre": "Action",
+    "hue": 31
    }
   },
   {
@@ -1884,21 +1899,6 @@
    }
   },
   {
-   "id": 200221803,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "There were some positives about PC hardware in 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-27T14:00:00.000Z",
-   "g": {
-    "id": 300511696,
-    "genre": "Action",
-    "hue": 136
-   }
-  },
-  {
    "id": 200145034,
    "cat": "GUIDE",
    "col": "#ffb347",
@@ -1911,6 +1911,21 @@
     "id": 300776995,
     "genre": "Action",
     "hue": 115
+   }
+  },
+  {
+   "id": 200221803,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "There were some positives about PC hardware in 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-27T14:00:00.000Z",
+   "g": {
+    "id": 300511696,
+    "genre": "Action",
+    "hue": 136
    }
   },
   {
@@ -1956,21 +1971,6 @@
     "id": 300501742,
     "genre": "Racing",
     "hue": 262
-   }
-  },
-  {
-   "id": 200482173,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-26T18:29:55.000Z",
-   "g": {
-    "id": 300180515,
-    "genre": "Action",
-    "hue": 155
    }
   }
  ],
@@ -4398,15 +4398,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 1144200,
-   "title": "Ready or Not",
-   "usd": 19.99,
-   "usdNormal": 49.99,
-   "off": 60,
+   "id": 2215430,
+   "title": "Ghost of Tsushima DIRECTOR'S CUT",
+   "usd": 29.99,
+   "usdNormal": 59.99,
+   "off": 50,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 123,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1144200/header.jpg"
+   "hue": 152,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2215430/header.jpg"
   },
   {
    "id": 3764200,
@@ -4420,15 +4420,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 5770260,
-   "title": "Arcade Collection: Snake, Brick Breaker, Falling Blocks, Tank Maze, Pinball, Maze Lights",
-   "usd": 4.19,
-   "usdNormal": 6.99,
+   "id": 5084690,
+   "title": "PixPipeline",
+   "usd": 7.19,
+   "usdNormal": 11.99,
    "off": 40,
-   "endsAt": 1799604021000,
+   "endsAt": 1799690433000,
    "genre": "Action",
-   "hue": 307,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5770260/header.jpg"
+   "hue": 41,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5084690/header.jpg"
   },
   {
    "id": 3164500,
@@ -4508,6 +4508,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5764780/header.jpg"
   },
   {
+   "id": 5794200,
+   "title": "Horde Rider",
+   "usd": 4.19,
+   "usdNormal": 5.99,
+   "off": 30,
+   "endsAt": 1799085648000,
+   "genre": "Action",
+   "hue": 22,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794200/header.jpg"
+  },
+  {
    "id": 2288340,
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "usd": 48.99,
@@ -4539,61 +4550,6 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
-  },
-  {
-   "id": 3673110,
-   "title": "FUNROOMS",
-   "usd": 1.49,
-   "usdNormal": 1.99,
-   "off": 25,
-   "endsAt": 1799604035000,
-   "genre": "Action",
-   "hue": 137,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3673110/header.jpg"
-  },
-  {
-   "id": 5611750,
-   "title": "Royal Pawn Chess",
-   "usd": 3.74,
-   "usdNormal": 4.99,
-   "off": 25,
-   "endsAt": 1799604053000,
-   "genre": "Action",
-   "hue": 49,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5611750/header.jpg"
-  },
-  {
-   "id": 5354980,
-   "title": "Goodnight Hotline",
-   "usd": 2.33,
-   "usdNormal": 2.99,
-   "off": 22,
-   "endsAt": 1799604016000,
-   "genre": "Action",
-   "hue": 284,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5354980/header.jpg"
-  },
-  {
-   "id": 2868840,
-   "title": "Slay the Spire 2",
-   "usd": 19.99,
-   "usdNormal": 24.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 163,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg"
-  },
-  {
-   "id": 5321580,
-   "title": "Trolley Problem Is Not Problem",
-   "usd": 6.39,
-   "usdNormal": 7.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 144,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5321580/header.jpg"
   },
   {
    "id": 5539370,
@@ -4629,6 +4585,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5672210/header.jpg"
   },
   {
+   "id": 5677710,
+   "title": "Dice Go Boom",
+   "usd": 5.59,
+   "usdNormal": 6.99,
+   "off": 20,
+   "endsAt": 1798999210000,
+   "genre": "Action",
+   "hue": 146,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5677710/header.jpg"
+  },
+  {
+   "id": 5783710,
+   "title": "Borrowed Glow",
+   "usd": 7.19,
+   "usdNormal": 8.99,
+   "off": 20,
+   "endsAt": 1799690445000,
+   "genre": "Action",
+   "hue": 321,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5783710/header.jpg"
+  },
+  {
    "id": 1799840,
    "title": "Queen's Domain",
    "usd": 15.99,
@@ -4640,17 +4618,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 5049610,
-   "title": "The Varitav",
-   "usd": 4.24,
-   "usdNormal": 4.99,
-   "off": 15,
-   "endsAt": 1799604011000,
-   "genre": "Action",
-   "hue": 200,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5049610/header.jpg"
-  },
-  {
    "id": 5460950,
    "title": "Grind With Your Friends",
    "usd": 13.59,
@@ -4660,6 +4627,17 @@
    "genre": "Action",
    "hue": 222,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5460950/header.jpg"
+  },
+  {
+   "id": 5659030,
+   "title": "Pay in Kind",
+   "usd": 6.79,
+   "usdNormal": 7.99,
+   "off": 15,
+   "endsAt": 1799690446000,
+   "genre": "Action",
+   "hue": 23,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5659030/header.jpg"
   },
   {
    "id": 5673570,
@@ -4695,6 +4673,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3222720/header.jpg"
   },
   {
+   "id": 4350480,
+   "title": "Flywheel",
+   "usd": 3.59,
+   "usdNormal": 3.99,
+   "off": 10,
+   "endsAt": 1799690414000,
+   "genre": "Action",
+   "hue": 16,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4350480/header.jpg"
+  },
+  {
+   "id": 4703140,
+   "title": "Orbit Crisis",
+   "usd": 4.49,
+   "usdNormal": 4.99,
+   "off": 10,
+   "endsAt": 1798999250000,
+   "genre": "Action",
+   "hue": 193,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4703140/header.jpg"
+  },
+  {
    "id": 5282060,
    "title": "Fashion Mall Story",
    "usd": 11.69,
@@ -4706,15 +4706,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5282060/header.jpg"
   },
   {
-   "id": 5793160,
-   "title": "Frutiger Sportsplex",
+   "id": 5684770,
+   "title": "雀力トレーナー",
    "usd": 7.19,
    "usdNormal": 7.99,
    "off": 10,
-   "endsAt": 1798999234000,
+   "endsAt": 1799604001000,
    "genre": "Action",
-   "hue": 192,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5793160/header.jpg"
+   "hue": 263,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5684770/header.jpg"
+  },
+  {
+   "id": 5800290,
+   "title": "Astra Tactics",
+   "usd": 8.09,
+   "usdNormal": 8.99,
+   "off": 10,
+   "endsAt": 1799690433000,
+   "genre": "Strategy",
+   "hue": 100,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5800290/header.jpg"
   },
   {
    "id": 1675200,
@@ -4737,6 +4748,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2836310/header.jpg"
   },
   {
+   "id": 4165890,
+   "title": "Steam Frame",
+   "usd": 1059,
+   "usdNormal": 1059,
+   "off": 0,
+   "genre": "Action",
+   "hue": 333,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
+  },
+  {
    "id": 4165910,
    "title": "Steam Machine",
    "usd": 1049,
@@ -4757,16 +4778,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4309990/header.jpg"
   },
   {
-   "id": 4825220,
-   "title": "Theseus' Cycle",
-   "usd": 3.99,
-   "usdNormal": 3.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 28,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4825220/header.jpg"
-  },
-  {
    "id": 5053590,
    "title": "It's Just a Rescue, Bro! — Idle Hell RPG",
    "usd": 6.99,
@@ -4777,16 +4788,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5053590/header.jpg"
   },
   {
-   "id": 5568970,
-   "title": "Quiet Stacks",
-   "usd": 5.99,
-   "usdNormal": 5.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 127,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5568970/header.jpg"
-  },
-  {
    "id": 5774210,
    "title": "Burn Rate",
    "usd": 0.99,
@@ -4795,16 +4796,6 @@
    "genre": "Action",
    "hue": 321,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5774210/header.jpg"
-  },
-  {
-   "id": 5790190,
-   "title": "Planetarium",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 16,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5790190/header.jpg"
   }
  ]
 }
