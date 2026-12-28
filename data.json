@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:16:45.995Z",
+ "updated": "2026-12-28T04:03:59.844Z",
  "rate": 333.36,
  "games": [
   {
@@ -371,6 +371,38 @@
    "desc": "One gloomy night, Bulb Boy wakes suddenly from a frightening nightmare to discover that evil has overshadowed the Bulbhouse. His family has disappeared and there are horrid monsters lurking in the shadows. Gather the...",
    "rel": "2015-10-29",
    "url": "https://www.cheapshark.com/redirect?dealID=LPczpAHwTLjRLu1Ra1OOPHZXhyZwArQtkODNCvrt4Q8%3D"
+  },
+  {
+   "id": 259611,
+   "title": "The Gap",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 1330,
+   "normal": 6660,
+   "hue": 103,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 1660,
+     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 6660,
+     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
+    }
+   ],
+   "lowest": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
+   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
+   "rel": "2023-10-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 36,
@@ -1713,38 +1745,6 @@
    "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
    "rel": "2007-06-05",
    "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
-  },
-  {
-   "id": 247663,
-   "title": "Marvels Midnight Suns",
-   "genre": "Action",
-   "plat": "GameBillet",
-   "sale": 1690,
-   "normal": 20000,
-   "hue": 91,
-   "rating": 4.15,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 1690,
-     "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
-    },
-    {
-     "store": "Fanatical",
-     "price": 1700,
-     "url": "https://www.cheapshark.com/redirect?dealID=xOo1qExffdlm9T0Fc7t2N9H7c1QHd9V1s1bTBeur8ws%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 1740,
-     "url": "https://www.cheapshark.com/redirect?dealID=9unHxDjIZfGumDQhZkb8j02LGSvH6Lao2ICicJN7ASI%3D"
-    }
-   ],
-   "lowest": 1680,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/368260/header.jpg",
-   "desc": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
-   "rel": "2022-12-01",
-   "url": "https://www.cheapshark.com/redirect?dealID=j0M%2Fiw3fbforTX5FFesohcIObh5YdTgdGSL0JMNVoP4%3D"
   }
  ],
  "news": [
@@ -1884,21 +1884,6 @@
    }
   },
   {
-   "id": 200221803,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "There were some positives about PC hardware in 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-27T14:00:00.000Z",
-   "g": {
-    "id": 300511696,
-    "genre": "Action",
-    "hue": 136
-   }
-  },
-  {
    "id": 200145034,
    "cat": "GUIDE",
    "col": "#ffb347",
@@ -1911,6 +1896,21 @@
     "id": 300776995,
     "genre": "Action",
     "hue": 115
+   }
+  },
+  {
+   "id": 200221803,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "There were some positives about PC hardware in 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-27T14:00:00.000Z",
+   "g": {
+    "id": 300511696,
+    "genre": "Action",
+    "hue": 136
    }
   },
   {
@@ -2174,6 +2174,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4366,16 +4376,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3079410/header.jpg"
   },
   {
-   "id": 3120290,
-   "title": "3D PUZZLE - Courtyard",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 127,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120290/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4385,17 +4385,6 @@
    "genre": "Action",
    "hue": 122,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg"
-  },
-  {
-   "id": 3613050,
-   "title": "Gravebound",
-   "usd": 4.49,
-   "usdNormal": 14.99,
-   "off": 70,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 145,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3613050/header.jpg"
   },
   {
    "id": 1091500,
@@ -4475,6 +4464,50 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
+   "id": 5143690,
+   "title": "Chemistry Lab",
+   "usd": 4.19,
+   "usdNormal": 5.99,
+   "off": 30,
+   "endsAt": 1799604025000,
+   "genre": "Action",
+   "hue": 129,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5143690/header.jpg"
+  },
+  {
+   "id": 5704650,
+   "title": "Cloud Town: AI Data Center Tycoon",
+   "usd": 6.99,
+   "usdNormal": 9.99,
+   "off": 30,
+   "endsAt": 1799604015000,
+   "genre": "Simulation",
+   "hue": 66,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5704650/header.jpg"
+  },
+  {
+   "id": 5764780,
+   "title": "Fearground: Monster Carnival Tycoon",
+   "usd": 6.99,
+   "usdNormal": 9.99,
+   "off": 30,
+   "endsAt": 1799604050000,
+   "genre": "Simulation",
+   "hue": 83,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5764780/header.jpg"
+  },
+  {
+   "id": 3156770,
+   "title": "Witchfire",
+   "usd": 27.99,
+   "usdNormal": 39.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 165,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg"
+  },
+  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4508,17 +4541,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5611750/header.jpg"
   },
   {
-   "id": 5794980,
-   "title": "Flowerbank: Roots to Riches",
-   "usd": 7.49,
-   "usdNormal": 9.99,
-   "off": 25,
-   "endsAt": 1799604036000,
-   "genre": "Action",
-   "hue": 51,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794980/header.jpg"
-  },
-  {
    "id": 5354980,
    "title": "Goodnight Hotline",
    "usd": 2.33,
@@ -4530,17 +4552,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5354980/header.jpg"
   },
   {
-   "id": 1203620,
-   "title": "Enshrouded",
-   "usd": 31.99,
-   "usdNormal": 39.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 33,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
-  },
-  {
    "id": 4914290,
    "title": "Exclusive Training of Female Officer",
    "usd": 7.99,
@@ -4550,17 +4561,6 @@
    "genre": "Action",
    "hue": 159,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4914290/header.jpg"
-  },
-  {
-   "id": 4924050,
-   "title": "My Highly Educated Sub: Female Dean",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1799604049000,
-   "genre": "Action",
-   "hue": 216,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4924050/header.jpg"
   },
   {
    "id": 5321580,
@@ -4629,15 +4629,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 3321460,
-   "title": "Crimson Desert Enhanced",
-   "usd": 55.99,
-   "usdNormal": 69.99,
+   "id": 5335510,
+   "title": "Moon Sweepers",
+   "usd": 7.19,
+   "usdNormal": 8.99,
    "off": 20,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 80,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
    "id": 4812600,
@@ -4673,48 +4673,48 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5460950/header.jpg"
   },
   {
-   "id": 3791760,
-   "title": "Your Fox Wife",
-   "usd": 0.89,
-   "usdNormal": 0.99,
-   "off": 10,
-   "endsAt": 1798999219000,
+   "id": 5673570,
+   "title": "이과의 문과침공",
+   "usd": 1.7,
+   "usdNormal": 2,
+   "off": 15,
+   "endsAt": 1798999240000,
    "genre": "Action",
-   "hue": 199,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3791760/header.jpg"
+   "hue": 337,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5673570/header.jpg"
   },
   {
-   "id": 5335700,
-   "title": "In a Deep Green Drop",
-   "usd": 1.79,
-   "usdNormal": 1.99,
-   "off": 10,
-   "endsAt": 1798999247000,
+   "id": 5781860,
+   "title": "Shhh! Babanne's Junkyard",
+   "usd": 4.24,
+   "usdNormal": 4.99,
+   "off": 15,
+   "endsAt": 1798999224000,
    "genre": "Action",
-   "hue": 358,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335700/header.jpg"
+   "hue": 35,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5781860/header.jpg"
   },
   {
-   "id": 5654950,
-   "title": "Texas Hold'em Coach",
-   "usd": 3.59,
-   "usdNormal": 3.99,
+   "id": 3222720,
+   "title": "Dawn of the Abyss",
+   "usd": 13.49,
+   "usdNormal": 14.99,
    "off": 10,
-   "endsAt": 1798999208000,
+   "endsAt": 1798999209000,
    "genre": "Action",
-   "hue": 251,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5654950/header.jpg"
+   "hue": 284,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3222720/header.jpg"
   },
   {
-   "id": 5660850,
-   "title": "Snowfight",
-   "usd": 2.69,
-   "usdNormal": 2.99,
+   "id": 5282060,
+   "title": "Fashion Mall Story",
+   "usd": 11.69,
+   "usdNormal": 12.99,
    "off": 10,
-   "endsAt": 1798999251000,
-   "genre": "Action",
-   "hue": 213,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5660850/header.jpg"
+   "endsAt": 1799604045000,
+   "genre": "Adventure",
+   "hue": 265,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5282060/header.jpg"
   },
   {
    "id": 5699470,
@@ -4769,6 +4769,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3662260/header.jpg"
   },
   {
+   "id": 4165890,
+   "title": "Steam Frame",
+   "usd": 1059,
+   "usdNormal": 1059,
+   "off": 0,
+   "genre": "Action",
+   "hue": 333,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
+  },
+  {
    "id": 4165910,
    "title": "Steam Machine",
    "usd": 1049,
@@ -4799,16 +4809,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4825220/header.jpg"
   },
   {
-   "id": 5275590,
-   "title": "Dirt Town",
-   "usd": 24.99,
-   "usdNormal": 24.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 219,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5275590/header.jpg"
-  },
-  {
    "id": 5568970,
    "title": "Quiet Stacks",
    "usd": 5.99,
@@ -4817,16 +4817,6 @@
    "genre": "Action",
    "hue": 127,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5568970/header.jpg"
-  },
-  {
-   "id": 5615890,
-   "title": "Pinsolvent",
-   "usd": 5.86,
-   "usdNormal": 5.86,
-   "off": 0,
-   "genre": "Action",
-   "hue": 168,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5615890/header.jpg"
   }
  ]
 }
