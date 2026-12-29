@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-29T15:56:58.231Z",
+ "updated": "2026-12-29T19:00:31.136Z",
  "rate": 333.52,
  "games": [
-  {
-   "id": 100404594,
-   "title": "Alien: Isolation",
-   "genre": "Adventure",
-   "plat": "Epic",
-   "sale": 0,
-   "normal": 0,
-   "hue": 169,
-   "rating": 0,
-   "today": "free",
-   "endsAt": 1798560000000,
-   "img": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
-   "desc": "Alien: Isolation",
-   "url": "https://store.epicgames.com/en-US/p/alien-isolation"
-  },
   {
    "id": 100667978,
    "title": "The Survivalists",
@@ -26,9 +11,8 @@
    "normal": 0,
    "hue": 110,
    "rating": 0,
-   "upcoming": true,
+   "today": "free",
    "endsAt": 1798646400000,
-   "startsAt": 1798560000000,
    "img": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
    "desc": "The Survivalists",
    "url": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc"
@@ -1755,6 +1739,81 @@
  ],
  "news": [
   {
+   "id": 200155536,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-29T18:56:30.000Z",
+   "g": {
+    "id": 300772076,
+    "genre": "Action",
+    "hue": 236
+   }
+  },
+  {
+   "id": 200761243,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "GTA 6 just made me love Crimson Desert even more",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-29T18:00:00.000Z",
+   "g": {
+    "id": 300803748,
+    "genre": "Action",
+    "hue": 228
+   }
+  },
+  {
+   "id": 200265392,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "Edwin's most anticipated PC games for 2027",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-29T17:00:00.000Z",
+   "g": {
+    "id": 300858970,
+    "genre": "Action",
+    "hue": 10
+   }
+  },
+  {
+   "id": 200738801,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The RPS Selection Box: James' bonus games of the year 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-29T16:00:00.000Z",
+   "g": {
+    "id": 300449991,
+    "genre": "Action",
+    "hue": 351
+   }
+  },
+  {
+   "id": 200560413,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-29T16:00:00.000Z",
+   "g": {
+    "id": 300546412,
+    "genre": "Action",
+    "hue": 292
+   }
+  },
+  {
    "id": 200680579,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1902,81 +1961,6 @@
     "id": 300222676,
     "genre": "Action",
     "hue": 196
-   }
-  },
-  {
-   "id": 200633302,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-28T16:00:00.000Z",
-   "g": {
-    "id": 300699274,
-    "genre": "Action",
-    "hue": 154
-   }
-  },
-  {
-   "id": 200320935,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-28T16:00:00.000Z",
-   "g": {
-    "id": 300800816,
-    "genre": "Adventure",
-    "hue": 176
-   }
-  },
-  {
-   "id": 200278512,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-28T15:00:00.000Z",
-   "g": {
-    "id": 300322349,
-    "genre": "Action",
-    "hue": 149
-   }
-  },
-  {
-   "id": 200090241,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-28T14:00:00.000Z",
-   "g": {
-    "id": 300864419,
-    "genre": "Action",
-    "hue": 59
-   }
-  },
-  {
-   "id": 200853265,
-   "cat": "UPCOMING",
-   "col": "#7ee0a0",
-   "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-28T14:00:00.000Z",
-   "g": {
-    "id": 300554001,
-    "genre": "Action",
-    "hue": 321
    }
   }
  ],
@@ -2180,16 +2164,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4382,6 +4356,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120290/header.jpg"
   },
   {
+   "id": 3120300,
+   "title": "3D PUZZLE - Pizza Shop 1",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 69,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120300/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4402,6 +4386,17 @@
    "genre": "Action",
    "hue": 219,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
+  },
+  {
+   "id": 4955600,
+   "title": "Capy of Gods",
+   "usd": 3.19,
+   "usdNormal": 7.99,
+   "off": 60,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 223,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4955600/header.jpg"
   },
   {
    "id": 3768760,
@@ -4437,26 +4432,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4957170/header.jpg"
   },
   {
-   "id": 5698920,
-   "title": "Violent Proposition",
-   "usd": 5.39,
-   "usdNormal": 8.99,
+   "id": 5596320,
+   "title": "Till the Field",
+   "usd": 5.99,
+   "usdNormal": 9.99,
    "off": 40,
-   "endsAt": 1799690451000,
+   "endsAt": 1799776826000,
    "genre": "Action",
-   "hue": 225,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5698920/header.jpg"
+   "hue": 160,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5596320/header.jpg"
   },
   {
-   "id": 5737160,
-   "title": "Cyborgnator",
-   "usd": 2.39,
-   "usdNormal": 3.99,
+   "id": 5771350,
+   "title": "LifeSim: Life Simulator",
+   "usd": 2.99,
+   "usdNormal": 4.99,
    "off": 40,
-   "endsAt": 1799690401000,
-   "genre": "Action",
-   "hue": 84,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5737160/header.jpg"
+   "endsAt": 1799776858000,
+   "genre": "Simulation",
+   "hue": 257,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5771350/header.jpg"
   },
   {
    "id": 1086940,
@@ -4481,17 +4476,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 5792500,
-   "title": "Escalation: Storm the Fort",
-   "usd": 6.69,
-   "usdNormal": 9.99,
-   "off": 33,
-   "endsAt": 1799776845000,
-   "genre": "Action",
-   "hue": 124,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5792500/header.jpg"
-  },
-  {
    "id": 4435490,
    "title": "Call of Duty®: Modern Warfare® 4",
    "usd": 48.99,
@@ -4503,15 +4487,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
-   "id": 5767420,
-   "title": "DISCIPLES OF CANADA 2",
-   "usd": 2.24,
-   "usdNormal": 2.99,
-   "off": 25,
-   "endsAt": 1799172023000,
-   "genre": "Action",
-   "hue": 255,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5767420/header.jpg"
+   "id": 5742380,
+   "title": "Raid Squad RPG",
+   "usd": 3.49,
+   "usdNormal": 4.99,
+   "off": 30,
+   "endsAt": 1799776826000,
+   "genre": "RPG",
+   "hue": 357,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5742380/header.jpg"
   },
   {
    "id": 2406770,
@@ -4525,59 +4509,81 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 5707940,
-   "title": "HOMELEY",
-   "usd": 7.19,
-   "usdNormal": 8.99,
-   "off": 20,
-   "endsAt": 1799776826000,
+   "id": 4205180,
+   "title": "Wreck Below",
+   "usd": 6.36,
+   "usdNormal": 8.49,
+   "off": 25,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 201,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5707940/header.jpg"
+   "hue": 75,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4205180/header.jpg"
   },
   {
-   "id": 5797610,
-   "title": "Idle Three Kingdoms",
-   "usd": 4.79,
-   "usdNormal": 5.99,
-   "off": 20,
-   "endsAt": 1799776854000,
+   "id": 4303740,
+   "title": "Build the Tower: Paris 1889",
+   "usd": 3.74,
+   "usdNormal": 4.99,
+   "off": 25,
+   "endsAt": 1799172003000,
    "genre": "Action",
-   "hue": 86,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5797610/header.jpg"
+   "hue": 339,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4303740/header.jpg"
   },
   {
-   "id": 5806490,
-   "title": "Santa Needs You!",
-   "usd": 4.79,
-   "usdNormal": 5.99,
-   "off": 20,
-   "endsAt": 1799085622000,
+   "id": 5411590,
+   "title": "Your Presence Is Delaying Progress",
+   "usd": 3.74,
+   "usdNormal": 4.99,
+   "off": 25,
+   "endsAt": 1799172033000,
    "genre": "Action",
-   "hue": 80,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5806490/header.jpg"
+   "hue": 272,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5411590/header.jpg"
   },
   {
-   "id": 5811290,
-   "title": "Royal RPS Duel",
-   "usd": 4.79,
-   "usdNormal": 5.99,
-   "off": 20,
-   "endsAt": 1799172025000,
+   "id": 5767420,
+   "title": "DISCIPLES OF CANADA 2",
+   "usd": 2.24,
+   "usdNormal": 2.99,
+   "off": 25,
+   "endsAt": 1799172023000,
    "genre": "Action",
-   "hue": 220,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5811290/header.jpg"
+   "hue": 255,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5767420/header.jpg"
   },
   {
-   "id": 5815950,
-   "title": "From Rags to Riches",
-   "usd": 1.59,
-   "usdNormal": 1.99,
+   "id": 5550490,
+   "title": "Goods to Declare",
+   "usd": 3.99,
+   "usdNormal": 4.99,
    "off": 20,
-   "endsAt": 1799776816000,
+   "endsAt": 1799172053000,
    "genre": "Action",
-   "hue": 120,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5815950/header.jpg"
+   "hue": 263,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5550490/header.jpg"
+  },
+  {
+   "id": 5672510,
+   "title": "拆！就是这一张！Rip! That’s the One!",
+   "usd": 2.39,
+   "usdNormal": 2.99,
+   "off": 20,
+   "endsAt": 1799172044000,
+   "genre": "Action",
+   "hue": 250,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5672510/header.jpg"
+  },
+  {
+   "id": 5792520,
+   "title": "PM: 23-in-1 2D Sprite & Tile Generator Studio",
+   "usd": 47.99,
+   "usdNormal": 59.99,
+   "off": 20,
+   "endsAt": 1799776827000,
+   "genre": "Action",
+   "hue": 144,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5792520/header.jpg"
   },
   {
    "id": 1203620,
@@ -4602,37 +4608,59 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 3321460,
-   "title": "Crimson Desert Enhanced",
-   "usd": 55.99,
-   "usdNormal": 69.99,
+   "id": 5335510,
+   "title": "Moon Sweepers",
+   "usd": 7.19,
+   "usdNormal": 8.99,
    "off": 20,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 80,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
-   "id": 5464180,
-   "title": "Night Study: Korean Ghost Stories",
-   "usd": 5.94,
-   "usdNormal": 6.99,
+   "id": 4482970,
+   "title": "Overbooked",
+   "usd": 9.34,
+   "usdNormal": 10.99,
    "off": 15,
-   "endsAt": 1799172014000,
+   "endsAt": 1799776817000,
    "genre": "Action",
-   "hue": 349,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5464180/header.jpg"
+   "hue": 212,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4482970/header.jpg"
   },
   {
-   "id": 5695060,
-   "title": "No More BzZz",
-   "usd": 7.64,
+   "id": 5192810,
+   "title": "Swervle",
+   "usd": 5.09,
+   "usdNormal": 5.99,
+   "off": 15,
+   "endsAt": 1799776812000,
+   "genre": "Action",
+   "hue": 142,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5192810/header.jpg"
+  },
+  {
+   "id": 5804940,
+   "title": "Off the Wall!",
+   "usd": 3.39,
+   "usdNormal": 3.99,
+   "off": 15,
+   "endsAt": 1799172033000,
+   "genre": "Action",
+   "hue": 247,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5804940/header.jpg"
+  },
+  {
+   "id": 3977770,
+   "title": "Tiara",
+   "usd": 7.91,
    "usdNormal": 8.99,
-   "off": 15,
-   "endsAt": 1799172002000,
+   "off": 12,
+   "endsAt": 1799431240000,
    "genre": "Action",
-   "hue": 148,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695060/header.jpg"
+   "hue": 107,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3977770/header.jpg"
   },
   {
    "id": 4671270,
@@ -4646,15 +4674,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4671270/header.jpg"
   },
   {
-   "id": 5534040,
-   "title": "RESTORE.EXE",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 5709460,
+   "title": "Wait Fast",
+   "usd": 2.69,
+   "usdNormal": 2.99,
    "off": 10,
-   "endsAt": 1799690459000,
+   "endsAt": 1799172031000,
    "genre": "Action",
-   "hue": 82,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5534040/header.jpg"
+   "hue": 15,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5709460/header.jpg"
   },
   {
    "id": 5796000,
@@ -4666,39 +4694,6 @@
    "genre": "Action",
    "hue": 66,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5796000/header.jpg"
-  },
-  {
-   "id": 5804740,
-   "title": "Dome Sweet Dome",
-   "usd": 5.39,
-   "usdNormal": 5.99,
-   "off": 10,
-   "endsAt": 1799431235000,
-   "genre": "Action",
-   "hue": 120,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5804740/header.jpg"
-  },
-  {
-   "id": 5810010,
-   "title": "CIRCLE",
-   "usd": 0.89,
-   "usdNormal": 0.99,
-   "off": 10,
-   "endsAt": 1799172016000,
-   "genre": "Action",
-   "hue": 344,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5810010/header.jpg"
-  },
-  {
-   "id": 5817030,
-   "title": "Bus Driving Game: Hamanodai City Bus",
-   "usd": 17.99,
-   "usdNormal": 19.99,
-   "off": 10,
-   "endsAt": 1799172037000,
-   "genre": "Simulation",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5817030/header.jpg"
   },
   {
    "id": 5822370,
@@ -4722,16 +4717,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
-   "id": 2272360,
-   "title": "Warhammer 40,000: Dawn of War IV",
-   "usd": 59.99,
-   "usdNormal": 59.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 330,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2272360/header.jpg"
-  },
-  {
    "id": 4165890,
    "title": "Steam Frame",
    "usd": 1059,
@@ -4752,44 +4737,44 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 5662810,
-   "title": "Sloth Sledding Extreme",
-   "usd": 12.4,
-   "usdNormal": 12.4,
+   "id": 5061700,
+   "title": " Chill Boats: Sailing & Boat Simulator",
+   "usd": 14.99,
+   "usdNormal": 14.99,
    "off": 0,
-   "genre": "Action",
-   "hue": 304,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5662810/header.jpg"
+   "genre": "Simulation",
+   "hue": 42,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5061700/header.jpg"
   },
   {
-   "id": 5795360,
-   "title": "Kynterra",
-   "usd": 10.99,
-   "usdNormal": 10.99,
+   "id": 5099240,
+   "title": "Moving to Red Sands",
+   "usd": 6.99,
+   "usdNormal": 6.99,
    "off": 0,
    "genre": "Action",
-   "hue": 192,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5795360/header.jpg"
+   "hue": 317,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5099240/header.jpg"
   },
   {
-   "id": 5802250,
-   "title": "Three Kingdoms Founder",
-   "usd": 13.99,
-   "usdNormal": 13.99,
+   "id": 5652300,
+   "title": "DominoVIP",
+   "usd": 5.99,
+   "usdNormal": 5.99,
    "off": 0,
    "genre": "Action",
-   "hue": 9,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5802250/header.jpg"
+   "hue": 341,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5652300/header.jpg"
   },
   {
-   "id": 5808950,
-   "title": "Card Lands",
+   "id": 5775100,
+   "title": "Depositional: A geology puzzle sim",
    "usd": 4.99,
    "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 176,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5808950/header.jpg"
+   "hue": 97,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5775100/header.jpg"
   },
   {
    "id": 5811070,
@@ -4800,16 +4785,6 @@
    "genre": "Action",
    "hue": 109,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5811070/header.jpg"
-  },
-  {
-   "id": 5843540,
-   "title": "Big Push",
-   "usd": 1.99,
-   "usdNormal": 1.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 82,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5843540/header.jpg"
   }
  ]
 }
