@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:28:14.258Z",
+ "updated": "2026-12-29T09:59:24.297Z",
  "rate": 333.52,
  "games": [
   {
@@ -2164,16 +2164,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4366,6 +4356,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120290/header.jpg"
   },
   {
+   "id": 3120300,
+   "title": "3D PUZZLE - Pizza Shop 1",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 69,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120300/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4388,15 +4388,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 1144200,
-   "title": "Ready or Not",
-   "usd": 19.99,
-   "usdNormal": 49.99,
+   "id": 266410,
+   "title": "iRacing",
+   "usd": 4.63,
+   "usdNormal": 11.59,
    "off": 60,
    "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 123,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1144200/header.jpg"
+   "genre": "Racing",
+   "hue": 79,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
   },
   {
    "id": 4095500,
@@ -4421,17 +4421,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 5308370,
-   "title": "EVERYONE SAYS B",
-   "usd": 0.59,
-   "usdNormal": 0.99,
-   "off": 40,
-   "endsAt": 1799085614000,
-   "genre": "Action",
-   "hue": 223,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5308370/header.jpg"
-  },
-  {
    "id": 5771360,
    "title": "Seam of the Abyss",
    "usd": 5.99,
@@ -4452,17 +4441,6 @@
    "genre": "Action",
    "hue": 72,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3164500/header.jpg"
-  },
-  {
-   "id": 5073470,
-   "title": "Tactical Tile Breaker Incremental",
-   "usd": 4.11,
-   "usdNormal": 6.63,
-   "off": 38,
-   "endsAt": 1799690454000,
-   "genre": "Action",
-   "hue": 1,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5073470/header.jpg"
   },
   {
    "id": 1086940,
@@ -4487,28 +4465,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 4435490,
-   "title": "Call of Duty®: Modern Warfare® 4",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
-   "id": 2406770,
-   "title": "Bodycam",
-   "usd": 24.99,
-   "usdNormal": 33.32,
-   "off": 25,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 149,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
-  },
-  {
    "id": 4074400,
    "title": "Ekoman",
    "usd": 11.24,
@@ -4518,17 +4474,6 @@
    "genre": "Action",
    "hue": 33,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4074400/header.jpg"
-  },
-  {
-   "id": 5685280,
-   "title": "GLOOPRESS",
-   "usd": 2.24,
-   "usdNormal": 2.99,
-   "off": 25,
-   "endsAt": 1799690430000,
-   "genre": "Action",
-   "hue": 350,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5685280/header.jpg"
   },
   {
    "id": 5783190,
@@ -4542,6 +4487,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5783190/header.jpg"
   },
   {
+   "id": 2406770,
+   "title": "Bodycam",
+   "usd": 24.99,
+   "usdNormal": 33.32,
+   "off": 25,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 149,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
+  },
+  {
    "id": 4560870,
    "title": "ガッチャ！サバイバー",
    "usd": 7.19,
@@ -4553,15 +4509,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4560870/header.jpg"
   },
   {
-   "id": 5691790,
-   "title": "Flesh and Ruin",
-   "usd": 3.99,
-   "usdNormal": 4.99,
+   "id": 5797610,
+   "title": "Idle Three Kingdoms",
+   "usd": 4.79,
+   "usdNormal": 5.99,
    "off": 20,
-   "endsAt": 1799085615000,
+   "endsAt": 1799776854000,
    "genre": "Action",
-   "hue": 85,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5691790/header.jpg"
+   "hue": 86,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5797610/header.jpg"
   },
   {
    "id": 5806490,
@@ -4586,28 +4542,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5822120/header.jpg"
   },
   {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "usd": 15.99,
-   "usdNormal": 19.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
-  },
-  {
-   "id": 5335510,
-   "title": "Moon Sweepers",
-   "usd": 7.19,
-   "usdNormal": 8.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 281,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
-  },
-  {
    "id": 2967820,
    "title": "Warriors of Thalyrion",
    "usd": 5.94,
@@ -4630,6 +4564,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5117710/header.jpg"
   },
   {
+   "id": 5464180,
+   "title": "Night Study: Korean Ghost Stories",
+   "usd": 5.94,
+   "usdNormal": 6.99,
+   "off": 15,
+   "endsAt": 1799172014000,
+   "genre": "Action",
+   "hue": 349,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5464180/header.jpg"
+  },
+  {
    "id": 5638800,
    "title": "Oaktop: Board & Card Games",
    "usd": 11.89,
@@ -4641,26 +4586,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5638800/header.jpg"
   },
   {
-   "id": 3660370,
-   "title": "Absorber 2",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 4591530,
+   "title": "Star Colony",
+   "usd": 3.59,
+   "usdNormal": 3.99,
    "off": 10,
-   "endsAt": 1799085617000,
+   "endsAt": 1799085616000,
    "genre": "Action",
-   "hue": 180,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3660370/header.jpg"
-  },
-  {
-   "id": 4900680,
-   "title": "CubeRPG",
-   "usd": 17.09,
-   "usdNormal": 18.99,
-   "off": 10,
-   "endsAt": 1799085659000,
-   "genre": "Action",
-   "hue": 92,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4900680/header.jpg"
+   "hue": 160,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4591530/header.jpg"
   },
   {
    "id": 5117110,
@@ -4685,15 +4619,57 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5603020/header.jpg"
   },
   {
-   "id": 5803840,
-   "title": "10 Billion Mosquitoes",
-   "usd": 2.69,
-   "usdNormal": 2.99,
+   "id": 5804740,
+   "title": "Dome Sweet Dome",
+   "usd": 5.39,
+   "usdNormal": 5.99,
    "off": 10,
-   "endsAt": 1799085654000,
+   "endsAt": 1799431235000,
    "genre": "Action",
-   "hue": 149,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5803840/header.jpg"
+   "hue": 120,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5804740/header.jpg"
+  },
+  {
+   "id": 5810010,
+   "title": "CIRCLE",
+   "usd": 0.89,
+   "usdNormal": 0.99,
+   "off": 10,
+   "endsAt": 1799172016000,
+   "genre": "Action",
+   "hue": 344,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5810010/header.jpg"
+  },
+  {
+   "id": 5817030,
+   "title": "Bus Driving Game: Hamanodai City Bus",
+   "usd": 17.99,
+   "usdNormal": 19.99,
+   "off": 10,
+   "endsAt": 1799172037000,
+   "genre": "Simulation",
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5817030/header.jpg"
+  },
+  {
+   "id": 1202520,
+   "title": "Fallout 1st",
+   "usd": 12.99,
+   "usdNormal": 12.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 269,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202520/header.jpg"
+  },
+  {
+   "id": 1289670,
+   "title": "EA Play",
+   "usd": 5.99,
+   "usdNormal": 5.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 168,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1289670/header.jpg"
   },
   {
    "id": 1675200,
@@ -4706,16 +4682,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
-   "id": 4165890,
-   "title": "Steam Frame",
-   "usd": 1059,
-   "usdNormal": 1059,
-   "off": 0,
-   "genre": "Action",
-   "hue": 333,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165890/header.jpg"
-  },
-  {
    "id": 4165910,
    "title": "Steam Machine",
    "usd": 1049,
@@ -4724,16 +4690,6 @@
    "genre": "Action",
    "hue": 71,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
-  },
-  {
-   "id": 5478930,
-   "title": "Mutant Farm",
-   "usd": 3.99,
-   "usdNormal": 3.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 251,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5478930/header.jpg"
   },
   {
    "id": 5662810,
@@ -4754,16 +4710,6 @@
    "genre": "Action",
    "hue": 305,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5669330/header.jpg"
-  },
-  {
-   "id": 5686660,
-   "title": "Is It Organic? - Market Stall Sim",
-   "usd": 5.99,
-   "usdNormal": 5.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 219,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5686660/header.jpg"
   },
   {
    "id": 5716070,
@@ -4794,6 +4740,16 @@
    "genre": "Action",
    "hue": 331,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5767800/header.jpg"
+  },
+  {
+   "id": 5795360,
+   "title": "Kynterra",
+   "usd": 10.99,
+   "usdNormal": 10.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 192,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5795360/header.jpg"
   }
  ]
 }
