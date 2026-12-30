@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-30T13:02:13.628Z",
+ "updated": "2026-12-30T15:57:05.700Z",
  "rate": 333.89,
  "games": [
+  {
+   "id": 100702953,
+   "title": "Mystery Game 16 - Holiday Sale 2026",
+   "genre": "Adventure",
+   "plat": "Epic",
+   "sale": 0,
+   "normal": 0,
+   "hue": 338,
+   "rating": 0,
+   "upcoming": true,
+   "endsAt": 1799337600000,
+   "startsAt": 1798732800000,
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "desc": "Mystery Game 16 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/p/[]"
+  },
   {
    "id": 100667978,
    "title": "The Survivalists",
@@ -19,19 +35,19 @@
   },
   {
    "id": 100589914,
-   "title": "Mystery Game 15 - Holiday Sale 2026",
+   "title": "Another Crab's Treasure",
    "genre": "Adventure",
    "plat": "Epic",
    "sale": 0,
    "normal": 0,
-   "hue": 25,
+   "hue": 150,
    "rating": 0,
    "upcoming": true,
    "endsAt": 1798732800000,
    "startsAt": 1798646400000,
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-   "desc": "Mystery Game 15 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/p/[]"
+   "img": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+   "desc": "Another Crab's Treasure",
+   "url": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46"
   },
   {
    "id": 306517,
@@ -1734,6 +1750,51 @@
  ],
  "news": [
   {
+   "id": 200537271,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-30T15:00:00.000Z",
+   "g": {
+    "id": 300067577,
+    "genre": "RPG",
+    "hue": 257
+   }
+  },
+  {
+   "id": 200802686,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-30T14:00:00.000Z",
+   "g": {
+    "id": 300117857,
+    "genre": "Action",
+    "hue": 137
+   }
+  },
+  {
+   "id": 200138891,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-30T14:00:00.000Z",
+   "g": {
+    "id": 300670826,
+    "genre": "Action",
+    "hue": 146
+   }
+  },
+  {
    "id": 200349206,
    "cat": "GUIDE",
    "col": "#ffb347",
@@ -1884,21 +1945,6 @@
    }
   },
   {
-   "id": 200029753,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-29T14:00:00.000Z",
-   "g": {
-    "id": 300424470,
-    "genre": "Action",
-    "hue": 30
-   }
-  },
-  {
    "id": 200794217,
    "cat": "GUIDE",
    "col": "#ffb347",
@@ -1914,48 +1960,18 @@
    }
   },
   {
-   "id": 200884672,
+   "id": 200029753,
    "cat": "NEWS",
    "col": "var(--lime)",
-   "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
+   "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
    "sum": "",
    "nolink": true,
    "src": "PC Gamer",
-   "date": "2026-12-29T13:00:00.000Z",
+   "date": "2026-12-29T14:00:00.000Z",
    "g": {
-    "id": 300161054,
+    "id": 300424470,
     "genre": "Action",
-    "hue": 134
-   }
-  },
-  {
-   "id": 200070364,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-29T12:00:00.000Z",
-   "g": {
-    "id": 300306031,
-    "genre": "Action",
-    "hue": 31
-   }
-  },
-  {
-   "id": 200149300,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The fifth RPS Christmas Cracker 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-29T10:00:00.000Z",
-   "g": {
-    "id": 300847356,
-    "genre": "Action",
-    "hue": 276
+    "hue": 30
    }
   }
  ],
@@ -2159,16 +2175,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4361,6 +4367,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120300/header.jpg"
   },
   {
+   "id": 1912710,
+   "title": "Hidden Post-Apocalyptic Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 233,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912710/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4381,6 +4397,17 @@
    "genre": "Action",
    "hue": 219,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
+  },
+  {
+   "id": 3768760,
+   "title": "007 First Light",
+   "usd": 34.99,
+   "usdNormal": 69.99,
+   "off": 50,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 213,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/header.jpg"
   },
   {
    "id": 3764200,
@@ -4438,17 +4465,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5676230/header.jpg"
   },
   {
-   "id": 2288340,
-   "title": "ACE COMBAT 8: WINGS OF THEVE",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
-  },
-  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4471,15 +4487,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2752030/header.jpg"
   },
   {
-   "id": 3134190,
-   "title": "Way Out",
-   "usd": 1.99,
-   "usdNormal": 2.49,
+   "id": 3932900,
+   "title": "Warrior Is Just Going",
+   "usd": 8.79,
+   "usdNormal": 10.99,
    "off": 20,
-   "endsAt": 1799776844000,
+   "endsAt": 1799258414000,
    "genre": "Action",
-   "hue": 61,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3134190/header.jpg"
+   "hue": 262,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3932900/header.jpg"
   },
   {
    "id": 3956290,
@@ -4493,15 +4509,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3956290/header.jpg"
   },
   {
-   "id": 4593890,
-   "title": "Desktop Planet",
-   "usd": 3.99,
-   "usdNormal": 4.99,
+   "id": 4975450,
+   "title": "Fuse Bead Workshop",
+   "usd": 1.59,
+   "usdNormal": 1.99,
    "off": 20,
-   "endsAt": 1799776853000,
+   "endsAt": 1799863255000,
    "genre": "Action",
-   "hue": 92,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4593890/header.jpg"
+   "hue": 218,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4975450/header.jpg"
   },
   {
    "id": 5675330,
@@ -4548,6 +4564,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5796070/header.jpg"
   },
   {
+   "id": 1203620,
+   "title": "Enshrouded",
+   "usd": 31.99,
+   "usdNormal": 39.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
+  },
+  {
    "id": 1799840,
    "title": "Queen's Domain",
    "usd": 15.99,
@@ -4570,28 +4597,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
   },
   {
-   "id": 5335510,
-   "title": "Moon Sweepers",
-   "usd": 7.19,
-   "usdNormal": 8.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 281,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
-  },
-  {
-   "id": 5270760,
-   "title": "Tetrilaunch",
-   "usd": 2.54,
-   "usdNormal": 2.99,
-   "off": 15,
-   "endsAt": 1799172006000,
-   "genre": "Action",
-   "hue": 261,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5270760/header.jpg"
-  },
-  {
    "id": 5467170,
    "title": "Long March: 25000 Li",
    "usd": 8.49,
@@ -4603,26 +4608,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5467170/header.jpg"
   },
   {
-   "id": 5494700,
-   "title": "Sanity Shooter",
-   "usd": 7.64,
-   "usdNormal": 8.99,
+   "id": 5484230,
+   "title": "BIRDS HUNTING",
+   "usd": 4.24,
+   "usdNormal": 4.99,
    "off": 15,
-   "endsAt": 1799172005000,
-   "genre": "Shooter",
-   "hue": 186,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5494700/header.jpg"
+   "endsAt": 1799863219000,
+   "genre": "Action",
+   "hue": 201,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5484230/header.jpg"
   },
   {
-   "id": 5790860,
-   "title": "TheBanya",
-   "usd": 5.94,
-   "usdNormal": 6.99,
+   "id": 5570120,
+   "title": "Chibi Desk",
+   "usd": 2.37,
+   "usdNormal": 2.79,
    "off": 15,
-   "endsAt": 1799776836000,
+   "endsAt": 1799863213000,
    "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5790860/header.jpg"
+   "hue": 158,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5570120/header.jpg"
   },
   {
    "id": 2623060,
@@ -4741,16 +4746,6 @@
    "genre": "Action",
    "hue": 71,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
-  },
-  {
-   "id": 4419490,
-   "title": "RoundRulet",
-   "usd": 2.99,
-   "usdNormal": 2.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 346,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4419490/header.jpg"
   },
   {
    "id": 5619810,
