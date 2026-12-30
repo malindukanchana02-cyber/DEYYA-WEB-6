@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:07:56.745Z",
+ "updated": "2026-12-30T03:59:59.336Z",
  "rate": 333.89,
  "games": [
   {
@@ -113,6 +113,38 @@
    "desc": "Enjoy total freedom to fight the way you want. Explore 29 massive multiplayer maps and use loads of vehicles, weapons, and gadgets to help you turn up the heat. Every second of battle gets you closer to unlocking tons...",
    "rel": "2020-06-11",
    "url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D"
+  },
+  {
+   "id": 259611,
+   "title": "The Gap",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 1330,
+   "normal": 6670,
+   "hue": 103,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 1670,
+     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 6670,
+     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
+    }
+   ],
+   "lowest": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
+   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
+   "rel": "2023-10-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 75,
@@ -1105,9 +1137,9 @@
      "url": "https://www.cheapshark.com/redirect?dealID=1w0Q%2BGPAAgMe8QP8lFX5TGO8kH%2FQ%2BF5Qmb5K0MYoE%2FU%3D"
     },
     {
-     "store": "IndieGala",
+     "store": "DreamGame",
      "price": 430,
-     "url": "https://www.cheapshark.com/redirect?dealID=T34TShDWMbSgDfcqiX8prXIkeeN9%2FHq2FlIVjP1dwjY%3D"
+     "url": "https://www.cheapshark.com/redirect?dealID=oCiePoNZE7Ez4X3yPvnxaWn9TB5gIarRTaEvo4rG72Y%3D"
     }
    ],
    "lowest": 330,
@@ -1703,33 +1735,6 @@
    "desc": "A conspiracy is welling deep within the stone walls of an ancient castle.The keep’s master is leading its denizens to construct a revolutionary new device made to move the world forward onto a new path of evolution.",
    "rel": "2016-10-31",
    "url": "https://www.cheapshark.com/redirect?dealID=3FFfnBUmi2PARfcIDAWMtXQ4YusXHZ0OB7CV04d4wgc%3D"
-  },
-  {
-   "id": 102642,
-   "title": "Grim Dawn",
-   "genre": "RPG",
-   "plat": "Steam",
-   "sale": 830,
-   "normal": 8340,
-   "hue": 29,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 830,
-     "url": "https://www.cheapshark.com/redirect?dealID=%2BvURJX%2FPIgxP3pVDtO5AtytvWi9HKRVwZqUrjlL00IQ%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 1250,
-     "url": "https://www.cheapshark.com/redirect?dealID=tOm5DCetGb4VgWO9DkBubgnLZajB9LPS9hOuFHWCq9k%3D"
-    }
-   ],
-   "lowest": 830,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/219990/header.jpg",
-   "desc": "Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting...",
-   "rel": "2016-02-25",
-   "url": "https://www.cheapshark.com/redirect?dealID=%2BvURJX%2FPIgxP3pVDtO5AtytvWi9HKRVwZqUrjlL00IQ%3D"
   }
  ],
  "news": [
@@ -4394,6 +4399,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4955600/header.jpg"
   },
   {
+   "id": 1144200,
+   "title": "Ready or Not",
+   "usd": 19.99,
+   "usdNormal": 49.99,
+   "off": 60,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 123,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1144200/header.jpg"
+  },
+  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4414,6 +4430,17 @@
    "genre": "Action",
    "hue": 119,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4637480/header.jpg"
+  },
+  {
+   "id": 5646500,
+   "title": "Love in the Time of Regime Change",
+   "usd": 2.39,
+   "usdNormal": 3.99,
+   "off": 40,
+   "endsAt": 1799776831000,
+   "genre": "Action",
+   "hue": 217,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5646500/header.jpg"
   },
   {
    "id": 5808100,
@@ -4471,6 +4498,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
+   "id": 5669640,
+   "title": "Basement to Mars",
+   "usd": 9.89,
+   "usdNormal": 14.99,
+   "off": 34,
+   "endsAt": 1799776859000,
+   "genre": "Action",
+   "hue": 25,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5669640/header.jpg"
+  },
+  {
    "id": 2900250,
    "title": "The Singer",
    "usd": 5.59,
@@ -4513,6 +4551,28 @@
    "genre": "Action",
    "hue": 272,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5411590/header.jpg"
+  },
+  {
+   "id": 4593890,
+   "title": "Desktop Planet",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1799776853000,
+   "genre": "Action",
+   "hue": 92,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4593890/header.jpg"
+  },
+  {
+   "id": 5119860,
+   "title": "Toast Cat: Scratch & Win",
+   "usd": 2.39,
+   "usdNormal": 2.99,
+   "off": 20,
+   "endsAt": 1799776857000,
+   "genre": "Action",
+   "hue": 57,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5119860/header.jpg"
   },
   {
    "id": 5218790,
@@ -4581,17 +4641,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
   },
   {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "usd": 15.99,
-   "usdNormal": 19.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
-  },
-  {
    "id": 5335510,
    "title": "Moon Sweepers",
    "usd": 7.19,
@@ -4614,15 +4663,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5295920/header.jpg"
   },
   {
-   "id": 5804940,
-   "title": "Off the Wall!",
-   "usd": 3.39,
-   "usdNormal": 3.99,
-   "off": 15,
-   "endsAt": 1799172033000,
+   "id": 4334780,
+   "title": "Hakuroku Game Collection",
+   "usd": 16.19,
+   "usdNormal": 17.99,
+   "off": 10,
+   "endsAt": 1799776825000,
    "genre": "Action",
-   "hue": 247,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5804940/header.jpg"
+   "hue": 246,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4334780/header.jpg"
   },
   {
    "id": 5496360,
@@ -4645,6 +4694,17 @@
    "genre": "Action",
    "hue": 206,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5545000/header.jpg"
+  },
+  {
+   "id": 5584260,
+   "title": "The Last Sentinel",
+   "usd": 11.69,
+   "usdNormal": 12.99,
+   "off": 10,
+   "endsAt": 1799172043000,
+   "genre": "Action",
+   "hue": 119,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5584260/header.jpg"
   },
   {
    "id": 1534460,
@@ -4717,16 +4777,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4994710/header.jpg"
   },
   {
-   "id": 5061700,
-   "title": " Chill Boats: Sailing & Boat Simulator",
-   "usd": 14.99,
-   "usdNormal": 14.99,
-   "off": 0,
-   "genre": "Simulation",
-   "hue": 42,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5061700/header.jpg"
-  },
-  {
    "id": 5617640,
    "title": "Monster Konbini: Tidy-Up",
    "usd": 3.99,
@@ -4737,16 +4787,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5617640/header.jpg"
   },
   {
-   "id": 5652300,
-   "title": "DominoVIP",
-   "usd": 5.99,
-   "usdNormal": 5.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 341,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5652300/header.jpg"
-  },
-  {
    "id": 5664440,
    "title": "Ducky Clicker",
    "usd": 4.99,
@@ -4755,26 +4795,6 @@
    "genre": "Action",
    "hue": 45,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5664440/header.jpg"
-  },
-  {
-   "id": 5781380,
-   "title": "Stretch King",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 354,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5781380/header.jpg"
-  },
-  {
-   "id": 5796290,
-   "title": "Handle With Karma",
-   "usd": 3.69,
-   "usdNormal": 3.69,
-   "off": 0,
-   "genre": "Action",
-   "hue": 158,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5796290/header.jpg"
   }
  ]
 }
