@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:58:57.500Z",
+ "updated": "2026-12-30T21:49:32.757Z",
  "rate": 333.89,
  "games": [
   {
@@ -140,38 +140,6 @@
    "desc": "Enjoy total freedom to fight the way you want. Explore 29 massive multiplayer maps and use loads of vehicles, weapons, and gadgets to help you turn up the heat. Every second of battle gets you closer to unlocking tons...",
    "rel": "2020-06-11",
    "url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D"
-  },
-  {
-   "id": 259611,
-   "title": "The Gap",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 1330,
-   "normal": 6670,
-   "hue": 103,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 1330,
-     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 1670,
-     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
-    },
-    {
-     "store": "Epic Games Store",
-     "price": 6670,
-     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
-    }
-   ],
-   "lowest": 350,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
-   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
-   "rel": "2023-10-19",
-   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 75,
@@ -1740,6 +1708,28 @@
    "desc": "Money Talks. Silence Pays. Prepare to Make a Killing. When assassins from Agent 47's contract agency, The ICA, are eliminated in a series of hits, it seems a larger, more powerful agency has entered the fray. Sensing he...",
    "rel": "2007-03-15",
    "url": "https://www.cheapshark.com/redirect?dealID=2UqLyfZAFXpy7n5Uf9v2xwgCFKdnEQqVLvt6%2FkOSuYg%3D"
+  },
+  {
+   "id": 161365,
+   "title": "Creepy Castle",
+   "genre": "RPG",
+   "plat": "Steam",
+   "sale": 330,
+   "normal": 3340,
+   "hue": 192,
+   "rating": 4.45,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=3FFfnBUmi2PARfcIDAWMtXQ4YusXHZ0OB7CV04d4wgc%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/450440/header.jpg",
+   "desc": "A conspiracy is welling deep within the stone walls of an ancient castle.The keep’s master is leading its denizens to construct a revolutionary new device made to move the world forward onto a new path of evolution.",
+   "rel": "2016-10-31",
+   "url": "https://www.cheapshark.com/redirect?dealID=3FFfnBUmi2PARfcIDAWMtXQ4YusXHZ0OB7CV04d4wgc%3D"
   }
  ],
  "news": [
@@ -1834,21 +1824,6 @@
    }
   },
   {
-   "id": 200138891,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-30T14:00:00.000Z",
-   "g": {
-    "id": 300670826,
-    "genre": "Action",
-    "hue": 146
-   }
-  },
-  {
    "id": 200802686,
    "cat": "GUIDE",
    "col": "#ffb347",
@@ -1861,6 +1836,21 @@
     "id": 300117857,
     "genre": "Action",
     "hue": 137
+   }
+  },
+  {
+   "id": 200138891,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-30T14:00:00.000Z",
+   "g": {
+    "id": 300670826,
+    "genre": "Action",
+    "hue": 146
    }
   },
   {
@@ -4393,28 +4383,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 1450020,
-   "title": "Ellie's Travel Diary",
-   "usd": 4.49,
-   "usdNormal": 8.99,
-   "off": 50,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 24,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1450020/header.jpg"
-  },
-  {
-   "id": 3768760,
-   "title": "007 First Light",
-   "usd": 34.99,
-   "usdNormal": 69.99,
-   "off": 50,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 213,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/header.jpg"
-  },
-  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4492,6 +4460,39 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
+   "id": 4908910,
+   "title": "Smooch King",
+   "usd": 3.89,
+   "usdNormal": 5.99,
+   "off": 35,
+   "endsAt": 1799258414000,
+   "genre": "Action",
+   "hue": 144,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4908910/header.jpg"
+  },
+  {
+   "id": 5620780,
+   "title": "The Time the Ice Melts",
+   "usd": 11.69,
+   "usdNormal": 17.99,
+   "off": 35,
+   "endsAt": 1799863222000,
+   "genre": "Action",
+   "hue": 211,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5620780/header.jpg"
+  },
+  {
+   "id": 4465100,
+   "title": "Totally Screwed Road Crew",
+   "usd": 5.35,
+   "usdNormal": 7.99,
+   "off": 33,
+   "endsAt": 1799863216000,
+   "genre": "Action",
+   "hue": 325,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4465100/header.jpg"
+  },
+  {
    "id": 4435490,
    "title": "Call of Duty®: Modern Warfare® 4",
    "usd": 48.99,
@@ -4501,6 +4502,28 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
+  },
+  {
+   "id": 4700040,
+   "title": "Fugi",
+   "usd": 3.49,
+   "usdNormal": 4.99,
+   "off": 30,
+   "endsAt": 1799258432000,
+   "genre": "Action",
+   "hue": 65,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4700040/header.jpg"
+  },
+  {
+   "id": 5446560,
+   "title": "Tree Wreckers",
+   "usd": 9.79,
+   "usdNormal": 13.99,
+   "off": 30,
+   "endsAt": 1799863204000,
+   "genre": "Action",
+   "hue": 278,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5446560/header.jpg"
   },
   {
    "id": 5602790,
@@ -4547,17 +4570,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5545420/header.jpg"
   },
   {
-   "id": 3932900,
-   "title": "Warrior Is Just Going",
-   "usd": 8.79,
-   "usdNormal": 10.99,
-   "off": 20,
-   "endsAt": 1799258414000,
-   "genre": "Action",
-   "hue": 262,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3932900/header.jpg"
-  },
-  {
    "id": 4843260,
    "title": "Crown of Debt",
    "usd": 2.39,
@@ -4578,28 +4590,6 @@
    "genre": "Action",
    "hue": 218,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4975450/header.jpg"
-  },
-  {
-   "id": 5543460,
-   "title": "BladeSplit",
-   "usd": 7.99,
-   "usdNormal": 9.99,
-   "off": 20,
-   "endsAt": 1799863253000,
-   "genre": "Action",
-   "hue": 234,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5543460/header.jpg"
-  },
-  {
-   "id": 5656020,
-   "title": "EMA: Showdown",
-   "usd": 7.19,
-   "usdNormal": 8.99,
-   "off": 20,
-   "endsAt": 1799258415000,
-   "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5656020/header.jpg"
   },
   {
    "id": 5762760,
@@ -4646,6 +4636,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
   },
   {
+   "id": 5335510,
+   "title": "Moon Sweepers",
+   "usd": 7.19,
+   "usdNormal": 8.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 281,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
+  },
+  {
+   "id": 2404240,
+   "title": "Lost Soul",
+   "usd": 5.09,
+   "usdNormal": 5.99,
+   "off": 15,
+   "endsAt": 1799258428000,
+   "genre": "Action",
+   "hue": 207,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2404240/header.jpg"
+  },
+  {
    "id": 5439270,
    "title": "PC Market Simulator",
    "usd": 3.39,
@@ -4657,48 +4669,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5439270/header.jpg"
   },
   {
-   "id": 5484230,
-   "title": "BIRDS HUNTING",
-   "usd": 4.24,
-   "usdNormal": 4.99,
-   "off": 15,
-   "endsAt": 1799863219000,
-   "genre": "Action",
-   "hue": 201,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5484230/header.jpg"
-  },
-  {
-   "id": 5570120,
-   "title": "Chibi Desk",
-   "usd": 2.37,
-   "usdNormal": 2.79,
-   "off": 15,
-   "endsAt": 1799863213000,
-   "genre": "Action",
-   "hue": 158,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5570120/header.jpg"
-  },
-  {
-   "id": 5819400,
-   "title": "Break Crush",
+   "id": 5631780,
+   "title": "Remaindr",
    "usd": 5.94,
    "usdNormal": 6.99,
    "off": 15,
-   "endsAt": 1799863252000,
+   "endsAt": 1799258445000,
    "genre": "Action",
-   "hue": 338,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5819400/header.jpg"
+   "hue": 2,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5631780/header.jpg"
   },
   {
-   "id": 5244320,
-   "title": "The Infinite Tower",
+   "id": 5644720,
+   "title": "Mechapede",
    "usd": 7.19,
    "usdNormal": 7.99,
    "off": 10,
-   "endsAt": 1799258438000,
+   "endsAt": 1799863223000,
    "genre": "Action",
-   "hue": 148,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5244320/header.jpg"
+   "hue": 234,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5644720/header.jpg"
+  },
+  {
+   "id": 5667530,
+   "title": "Skyisle Chaos",
+   "usd": 1.79,
+   "usdNormal": 1.99,
+   "off": 10,
+   "endsAt": 1799863206000,
+   "genre": "Action",
+   "hue": 132,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5667530/header.jpg"
   },
   {
    "id": 5705460,
@@ -4710,17 +4711,6 @@
    "genre": "Action",
    "hue": 289,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5705460/header.jpg"
-  },
-  {
-   "id": 5819180,
-   "title": "Android Fuck Machine Simulator",
-   "usd": 6.29,
-   "usdNormal": 6.99,
-   "off": 10,
-   "endsAt": 1799863218000,
-   "genre": "Simulation",
-   "hue": 67,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5819180/header.jpg"
   },
   {
    "id": 1675200,
@@ -4773,16 +4763,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4543760/header.jpg"
   },
   {
-   "id": 4552590,
-   "title": "Was Silence",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 58,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4552590/header.jpg"
-  },
-  {
    "id": 5217150,
    "title": "King's Descent",
    "usd": 4.99,
@@ -4793,6 +4773,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5217150/header.jpg"
   },
   {
+   "id": 5354540,
+   "title": "Isolation Dolphin Tank",
+   "usd": 10,
+   "usdNormal": 10,
+   "off": 0,
+   "genre": "Action",
+   "hue": 6,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5354540/header.jpg"
+  },
+  {
    "id": 5799670,
    "title": "Wrong Funeral",
    "usd": 5.99,
@@ -4801,6 +4791,26 @@
    "genre": "Action",
    "hue": 236,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5799670/header.jpg"
+  },
+  {
+   "id": 5936560,
+   "title": "Automobilista 2 - Circuit du Mans 1971",
+   "usd": 6.99,
+   "usdNormal": 6.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 359,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5936560/header.jpg"
+  },
+  {
+   "id": 5936580,
+   "title": "Automobilista 2 - Historical Endurance Pack Pt3",
+   "usd": 5.99,
+   "usdNormal": 5.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 233,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5936580/header.jpg"
   }
  ]
 }
