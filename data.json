@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:15:16.411Z",
+ "updated": "2026-12-30T09:55:44.931Z",
  "rate": 333.89,
  "games": [
   {
@@ -140,6 +140,38 @@
    "desc": "Enjoy total freedom to fight the way you want. Explore 29 massive multiplayer maps and use loads of vehicles, weapons, and gadgets to help you turn up the heat. Every second of battle gets you closer to unlocking tons...",
    "rel": "2020-06-11",
    "url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D"
+  },
+  {
+   "id": 259611,
+   "title": "The Gap",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 500,
+   "normal": 6670,
+   "hue": 103,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 500,
+     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 1670,
+     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 6670,
+     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
+    }
+   ],
+   "lowest": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
+   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
+   "rel": "2023-10-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 75,
@@ -1708,28 +1740,6 @@
    "desc": "Money Talks. Silence Pays. Prepare to Make a Killing. When assassins from Agent 47's contract agency, The ICA, are eliminated in a series of hits, it seems a larger, more powerful agency has entered the fray. Sensing he...",
    "rel": "2007-03-15",
    "url": "https://www.cheapshark.com/redirect?dealID=2UqLyfZAFXpy7n5Uf9v2xwgCFKdnEQqVLvt6%2FkOSuYg%3D"
-  },
-  {
-   "id": 161365,
-   "title": "Creepy Castle",
-   "genre": "RPG",
-   "plat": "Steam",
-   "sale": 330,
-   "normal": 3340,
-   "hue": 192,
-   "rating": 4.45,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 330,
-     "url": "https://www.cheapshark.com/redirect?dealID=3FFfnBUmi2PARfcIDAWMtXQ4YusXHZ0OB7CV04d4wgc%3D"
-    }
-   ],
-   "lowest": 330,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/450440/header.jpg",
-   "desc": "A conspiracy is welling deep within the stone walls of an ancient castle.The keep’s master is leading its denizens to construct a revolutionary new device made to move the world forward onto a new path of evolution.",
-   "rel": "2016-10-31",
-   "url": "https://www.cheapshark.com/redirect?dealID=3FFfnBUmi2PARfcIDAWMtXQ4YusXHZ0OB7CV04d4wgc%3D"
   }
  ],
  "news": [
@@ -1854,21 +1864,6 @@
    }
   },
   {
-   "id": 200794217,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-29T14:00:00.000Z",
-   "g": {
-    "id": 300761473,
-    "genre": "Action",
-    "hue": 73
-   }
-  },
-  {
    "id": 200029753,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1881,6 +1876,21 @@
     "id": 300424470,
     "genre": "Action",
     "hue": 30
+   }
+  },
+  {
+   "id": 200794217,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-29T14:00:00.000Z",
+   "g": {
+    "id": 300761473,
+    "genre": "Action",
+    "hue": 73
    }
   },
   {
@@ -4482,6 +4492,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
+   "id": 2288340,
+   "title": "ACE COMBAT 8: WINGS OF THEVE",
+   "usd": 48.99,
+   "usdNormal": 69.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 318,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
+  },
+  {
    "id": 2406770,
    "title": "Bodycam",
    "usd": 24.99,
@@ -4504,6 +4525,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5099290/header.jpg"
   },
   {
+   "id": 2752030,
+   "title": "Sanctuary of Beasts",
+   "usd": 7.19,
+   "usdNormal": 8.99,
+   "off": 20,
+   "endsAt": 1799863242000,
+   "genre": "Action",
+   "hue": 297,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2752030/header.jpg"
+  },
+  {
    "id": 3134190,
    "title": "Way Out",
    "usd": 1.99,
@@ -4513,6 +4545,17 @@
    "genre": "Action",
    "hue": 61,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3134190/header.jpg"
+  },
+  {
+   "id": 3956290,
+   "title": "Toys for the FX Artist",
+   "usd": 4.79,
+   "usdNormal": 5.99,
+   "off": 20,
+   "endsAt": 1799863218000,
+   "genre": "Action",
+   "hue": 308,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3956290/header.jpg"
   },
   {
    "id": 4885410,
@@ -4548,17 +4591,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5218790/header.jpg"
   },
   {
-   "id": 5384840,
-   "title": "Zombie Siege",
-   "usd": 4.79,
-   "usdNormal": 5.99,
-   "off": 20,
-   "endsAt": 1799776813000,
-   "genre": "Horror",
-   "hue": 75,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5384840/header.jpg"
-  },
-  {
    "id": 5650810,
    "title": "Return 0: The Awakening",
    "usd": 7.99,
@@ -4581,6 +4613,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5698260/header.jpg"
   },
   {
+   "id": 5786590,
+   "title": "Frog Record",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1799863252000,
+   "genre": "Action",
+   "hue": 189,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5786590/header.jpg"
+  },
+  {
+   "id": 5796070,
+   "title": "So You're the Plant Director？",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1799258425000,
+   "genre": "Action",
+   "hue": 230,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5796070/header.jpg"
+  },
+  {
    "id": 1799840,
    "title": "Queen's Domain",
    "usd": 15.99,
@@ -4590,17 +4644,6 @@
    "genre": "Action",
    "hue": 166,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
-  },
-  {
-   "id": 5335510,
-   "title": "Moon Sweepers",
-   "usd": 7.19,
-   "usdNormal": 8.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 281,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
    "id": 5270760,
@@ -4645,6 +4688,17 @@
    "genre": "Action",
    "hue": 246,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4334780/header.jpg"
+  },
+  {
+   "id": 5019710,
+   "title": "Before the Song Falls",
+   "usd": 8.09,
+   "usdNormal": 8.99,
+   "off": 10,
+   "endsAt": 1799258458000,
+   "genre": "Action",
+   "hue": 293,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5019710/header.jpg"
   },
   {
    "id": 5044990,
@@ -4701,6 +4755,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675200/header.jpg"
   },
   {
+   "id": 4165870,
+   "title": "Steam Controller",
+   "usd": 99,
+   "usdNormal": 99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 100,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165870/header.jpg"
+  },
+  {
    "id": 4165890,
    "title": "Steam Frame",
    "usd": 1059,
@@ -4729,36 +4793,6 @@
    "genre": "Action",
    "hue": 346,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4419490/header.jpg"
-  },
-  {
-   "id": 4464150,
-   "title": "METROMAGE",
-   "usd": 2.99,
-   "usdNormal": 2.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 163,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4464150/header.jpg"
-  },
-  {
-   "id": 4643030,
-   "title": "Paradise Shore - Alcaia",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 192,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4643030/header.jpg"
-  },
-  {
-   "id": 4994710,
-   "title": "Geometry Run",
-   "usd": 4.99,
-   "usdNormal": 4.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 181,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4994710/header.jpg"
   }
  ]
 }
