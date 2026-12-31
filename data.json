@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T21:49:32.757Z",
- "rate": 333.89,
+ "updated": "2026-12-31T01:05:26.910Z",
+ "rate": 333.82,
  "games": [
   {
    "id": 100702953,
@@ -120,6 +120,38 @@
    "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D"
   },
   {
+   "id": 259611,
+   "title": "The Gap",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 1330,
+   "normal": 6670,
+   "hue": 103,
+   "rating": 4.7,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 1330,
+     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 1670,
+     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 6670,
+     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
+    }
+   ],
+   "lowest": 350,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
+   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
+   "rel": "2023-10-19",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
+  },
+  {
    "id": 1684,
    "title": "Battlefield 3",
    "genre": "Action",
@@ -147,7 +179,7 @@
    "genre": "Adventure",
    "plat": "Steam",
    "sale": 660,
-   "normal": 3340,
+   "normal": 3330,
    "hue": 326,
    "rating": 4.8,
    "offers": [
@@ -287,7 +319,7 @@
    "genre": "Shooter",
    "plat": "Steam",
    "sale": 660,
-   "normal": 3340,
+   "normal": 3330,
    "hue": 328,
    "rating": 4.85,
    "offers": [
@@ -405,7 +437,7 @@
    "genre": "Adventure",
    "plat": "Steam",
    "sale": 660,
-   "normal": 3340,
+   "normal": 3330,
    "hue": 22,
    "rating": 4.9,
    "offers": [
@@ -508,7 +540,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 400,
-   "normal": 5010,
+   "normal": 5000,
    "hue": 156,
    "rating": 4.65,
    "offers": [
@@ -519,7 +551,7 @@
     },
     {
      "store": "Gamesplanet",
-     "price": 5010,
+     "price": 5000,
      "url": "https://www.cheapshark.com/redirect?dealID=CdqCIlYM7hS74A7gasnXNFYEfDmfQMxNU9KlZX9ibYQ%3D"
     }
    ],
@@ -698,7 +730,7 @@
     },
     {
      "store": "GameBillet",
-     "price": 5610,
+     "price": 5600,
      "url": "https://www.cheapshark.com/redirect?dealID=BvT8OhZrctaeov6sILtY4koD9ZiZx6PO%2F%2Fc250gq6D4%3D"
     },
     {
@@ -885,7 +917,7 @@
     },
     {
      "store": "Fanatical",
-     "price": 1070,
+     "price": 1060,
      "url": "https://www.cheapshark.com/redirect?dealID=sydEo6waoMDxxNgrUl04MnEntodqKGH6NCgUkBCtObU%3D"
     }
    ],
@@ -923,7 +955,7 @@
    "genre": "Strategy",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 5010,
+   "normal": 5000,
    "hue": 14,
    "rating": 4.7,
    "offers": [
@@ -945,7 +977,7 @@
    "genre": "RPG",
    "plat": "GOG",
    "sale": 500,
-   "normal": 5010,
+   "normal": 5000,
    "hue": 127,
    "rating": 4.55,
    "offers": [
@@ -961,7 +993,7 @@
     },
     {
      "store": "GamersGate",
-     "price": 5010,
+     "price": 5000,
      "url": "https://www.cheapshark.com/redirect?dealID=otsknO0ePr8%2Bgnf9yAua1bi6D9bmStzY8Vb8Ackw9LY%3D"
     }
    ],
@@ -1181,7 +1213,7 @@
    "genre": "Adventure",
    "plat": "Steam",
    "sale": 500,
-   "normal": 5010,
+   "normal": 5000,
    "hue": 143,
    "rating": 4.55,
    "offers": [
@@ -1410,7 +1442,7 @@
    "genre": "Action",
    "plat": "GameBillet",
    "sale": 400,
-   "normal": 5010,
+   "normal": 5000,
    "hue": 204,
    "rating": 4.4,
    "offers": [
@@ -1560,7 +1592,7 @@
    "genre": "Action",
    "plat": "GameBillet",
    "sale": 720,
-   "normal": 3340,
+   "normal": 3330,
    "hue": 140,
    "rating": 3.95,
    "offers": [
@@ -1650,14 +1682,14 @@
    "title": "Control Ultimate Edition",
    "genre": "Adventure",
    "plat": "GameBillet",
-   "sale": 1130,
+   "sale": 1120,
    "normal": 13350,
    "hue": 314,
    "rating": 4.4,
    "offers": [
     {
      "store": "GameBillet",
-     "price": 1130,
+     "price": 1120,
      "url": "https://www.cheapshark.com/redirect?dealID=OONiF331%2FY%2FJ5L0WI0QS%2F59RqU%2BK7AdIrv7UOnDvQXs%3D"
     },
     {
@@ -1683,7 +1715,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 330,
-   "normal": 3340,
+   "normal": 3330,
    "hue": 293,
    "rating": 4.7,
    "offers": [
@@ -1699,7 +1731,7 @@
     },
     {
      "store": "GreenManGaming",
-     "price": 3340,
+     "price": 3330,
      "url": "https://www.cheapshark.com/redirect?dealID=suoLZ7dpxNkzJceRENOCjNrw8Z5FaRszPApZbMk6aqg%3D"
     }
    ],
@@ -1708,31 +1740,24 @@
    "desc": "Money Talks. Silence Pays. Prepare to Make a Killing. When assassins from Agent 47's contract agency, The ICA, are eliminated in a series of hits, it seems a larger, more powerful agency has entered the fray. Sensing he...",
    "rel": "2007-03-15",
    "url": "https://www.cheapshark.com/redirect?dealID=2UqLyfZAFXpy7n5Uf9v2xwgCFKdnEQqVLvt6%2FkOSuYg%3D"
-  },
-  {
-   "id": 161365,
-   "title": "Creepy Castle",
-   "genre": "RPG",
-   "plat": "Steam",
-   "sale": 330,
-   "normal": 3340,
-   "hue": 192,
-   "rating": 4.45,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 330,
-     "url": "https://www.cheapshark.com/redirect?dealID=3FFfnBUmi2PARfcIDAWMtXQ4YusXHZ0OB7CV04d4wgc%3D"
-    }
-   ],
-   "lowest": 330,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/450440/header.jpg",
-   "desc": "A conspiracy is welling deep within the stone walls of an ancient castle.The keep’s master is leading its denizens to construct a revolutionary new device made to move the world forward onto a new path of evolution.",
-   "rel": "2016-10-31",
-   "url": "https://www.cheapshark.com/redirect?dealID=3FFfnBUmi2PARfcIDAWMtXQ4YusXHZ0OB7CV04d4wgc%3D"
   }
  ],
  "news": [
+  {
+   "id": 200574325,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-30T23:15:21.000Z",
+   "g": {
+    "id": 300857698,
+    "genre": "Action",
+    "hue": 178
+   }
+  },
   {
    "id": 200512526,
    "cat": "NEWS",
@@ -1942,21 +1967,6 @@
     "genre": "Action",
     "hue": 236
    }
-  },
-  {
-   "id": 200761243,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "GTA 6 just made me love Crimson Desert even more",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-29T18:00:00.000Z",
-   "g": {
-    "id": 300803748,
-    "genre": "Action",
-    "hue": 228
-   }
   }
  ],
  "keys": [
@@ -2159,16 +2169,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4361,6 +4361,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120300/header.jpg"
   },
   {
+   "id": 1912710,
+   "title": "Hidden Post-Apocalyptic Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 233,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912710/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4405,26 +4415,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4228330/header.jpg"
   },
   {
-   "id": 4344230,
-   "title": "Shurigatto",
-   "usd": 4.79,
-   "usdNormal": 7.99,
-   "off": 40,
-   "endsAt": 1799863236000,
-   "genre": "Action",
-   "hue": 326,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4344230/header.jpg"
-  },
-  {
-   "id": 5481880,
-   "title": "Plastic Noodles: Connector",
+   "id": 5820590,
+   "title": "3D Classics - 21 in 1",
    "usd": 5.99,
    "usdNormal": 9.99,
    "off": 40,
-   "endsAt": 1799863217000,
+   "endsAt": 1799863234000,
    "genre": "Action",
-   "hue": 195,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5481880/header.jpg"
+   "hue": 76,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5820590/header.jpg"
+  },
+  {
+   "id": 5827950,
+   "title": "Nuclekern The Great Shredding",
+   "usd": 8.99,
+   "usdNormal": 14.99,
+   "off": 40,
+   "endsAt": 1799863234000,
+   "genre": "Action",
+   "hue": 331,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5827950/header.jpg"
+  },
+  {
+   "id": 3164500,
+   "title": "Schedule I",
+   "usd": 11.99,
+   "usdNormal": 19.99,
+   "off": 40,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 72,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3164500/header.jpg"
   },
   {
    "id": 5225570,
@@ -4471,15 +4492,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4908910/header.jpg"
   },
   {
-   "id": 5620780,
-   "title": "The Time the Ice Melts",
-   "usd": 11.69,
-   "usdNormal": 17.99,
+   "id": 5837560,
+   "title": "Pulse",
+   "usd": 3.18,
+   "usdNormal": 4.9,
    "off": 35,
-   "endsAt": 1799863222000,
+   "endsAt": 1799258411000,
    "genre": "Action",
-   "hue": 211,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5620780/header.jpg"
+   "hue": 161,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5837560/header.jpg"
   },
   {
    "id": 4465100,
@@ -4515,17 +4536,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4700040/header.jpg"
   },
   {
-   "id": 5446560,
-   "title": "Tree Wreckers",
-   "usd": 9.79,
-   "usdNormal": 13.99,
-   "off": 30,
-   "endsAt": 1799863204000,
-   "genre": "Action",
-   "hue": 278,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5446560/header.jpg"
-  },
-  {
    "id": 5602790,
    "title": "An Incremental Game About Poo",
    "usd": 3.49,
@@ -4559,6 +4569,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
+   "id": 3429250,
+   "title": "Uagi-Saba 2",
+   "usd": 14.99,
+   "usdNormal": 19.99,
+   "off": 25,
+   "endsAt": 1799258439000,
+   "genre": "Action",
+   "hue": 134,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3429250/header.jpg"
+  },
+  {
    "id": 5545420,
    "title": "Selling Bro Simulator",
    "usd": 11.24,
@@ -4568,6 +4589,17 @@
    "genre": "Simulation",
    "hue": 35,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5545420/header.jpg"
+  },
+  {
+   "id": 3871030,
+   "title": "Necromancer",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1799258451000,
+   "genre": "Action",
+   "hue": 191,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3871030/header.jpg"
   },
   {
    "id": 4843260,
@@ -4581,26 +4613,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4843260/header.jpg"
   },
   {
-   "id": 4975450,
-   "title": "Fuse Bead Workshop",
-   "usd": 1.59,
-   "usdNormal": 1.99,
+   "id": 5685240,
+   "title": "The Beauty's Plan - Mahjong",
+   "usd": 2.39,
+   "usdNormal": 2.99,
    "off": 20,
-   "endsAt": 1799863255000,
+   "endsAt": 1799258443000,
    "genre": "Action",
-   "hue": 218,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4975450/header.jpg"
+   "hue": 289,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5685240/header.jpg"
   },
   {
-   "id": 5762760,
-   "title": "Flake It Till You Make It",
-   "usd": 4.79,
-   "usdNormal": 5.99,
+   "id": 5828240,
+   "title": "Those damn HEROES!",
+   "usd": 7.99,
+   "usdNormal": 9.99,
    "off": 20,
-   "endsAt": 1799863234000,
+   "endsAt": 1799258434000,
    "genre": "Action",
-   "hue": 163,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5762760/header.jpg"
+   "hue": 114,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5828240/header.jpg"
   },
   {
    "id": 1203620,
@@ -4623,17 +4655,6 @@
    "genre": "Action",
    "hue": 166,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
-  },
-  {
-   "id": 3321460,
-   "title": "Crimson Desert Enhanced",
-   "usd": 55.99,
-   "usdNormal": 69.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 80,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
   },
   {
    "id": 5335510,
@@ -4680,17 +4701,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5631780/header.jpg"
   },
   {
-   "id": 5644720,
-   "title": "Mechapede",
-   "usd": 7.19,
-   "usdNormal": 7.99,
-   "off": 10,
-   "endsAt": 1799863223000,
-   "genre": "Action",
-   "hue": 234,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5644720/header.jpg"
-  },
-  {
    "id": 5667530,
    "title": "Skyisle Chaos",
    "usd": 1.79,
@@ -4700,17 +4710,6 @@
    "genre": "Action",
    "hue": 132,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5667530/header.jpg"
-  },
-  {
-   "id": 5705460,
-   "title": "Prepackaged Food Industry",
-   "usd": 8.99,
-   "usdNormal": 9.99,
-   "off": 10,
-   "endsAt": 1799258428000,
-   "genre": "Action",
-   "hue": 289,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5705460/header.jpg"
   },
   {
    "id": 1675200,
@@ -4753,14 +4752,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4387550/header.jpg"
   },
   {
-   "id": 4543760,
-   "title": "Who's My Manito?",
-   "usd": 13.99,
-   "usdNormal": 13.99,
+   "id": 5047900,
+   "title": "SunaBox - The Particle Sandbox That Remembers",
+   "usd": 4.99,
+   "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 167,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4543760/header.jpg"
+   "hue": 44,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5047900/header.jpg"
   },
   {
    "id": 5217150,
@@ -4771,16 +4770,6 @@
    "genre": "Action",
    "hue": 37,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5217150/header.jpg"
-  },
-  {
-   "id": 5354540,
-   "title": "Isolation Dolphin Tank",
-   "usd": 10,
-   "usdNormal": 10,
-   "off": 0,
-   "genre": "Action",
-   "hue": 6,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5354540/header.jpg"
   },
   {
    "id": 5799670,
