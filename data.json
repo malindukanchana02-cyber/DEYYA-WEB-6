@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:59:18.751Z",
+ "updated": "2026-12-31T07:18:10.046Z",
  "rate": 333.82,
  "games": [
   {
@@ -1555,38 +1555,6 @@
    "url": "https://www.cheapshark.com/redirect?dealID=Hli8KbDatTjYjj%2BjpnfUuVKjxPwQPmblW1llCXyMMmU%3D"
   },
   {
-   "id": 318721,
-   "title": "Last Man Sitting",
-   "genre": "Action",
-   "plat": "GameBillet",
-   "sale": 720,
-   "normal": 3330,
-   "hue": 140,
-   "rating": 3.95,
-   "offers": [
-    {
-     "store": "GameBillet",
-     "price": 720,
-     "url": "https://www.cheapshark.com/redirect?dealID=MxbcN1Wl2PrGnxWvGCg0VQV9q%2BBYECIBTq8NcFN%2F2J4%3D"
-    },
-    {
-     "store": "GreenManGaming",
-     "price": 730,
-     "url": "https://www.cheapshark.com/redirect?dealID=kE5Gkv%2B9LYf6FF7OpMYG8v%2FPmWwZYj0LugiNuxeF8u4%3D"
-    },
-    {
-     "store": "Fanatical",
-     "price": 730,
-     "url": "https://www.cheapshark.com/redirect?dealID=wHStkrqLG0zhXUfDrt4D4WjXvPaukHZZfTrZFB4nqdU%3D"
-    }
-   ],
-   "lowest": 670,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/774291/header.jpg",
-   "desc": "Shoot, hack and grind your way through waves of sentient office appliances in Megabonk-like roguelite action. Level up, unlock upgrades and play in singleplayer or up to 4-player coop while 360 no-scoping on an office...",
-   "rel": "2026-03-31",
-   "url": "https://www.cheapshark.com/redirect?dealID=MxbcN1Wl2PrGnxWvGCg0VQV9q%2BBYECIBTq8NcFN%2F2J4%3D"
-  },
-  {
    "id": 234880,
    "title": "Chorus",
    "genre": "Shooter",
@@ -1619,33 +1587,6 @@
    "url": "https://www.cheapshark.com/redirect?dealID=JmTGuQGecpYUOTJZ31%2BNfpwhNu6rZ9%2B3VLR4wdITXNQ%3D"
   },
   {
-   "id": 332562,
-   "title": "The Witcher 3: Wild Hunt  Remastered",
-   "genre": "RPG",
-   "plat": "GOG",
-   "sale": 6670,
-   "normal": 16690,
-   "hue": 255,
-   "rating": 4.8,
-   "offers": [
-    {
-     "store": "GOG",
-     "price": 6670,
-     "url": "https://www.cheapshark.com/redirect?dealID=OR%2BVz0QIAULaNU5tjUdvoTs3iqGm6lodrS%2BXzXvxPXg%3D"
-    },
-    {
-     "store": "Steam",
-     "price": 6670,
-     "url": "https://www.cheapshark.com/redirect?dealID=euqnWBWrNuYJRZcmBvRsrfFRGIoPWUgNODLCgSA%2BDTY%3D"
-    }
-   ],
-   "lowest": 2370,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
-   "desc": "The Witcher 3: Wild Hunt — Remastered modernizes the acclaimed role-playing game with a range of upgrades and enhancements. Become monster slayer for hire Geralt of Rivia and journey across a dark fantasy open world in...",
-   "rel": "2015-05-18",
-   "url": "https://www.cheapshark.com/redirect?dealID=OR%2BVz0QIAULaNU5tjUdvoTs3iqGm6lodrS%2BXzXvxPXg%3D"
-  },
-  {
    "id": 219615,
    "title": "Control Ultimate Edition",
    "genre": "Adventure",
@@ -1676,6 +1617,65 @@
    "desc": "Winner of over 80 awards, CONTROL is a visually stunning third-person action-adventure that will keep you on the edge of your seat.",
    "rel": "2020-08-27",
    "url": "https://www.cheapshark.com/redirect?dealID=OONiF331%2FY%2FJ5L0WI0QS%2F59RqU%2BK7AdIrv7UOnDvQXs%3D"
+  },
+  {
+   "id": 318721,
+   "title": "Last Man Sitting",
+   "genre": "Action",
+   "plat": "GameBillet",
+   "sale": 720,
+   "normal": 3330,
+   "hue": 140,
+   "rating": 3.95,
+   "offers": [
+    {
+     "store": "GameBillet",
+     "price": 720,
+     "url": "https://www.cheapshark.com/redirect?dealID=MxbcN1Wl2PrGnxWvGCg0VQV9q%2BBYECIBTq8NcFN%2F2J4%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 730,
+     "url": "https://www.cheapshark.com/redirect?dealID=kE5Gkv%2B9LYf6FF7OpMYG8v%2FPmWwZYj0LugiNuxeF8u4%3D"
+    },
+    {
+     "store": "Fanatical",
+     "price": 730,
+     "url": "https://www.cheapshark.com/redirect?dealID=wHStkrqLG0zhXUfDrt4D4WjXvPaukHZZfTrZFB4nqdU%3D"
+    }
+   ],
+   "lowest": 670,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/774291/header.jpg",
+   "desc": "Shoot, hack and grind your way through waves of sentient office appliances in Megabonk-like roguelite action. Level up, unlock upgrades and play in singleplayer or up to 4-player coop while 360 no-scoping on an office...",
+   "rel": "2026-03-31",
+   "url": "https://www.cheapshark.com/redirect?dealID=MxbcN1Wl2PrGnxWvGCg0VQV9q%2BBYECIBTq8NcFN%2F2J4%3D"
+  },
+  {
+   "id": 332562,
+   "title": "The Witcher 3: Wild Hunt  Remastered",
+   "genre": "RPG",
+   "plat": "GOG",
+   "sale": 6670,
+   "normal": 16690,
+   "hue": 255,
+   "rating": 4.8,
+   "offers": [
+    {
+     "store": "GOG",
+     "price": 6670,
+     "url": "https://www.cheapshark.com/redirect?dealID=OR%2BVz0QIAULaNU5tjUdvoTs3iqGm6lodrS%2BXzXvxPXg%3D"
+    },
+    {
+     "store": "Steam",
+     "price": 6670,
+     "url": "https://www.cheapshark.com/redirect?dealID=euqnWBWrNuYJRZcmBvRsrfFRGIoPWUgNODLCgSA%2BDTY%3D"
+    }
+   ],
+   "lowest": 2370,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
+   "desc": "The Witcher 3: Wild Hunt — Remastered modernizes the acclaimed role-playing game with a range of upgrades and enhancements. Become monster slayer for hire Geralt of Rivia and journey across a dark fantasy open world in...",
+   "rel": "2015-05-18",
+   "url": "https://www.cheapshark.com/redirect?dealID=OR%2BVz0QIAULaNU5tjUdvoTs3iqGm6lodrS%2BXzXvxPXg%3D"
   },
   {
    "id": 429,
@@ -2159,16 +2159,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4361,6 +4351,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120300/header.jpg"
   },
   {
+   "id": 1912710,
+   "title": "Hidden Post-Apocalyptic Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 233,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912710/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4383,17 +4383,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
-   "id": 1144200,
-   "title": "Ready or Not",
-   "usd": 19.99,
-   "usdNormal": 49.99,
-   "off": 60,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 123,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1144200/header.jpg"
-  },
-  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4405,15 +4394,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 4228330,
-   "title": "WHERE IS MABEL?",
+   "id": 5761900,
+   "title": "Interest Maths",
    "usd": 2.99,
    "usdNormal": 4.99,
    "off": 40,
-   "endsAt": 1799258418000,
+   "endsAt": 1799258451000,
    "genre": "Action",
-   "hue": 327,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4228330/header.jpg"
+   "hue": 141,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5761900/header.jpg"
   },
   {
    "id": 5820590,
@@ -4425,17 +4414,6 @@
    "genre": "Action",
    "hue": 76,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5820590/header.jpg"
-  },
-  {
-   "id": 5827950,
-   "title": "Nuclekern The Great Shredding",
-   "usd": 8.99,
-   "usdNormal": 14.99,
-   "off": 40,
-   "endsAt": 1799863234000,
-   "genre": "Action",
-   "hue": 331,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5827950/header.jpg"
   },
   {
    "id": 3164500,
@@ -4471,28 +4449,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 5837560,
-   "title": "Pulse",
-   "usd": 3.18,
-   "usdNormal": 4.9,
-   "off": 35,
-   "endsAt": 1799258411000,
-   "genre": "Action",
-   "hue": 161,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5837560/header.jpg"
-  },
-  {
-   "id": 4465100,
-   "title": "Totally Screwed Road Crew",
-   "usd": 5.35,
-   "usdNormal": 7.99,
-   "off": 33,
-   "endsAt": 1799863216000,
-   "genre": "Action",
-   "hue": 325,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4465100/header.jpg"
-  },
-  {
    "id": 4435490,
    "title": "Call of Duty®: Modern Warfare® 4",
    "usd": 48.99,
@@ -4502,28 +4458,6 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
-   "id": 4700040,
-   "title": "Fugi",
-   "usd": 3.49,
-   "usdNormal": 4.99,
-   "off": 30,
-   "endsAt": 1799258432000,
-   "genre": "Action",
-   "hue": 65,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4700040/header.jpg"
-  },
-  {
-   "id": 5247310,
-   "title": "Pullshroom",
-   "usd": 0.7,
-   "usdNormal": 1,
-   "off": 30,
-   "endsAt": 1799863214000,
-   "genre": "Action",
-   "hue": 277,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5247310/header.jpg"
   },
   {
    "id": 2406770,
@@ -4559,6 +4493,28 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3429250/header.jpg"
   },
   {
+   "id": 4486230,
+   "title": "Dig n Fight",
+   "usd": 2.99,
+   "usdNormal": 3.99,
+   "off": 25,
+   "endsAt": 1799863206000,
+   "genre": "Action",
+   "hue": 240,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4486230/header.jpg"
+  },
+  {
+   "id": 5099290,
+   "title": "Dub Night Live",
+   "usd": 2.24,
+   "usdNormal": 2.99,
+   "off": 25,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 43,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5099290/header.jpg"
+  },
+  {
    "id": 3871030,
    "title": "Necromancer",
    "usd": 3.99,
@@ -4568,6 +4524,28 @@
    "genre": "Action",
    "hue": 191,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3871030/header.jpg"
+  },
+  {
+   "id": 5685240,
+   "title": "The Beauty's Plan - Mahjong",
+   "usd": 2.39,
+   "usdNormal": 2.99,
+   "off": 20,
+   "endsAt": 1799258443000,
+   "genre": "Action",
+   "hue": 289,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5685240/header.jpg"
+  },
+  {
+   "id": 5809770,
+   "title": "Peghelm",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1799863221000,
+   "genre": "Action",
+   "hue": 224,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5809770/header.jpg"
   },
   {
    "id": 1799840,
@@ -4625,17 +4603,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5626080/header.jpg"
   },
   {
-   "id": 5631780,
-   "title": "Remaindr",
-   "usd": 5.94,
-   "usdNormal": 6.99,
-   "off": 15,
-   "endsAt": 1799258445000,
-   "genre": "Action",
-   "hue": 2,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5631780/header.jpg"
-  },
-  {
    "id": 5813440,
    "title": "Gnome Gnomeson's Shenanigans",
    "usd": 4.24,
@@ -4645,6 +4612,17 @@
    "genre": "Action",
    "hue": 315,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5813440/header.jpg"
+  },
+  {
+   "id": 5819090,
+   "title": "Elemental Glass",
+   "usd": 3.39,
+   "usdNormal": 3.99,
+   "off": 15,
+   "endsAt": 1799258417000,
+   "genre": "Action",
+   "hue": 291,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5819090/header.jpg"
   },
   {
    "id": 5829750,
@@ -4678,17 +4656,6 @@
    "genre": "Action",
    "hue": 243,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4733370/header.jpg"
-  },
-  {
-   "id": 5223840,
-   "title": "Café au Lewd Live! Don't Let Chat Find Out...",
-   "usd": 4.49,
-   "usdNormal": 4.99,
-   "off": 10,
-   "endsAt": 1799863210000,
-   "genre": "Action",
-   "hue": 324,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5223840/header.jpg"
   },
   {
    "id": 5417450,
@@ -4743,6 +4710,36 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
+   "id": 4284760,
+   "title": "The Wicked Isles",
+   "usd": 9,
+   "usdNormal": 9,
+   "off": 0,
+   "genre": "Action",
+   "hue": 352,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4284760/header.jpg"
+  },
+  {
+   "id": 4910080,
+   "title": "Sewer Crawler",
+   "usd": 2.99,
+   "usdNormal": 2.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 198,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4910080/header.jpg"
+  },
+  {
+   "id": 4923200,
+   "title": "The Last Night of Olivia Harrow",
+   "usd": 14.99,
+   "usdNormal": 14.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 81,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4923200/header.jpg"
+  },
+  {
    "id": 5047900,
    "title": "SunaBox - The Particle Sandbox That Remembers",
    "usd": 4.99,
@@ -4773,6 +4770,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5265590/header.jpg"
   },
   {
+   "id": 5289450,
+   "title": "Tower of Sequence",
+   "usd": 0.99,
+   "usdNormal": 0.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 267,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5289450/header.jpg"
+  },
+  {
    "id": 5715710,
    "title": "Dear Sa_",
    "usd": 2.99,
@@ -4781,26 +4788,6 @@
    "genre": "Action",
    "hue": 155,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5715710/header.jpg"
-  },
-  {
-   "id": 5936560,
-   "title": "Automobilista 2 - Circuit du Mans 1971",
-   "usd": 6.99,
-   "usdNormal": 6.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 359,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5936560/header.jpg"
-  },
-  {
-   "id": 5936580,
-   "title": "Automobilista 2 - Historical Endurance Pack Pt3",
-   "usd": 5.99,
-   "usdNormal": 5.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 233,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5936580/header.jpg"
   }
  ]
 }
