@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:57:03.747Z",
+ "updated": "2026-12-31T13:01:29.519Z",
  "rate": 333.82,
  "games": [
   {
@@ -118,38 +118,6 @@
    "desc": "Gather your party and get ready for the kick-ass new version of GameSpot's PC Game of the Year 2014. With hours of new content, new game modes, full voiceovers, split-screen multiplayer, and thousands of improvements,...",
    "rel": "2015-10-27",
    "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D"
-  },
-  {
-   "id": 259611,
-   "title": "The Gap",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 1330,
-   "normal": 6670,
-   "hue": 103,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 1330,
-     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 1670,
-     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
-    },
-    {
-     "store": "Epic Games Store",
-     "price": 6670,
-     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
-    }
-   ],
-   "lowest": 350,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
-   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
-   "rel": "2023-10-19",
-   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 1684,
@@ -1380,6 +1348,33 @@
    "url": "https://www.cheapshark.com/redirect?dealID=z933V0e72mT%2BSu66Mql25DCUsCqnlmsnJLFole9koG0%3D"
   },
   {
+   "id": 144428,
+   "title": "Mirror's Edge Catalyst",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 330,
+   "normal": 6670,
+   "hue": 47,
+   "rating": 3.8,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=JCiMdI4Li1YHrmY7%2Fc0m7W4iOBCnBb7GTqSaTEoymeI%3D"
+    },
+    {
+     "store": "Epic Games Store",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=FfZL6%2FBSq71PjCS0Klaoi8kfO9OeAbWqFFEzanhulUk%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1233570/header.jpg",
+   "desc": "Mirror's Edge™ Catalyst raises the action-adventure bar through fluid, first person action and immerses players in Faith's story as she fights for freedom.",
+   "rel": "2020-06-04",
+   "url": "https://www.cheapshark.com/redirect?dealID=JCiMdI4Li1YHrmY7%2Fc0m7W4iOBCnBb7GTqSaTEoymeI%3D"
+  },
+  {
    "id": 223428,
    "title": "Mortal Kombat 11 Ultimate",
    "genre": "Action",
@@ -1713,9 +1708,61 @@
    "desc": "Money Talks. Silence Pays. Prepare to Make a Killing. When assassins from Agent 47's contract agency, The ICA, are eliminated in a series of hits, it seems a larger, more powerful agency has entered the fray. Sensing he...",
    "rel": "2007-03-15",
    "url": "https://www.cheapshark.com/redirect?dealID=2UqLyfZAFXpy7n5Uf9v2xwgCFKdnEQqVLvt6%2FkOSuYg%3D"
+  },
+  {
+   "id": 161365,
+   "title": "Creepy Castle",
+   "genre": "RPG",
+   "plat": "Steam",
+   "sale": 330,
+   "normal": 3330,
+   "hue": 192,
+   "rating": 4.45,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=3FFfnBUmi2PARfcIDAWMtXQ4YusXHZ0OB7CV04d4wgc%3D"
+    }
+   ],
+   "lowest": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/450440/header.jpg",
+   "desc": "A conspiracy is welling deep within the stone walls of an ancient castle.The keep’s master is leading its denizens to construct a revolutionary new device made to move the world forward onto a new path of evolution.",
+   "rel": "2016-10-31",
+   "url": "https://www.cheapshark.com/redirect?dealID=3FFfnBUmi2PARfcIDAWMtXQ4YusXHZ0OB7CV04d4wgc%3D"
   }
  ],
  "news": [
+  {
+   "id": 200709968,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2026-12-31T12:00:00.000Z",
+   "g": {
+    "id": 300190547,
+    "genre": "Action",
+    "hue": 107
+   }
+  },
+  {
+   "id": 200583882,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "The seventh RPS Christmas Cracker 2026",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2026-12-31T10:00:00.000Z",
+   "g": {
+    "id": 300763218,
+    "genre": "Action",
+    "hue": 18
+   }
+  },
   {
    "id": 200052489,
    "cat": "NEWS",
@@ -1909,36 +1956,6 @@
     "id": 300491485,
     "genre": "Action",
     "hue": 85
-   }
-  },
-  {
-   "id": 200807055,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-29T23:07:14.000Z",
-   "g": {
-    "id": 300246644,
-    "genre": "Action",
-    "hue": 44
-   }
-  },
-  {
-   "id": 200011434,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-29T20:00:00.000Z",
-   "g": {
-    "id": 300813783,
-    "genre": "Action",
-    "hue": 183
    }
   }
  ],
@@ -2142,16 +2159,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -3394,16 +3401,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1717120/header.jpg"
   },
   {
-   "id": 818320,
-   "title": "LEGO The Incredibles",
-   "usd": 1.99,
-   "usdNormal": 39.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 248,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/818320/header.jpg"
-  },
-  {
    "id": 1238840,
    "title": "Battlefield 1",
    "usd": 1.99,
@@ -4344,6 +4341,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3120300/header.jpg"
   },
   {
+   "id": 1912710,
+   "title": "Hidden Post-Apocalyptic Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 233,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912710/header.jpg"
+  },
+  {
+   "id": 1902210,
+   "title": "Hidden Floating City Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Simulation",
+   "hue": 14,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1902210/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4355,6 +4372,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg"
   },
   {
+   "id": 4338990,
+   "title": "Cthulhu: The Cosmic Abyss – Eldritch Soundtrack",
+   "usd": 14.99,
+   "usdNormal": 49.99,
+   "off": 70,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 26,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4338990/header.jpg"
+  },
+  {
    "id": 1091500,
    "title": "Cyberpunk 2077",
    "usd": 17.99,
@@ -4364,17 +4392,6 @@
    "genre": "Action",
    "hue": 219,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
-  },
-  {
-   "id": 266410,
-   "title": "iRacing",
-   "usd": 4.63,
-   "usdNormal": 11.59,
-   "off": 60,
-   "endsAt": 1799085600000,
-   "genre": "Racing",
-   "hue": 79,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
   },
   {
    "id": 3764200,
@@ -4465,37 +4482,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
   },
   {
-   "id": 4486230,
-   "title": "Dig n Fight",
-   "usd": 2.99,
-   "usdNormal": 3.99,
-   "off": 25,
-   "endsAt": 1799863206000,
+   "id": 5389470,
+   "title": "Desktop Xianxia",
+   "usd": 4.2,
+   "usdNormal": 6,
+   "off": 30,
+   "endsAt": 1799949614000,
    "genre": "Action",
-   "hue": 240,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4486230/header.jpg"
+   "hue": 174,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5389470/header.jpg"
   },
   {
-   "id": 4981020,
-   "title": "Chess of the Hidden Gates",
-   "usd": 9.74,
-   "usdNormal": 12.99,
-   "off": 25,
-   "endsAt": 1799863259000,
+   "id": 5495910,
+   "title": "Meka Gakuen",
+   "usd": 11.89,
+   "usdNormal": 16.99,
+   "off": 30,
+   "endsAt": 1799344843000,
    "genre": "Action",
-   "hue": 258,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4981020/header.jpg"
+   "hue": 87,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5495910/header.jpg"
   },
   {
-   "id": 5158210,
-   "title": "萌塔物语",
-   "usd": 9,
-   "usdNormal": 12,
-   "off": 25,
-   "endsAt": 1799863215000,
+   "id": 2288340,
+   "title": "ACE COMBAT 8: WINGS OF THEVE",
+   "usd": 48.99,
+   "usdNormal": 69.99,
+   "off": 30,
+   "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 356,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5158210/header.jpg"
+   "hue": 318,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
    "id": 2406770,
@@ -4507,6 +4524,17 @@
    "genre": "Action",
    "hue": 149,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
+  },
+  {
+   "id": 5158210,
+   "title": "萌塔物语",
+   "usd": 9,
+   "usdNormal": 12,
+   "off": 25,
+   "endsAt": 1799863215000,
+   "genre": "Action",
+   "hue": 356,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5158210/header.jpg"
   },
   {
    "id": 3833330,
@@ -4531,6 +4559,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5060750/header.jpg"
   },
   {
+   "id": 5529440,
+   "title": "Movavi Video Editor 2027",
+   "usd": 79.96,
+   "usdNormal": 99.95,
+   "off": 20,
+   "endsAt": 1799344804000,
+   "genre": "Action",
+   "hue": 321,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5529440/header.jpg"
+  },
+  {
    "id": 5548010,
    "title": "Anna - Chapter 1",
    "usd": 3.99,
@@ -4542,15 +4581,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5548010/header.jpg"
   },
   {
-   "id": 5795900,
-   "title": "呪巣 -零ノ章-",
-   "usd": 7.19,
-   "usdNormal": 8.99,
+   "id": 5809770,
+   "title": "Peghelm",
+   "usd": 3.99,
+   "usdNormal": 4.99,
    "off": 20,
-   "endsAt": 1799863259000,
+   "endsAt": 1799863221000,
    "genre": "Action",
-   "hue": 43,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5795900/header.jpg"
+   "hue": 224,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5809770/header.jpg"
+  },
+  {
+   "id": 1203620,
+   "title": "Enshrouded",
+   "usd": 31.99,
+   "usdNormal": 39.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
   },
   {
    "id": 1799840,
@@ -4564,6 +4614,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
+   "id": 3321460,
+   "title": "Crimson Desert Enhanced",
+   "usd": 55.99,
+   "usdNormal": 69.99,
+   "off": 20,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 80,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg"
+  },
+  {
    "id": 4778320,
    "title": "Aiya Desire",
    "usd": 6.79,
@@ -4573,17 +4634,6 @@
    "genre": "Action",
    "hue": 210,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4778320/header.jpg"
-  },
-  {
-   "id": 5582460,
-   "title": "The Water Listens",
-   "usd": 7.64,
-   "usdNormal": 8.99,
-   "off": 15,
-   "endsAt": 1799258421000,
-   "genre": "Action",
-   "hue": 4,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5582460/header.jpg"
   },
   {
    "id": 5843130,
@@ -4597,26 +4647,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5843130/header.jpg"
   },
   {
-   "id": 4733370,
-   "title": "Dimension Contortion Lover!!",
-   "usd": 22.49,
-   "usdNormal": 24.99,
-   "off": 10,
-   "endsAt": 1799258436000,
+   "id": 5844500,
+   "title": "Clean Your Sh*t",
+   "usd": 5.94,
+   "usdNormal": 6.99,
+   "off": 15,
+   "endsAt": 1799344821000,
    "genre": "Action",
-   "hue": 243,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4733370/header.jpg"
+   "hue": 29,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5844500/header.jpg"
   },
   {
-   "id": 5223840,
-   "title": "Café au Lewd Live! Don't Let Chat Find Out...",
-   "usd": 4.49,
-   "usdNormal": 4.99,
+   "id": 4859610,
+   "title": "Unburied",
+   "usd": 8.99,
+   "usdNormal": 9.99,
    "off": 10,
-   "endsAt": 1799863210000,
+   "endsAt": 1799949635000,
    "genre": "Action",
-   "hue": 324,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5223840/header.jpg"
+   "hue": 338,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4859610/header.jpg"
   },
   {
    "id": 5247930,
@@ -4628,6 +4678,17 @@
    "genre": "Action",
    "hue": 221,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5247930/header.jpg"
+  },
+  {
+   "id": 5646020,
+   "title": "Pop & Peek",
+   "usd": 6.29,
+   "usdNormal": 6.99,
+   "off": 10,
+   "endsAt": 1799604004000,
+   "genre": "Action",
+   "hue": 172,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5646020/header.jpg"
   },
   {
    "id": 1675200,
@@ -4660,16 +4721,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 4284760,
-   "title": "The Wicked Isles",
-   "usd": 9,
-   "usdNormal": 9,
-   "off": 0,
-   "genre": "Action",
-   "hue": 352,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4284760/header.jpg"
-  },
-  {
    "id": 4923200,
    "title": "The Last Night of Olivia Harrow",
    "usd": 14.99,
@@ -4678,36 +4729,6 @@
    "genre": "Action",
    "hue": 81,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4923200/header.jpg"
-  },
-  {
-   "id": 5162890,
-   "title": "ShuiMu Ⅱ",
-   "usd": 2.99,
-   "usdNormal": 2.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 122,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5162890/header.jpg"
-  },
-  {
-   "id": 5265590,
-   "title": "VoxelShooters",
-   "usd": 9.99,
-   "usdNormal": 9.99,
-   "off": 0,
-   "genre": "Shooter",
-   "hue": 197,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5265590/header.jpg"
-  },
-  {
-   "id": 5289450,
-   "title": "Tower of Sequence",
-   "usd": 0.99,
-   "usdNormal": 0.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 267,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5289450/header.jpg"
   },
   {
    "id": 5296390,
@@ -4720,24 +4741,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5296390/header.jpg"
   },
   {
-   "id": 5505070,
-   "title": "Spring Crisis 3",
-   "usd": 5.99,
-   "usdNormal": 5.99,
-   "off": 0,
-   "genre": "Action",
-   "hue": 257,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5505070/header.jpg"
-  },
-  {
-   "id": 5715710,
-   "title": "Dear Sa_",
+   "id": 5636170,
+   "title": "Palet",
    "usd": 2.99,
    "usdNormal": 2.99,
    "off": 0,
    "genre": "Action",
-   "hue": 155,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5715710/header.jpg"
+   "hue": 82,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5636170/header.jpg"
   },
   {
    "id": 5831960,
