@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:55:21.344Z",
+ "updated": "2027-01-01T18:55:46.003Z",
  "rate": 333.91,
  "games": [
   {
@@ -75,38 +75,6 @@
    "desc": "Disco Elysium - The Final Cut is a groundbreaking role playing game. You’re a detective with a unique skill system at your disposal and a whole city to carve your path across. Interrogate unforgettable characters, crack...",
    "rel": "2019-10-15",
    "url": "https://www.cheapshark.com/redirect?dealID=Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D"
-  },
-  {
-   "id": 259611,
-   "title": "The Gap",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 1330,
-   "normal": 6670,
-   "hue": 103,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 1330,
-     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 1670,
-     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
-    },
-    {
-     "store": "Epic Games Store",
-     "price": 6670,
-     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
-    }
-   ],
-   "lowest": 350,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
-   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
-   "rel": "2023-10-19",
-   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
   },
   {
    "id": 146697,
@@ -1719,9 +1687,86 @@
    "desc": "Shoot, hack and grind your way through waves of sentient office appliances in Megabonk-like roguelite action. Level up, unlock upgrades and play in singleplayer or up to 4-player coop while 360 no-scoping on an office...",
    "rel": "2026-03-31",
    "url": "https://www.cheapshark.com/redirect?dealID=MxbcN1Wl2PrGnxWvGCg0VQV9q%2BBYECIBTq8NcFN%2F2J4%3D"
+  },
+  {
+   "id": 456,
+   "title": "Tomb Raider: Anniversary",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 330,
+   "normal": 3000,
+   "hue": 219,
+   "rating": 3.9,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=3zucYvHbJS202YS97ITT1PU%2BA%2Fl2RdF52OChuSszomU%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 3000,
+     "url": "https://www.cheapshark.com/redirect?dealID=x1tWXn4JqhymGpDor5yB1eZIgyS2ZACkeRcD5unj4Zk%3D"
+    }
+   ],
+   "lowest": 270,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/8000/header.jpg",
+   "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
+   "rel": "2007-06-05",
+   "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
   }
  ],
  "news": [
+  {
+   "id": 200807807,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2027-01-01T18:00:00.000Z",
+   "g": {
+    "id": 300882831,
+    "genre": "Action",
+    "hue": 111
+   }
+  },
+  {
+   "id": 200108690,
+   "cat": "UPCOMING",
+   "col": "#7ee0a0",
+   "title": "It's happening! Skyblivion finally has a release date",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2027-01-01T17:50:25.000Z",
+   "g": {
+    "id": 300627107,
+    "genre": "Action",
+    "hue": 347
+   }
+  },
+  {
+   "id": 200765115,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2027-01-01T15:57:33.000Z",
+   "g": {
+    "id": 300053988,
+    "genre": "RPG",
+    "hue": 348
+   }
+  },
   {
    "id": 200613419,
    "cat": "NEWS",
@@ -1900,51 +1945,6 @@
     "id": 300190547,
     "genre": "Action",
     "hue": 107
-   }
-  },
-  {
-   "id": 200583882,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "The seventh RPS Christmas Cracker 2026",
-   "sum": "",
-   "nolink": true,
-   "src": "Rock Paper Shotgun",
-   "date": "2026-12-31T10:00:00.000Z",
-   "g": {
-    "id": 300763218,
-    "genre": "Action",
-    "hue": 18
-   }
-  },
-  {
-   "id": 200052489,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-31T03:06:04.000Z",
-   "g": {
-    "id": 300504762,
-    "genre": "Action",
-    "hue": 42
-   }
-  },
-  {
-   "id": 200574325,
-   "cat": "NEWS",
-   "col": "var(--lime)",
-   "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-30T23:15:21.000Z",
-   "g": {
-    "id": 300857698,
-    "genre": "Action",
-    "hue": 178
    }
   }
  ],
@@ -2148,16 +2148,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4350,6 +4340,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912710/header.jpg"
   },
   {
+   "id": 1902210,
+   "title": "Hidden Floating City Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Simulation",
+   "hue": 14,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1902210/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4372,6 +4372,17 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
   },
   {
+   "id": 3768760,
+   "title": "007 First Light",
+   "usd": 34.99,
+   "usdNormal": 69.99,
+   "off": 50,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 213,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/header.jpg"
+  },
+  {
    "id": 3764200,
    "title": "Resident Evil Requiem",
    "usd": 39.89,
@@ -4383,17 +4394,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764200/header.jpg"
   },
   {
-   "id": 4659410,
-   "title": "Gun Dealer Simulator",
-   "usd": 11.99,
-   "usdNormal": 19.99,
-   "off": 40,
-   "endsAt": 1800036052000,
-   "genre": "Simulation",
-   "hue": 157,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4659410/header.jpg"
-  },
-  {
    "id": 5827780,
    "title": "Egguevo Over The Breakfast Tower",
    "usd": 8.99,
@@ -4403,6 +4403,17 @@
    "genre": "Action",
    "hue": 131,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5827780/header.jpg"
+  },
+  {
+   "id": 5865520,
+   "title": "Window Washer",
+   "usd": 2.99,
+   "usdNormal": 4.99,
+   "off": 40,
+   "endsAt": 1800036016000,
+   "genre": "Action",
+   "hue": 228,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5865520/header.jpg"
   },
   {
    "id": 1086940,
@@ -4427,6 +4438,39 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
+   "id": 5672320,
+   "title": "Mine Puncher",
+   "usd": 3.95,
+   "usdNormal": 5.99,
+   "off": 34,
+   "endsAt": 1800036037000,
+   "genre": "Action",
+   "hue": 254,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5672320/header.jpg"
+  },
+  {
+   "id": 1656740,
+   "title": "Mercenary Operator: Wolves",
+   "usd": 6.99,
+   "usdNormal": 9.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 84,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1656740/header.jpg"
+  },
+  {
+   "id": 2551780,
+   "title": "Midnight Monitor: Anomaly Watch",
+   "usd": 6.99,
+   "usdNormal": 9.99,
+   "off": 30,
+   "endsAt": 1799398800000,
+   "genre": "Action",
+   "hue": 74,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2551780/header.jpg"
+  },
+  {
    "id": 4435490,
    "title": "Call of Duty®: Modern Warfare® 4",
    "usd": 48.99,
@@ -4449,48 +4493,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4845440/header.jpg"
   },
   {
-   "id": 5731980,
-   "title": "Ruckus Wars",
-   "usd": 8.39,
-   "usdNormal": 11.99,
+   "id": 5493930,
+   "title": "KINGS LEGACY",
+   "usd": 2.79,
+   "usdNormal": 3.99,
    "off": 30,
-   "endsAt": 1800036038000,
+   "endsAt": 1800036025000,
    "genre": "Action",
-   "hue": 10,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5731980/header.jpg"
-  },
-  {
-   "id": 2288340,
-   "title": "ACE COMBAT 8: WINGS OF THEVE",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
-  },
-  {
-   "id": 5528760,
-   "title": "GET FIT - Women’s Fitness",
-   "usd": 7.49,
-   "usdNormal": 9.99,
-   "off": 25,
-   "endsAt": 1800036002000,
-   "genre": "Action",
-   "hue": 116,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5528760/header.jpg"
-  },
-  {
-   "id": 5528770,
-   "title": "GET FIT - Men's Fitness",
-   "usd": 7.49,
-   "usdNormal": 9.99,
-   "off": 25,
-   "endsAt": 1800036009000,
-   "genre": "Action",
-   "hue": 22,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5528770/header.jpg"
+   "hue": 5,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5493930/header.jpg"
   },
   {
    "id": 2406770,
@@ -4504,15 +4515,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "usd": 15.99,
-   "usdNormal": 19.99,
+   "id": 1203620,
+   "title": "Enshrouded",
+   "usd": 31.99,
+   "usdNormal": 39.99,
    "off": 20,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 166,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
   },
   {
    "id": 4860520,
@@ -4537,15 +4548,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5384870/header.jpg"
   },
   {
-   "id": 1203620,
-   "title": "Enshrouded",
-   "usd": 31.99,
-   "usdNormal": 39.99,
+   "id": 5788890,
+   "title": "Dustline: Canyon Racers",
+   "usd": 3.99,
+   "usdNormal": 4.99,
+   "off": 20,
+   "endsAt": 1800036011000,
+   "genre": "Action",
+   "hue": 254,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5788890/header.jpg"
+  },
+  {
+   "id": 1799840,
+   "title": "Queen's Domain",
+   "usd": 15.99,
+   "usdNormal": 19.99,
    "off": 20,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 33,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
+   "hue": 166,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
    "id": 3321460,
@@ -4581,28 +4603,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4713090/header.jpg"
   },
   {
-   "id": 1624040,
-   "title": "Desktop Mochi",
-   "usd": 3.59,
-   "usdNormal": 3.99,
-   "off": 10,
-   "endsAt": 1800036039000,
-   "genre": "Action",
-   "hue": 126,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1624040/header.jpg"
-  },
-  {
-   "id": 5127630,
-   "title": "Nostalgiallo",
-   "usd": 3.59,
-   "usdNormal": 3.99,
-   "off": 10,
-   "endsAt": 1799431248000,
-   "genre": "Action",
-   "hue": 301,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5127630/header.jpg"
-  },
-  {
    "id": 5268510,
    "title": "Eureka's Puff Kitty",
    "usd": 9.89,
@@ -4625,37 +4625,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5733960/header.jpg"
   },
   {
-   "id": 5830020,
-   "title": "Slime All Pools!",
-   "usd": 2.69,
-   "usdNormal": 2.99,
+   "id": 5818110,
+   "title": "Dundustry",
+   "usd": 8.09,
+   "usdNormal": 8.99,
    "off": 10,
-   "endsAt": 1800036057000,
+   "endsAt": 1799431210000,
    "genre": "Action",
-   "hue": 25,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5830020/header.jpg"
-  },
-  {
-   "id": 5855120,
-   "title": "Turtle Soup Detective",
-   "usd": 7.19,
-   "usdNormal": 7.99,
-   "off": 10,
-   "endsAt": 1799431213000,
-   "genre": "Action",
-   "hue": 16,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5855120/header.jpg"
-  },
-  {
-   "id": 5859130,
-   "title": "Last One",
-   "usd": 3.59,
-   "usdNormal": 3.99,
-   "off": 10,
-   "endsAt": 1799431239000,
-   "genre": "Action",
-   "hue": 84,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5859130/header.jpg"
+   "hue": 262,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5818110/header.jpg"
   },
   {
    "id": 1675200,
@@ -4718,34 +4696,44 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5267020/header.jpg"
   },
   {
-   "id": 5434170,
-   "title": "Swish & Repeat: Basketball Idle",
+   "id": 5327930,
+   "title": "Magical Angel Princess Lynn",
+   "usd": 12,
+   "usdNormal": 12,
+   "off": 0,
+   "genre": "Action",
+   "hue": 293,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5327930/header.jpg"
+  },
+  {
+   "id": 5715370,
+   "title": "DEATH ROVER",
    "usd": 4.99,
    "usdNormal": 4.99,
    "off": 0,
-   "genre": "Sports",
-   "hue": 214,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5434170/header.jpg"
+   "genre": "Action",
+   "hue": 210,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5715370/header.jpg"
   },
   {
-   "id": 5674150,
-   "title": "American Craps",
-   "usd": 14.99,
-   "usdNormal": 14.99,
+   "id": 5776060,
+   "title": "Backseat Hero",
+   "usd": 10,
+   "usdNormal": 10,
    "off": 0,
    "genre": "Action",
-   "hue": 189,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5674150/header.jpg"
+   "hue": 118,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5776060/header.jpg"
   },
   {
-   "id": 5831030,
-   "title": "Vector Core",
-   "usd": 3,
-   "usdNormal": 3,
+   "id": 5839330,
+   "title": "Neon Roads 2030",
+   "usd": 6.99,
+   "usdNormal": 6.99,
    "off": 0,
    "genre": "Action",
-   "hue": 316,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5831030/header.jpg"
+   "hue": 330,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5839330/header.jpg"
   },
   {
    "id": 5871390,
