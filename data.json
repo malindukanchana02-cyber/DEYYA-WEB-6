@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T21:44:34.073Z",
- "rate": 333.91,
+ "updated": "2027-01-02T01:04:33.144Z",
+ "rate": 334.06,
  "games": [
   {
    "id": 100702953,
@@ -22,19 +22,19 @@
    "title": "Titan Quest II",
    "genre": "RPG",
    "plat": "Epic Games Store",
-   "sale": 8810,
-   "normal": 13350,
+   "sale": 8820,
+   "normal": 13360,
    "hue": 82,
    "rating": 4.05,
    "offers": [
     {
      "store": "Epic Games Store",
-     "price": 8810,
+     "price": 8820,
      "url": "https://www.cheapshark.com/redirect?dealID=1vyW4s%2FGlAPdfnHgKED0yjaNecvWkF0FUp0jgZ4mbrE%3D"
     },
     {
      "store": "Steam",
-     "price": 8810,
+     "price": 8820,
      "url": "https://www.cheapshark.com/redirect?dealID=gKTRcUfk8VzsQaDqXGfUwSlNpAq%2BjNOGwYOxoHEa6G0%3D"
     }
    ],
@@ -50,7 +50,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 1330,
-   "normal": 13350,
+   "normal": 13360,
    "hue": 64,
    "rating": 4.6,
    "offers": [
@@ -77,44 +77,12 @@
    "url": "https://www.cheapshark.com/redirect?dealID=Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D"
   },
   {
-   "id": 259611,
-   "title": "The Gap",
-   "genre": "Adventure",
-   "plat": "Steam",
-   "sale": 1330,
-   "normal": 6670,
-   "hue": 103,
-   "rating": 4.7,
-   "offers": [
-    {
-     "store": "Steam",
-     "price": 1330,
-     "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
-    },
-    {
-     "store": "GOG",
-     "price": 1670,
-     "url": "https://www.cheapshark.com/redirect?dealID=COIPkO5ZhDvnB6EGrTCRNXBc%2FWJbeOh5%2Bg9TeNILIoA%3D"
-    },
-    {
-     "store": "Epic Games Store",
-     "price": 6670,
-     "url": "https://www.cheapshark.com/redirect?dealID=4is04AdiDIQUcWYgeSsdmVEIphxAtFnfyjtGV951Hl4%3D"
-    }
-   ],
-   "lowest": 350,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458300/header.jpg",
-   "desc": "Driven by a rare neurological affliction plaguing his family, Joshua has to recover his memories by exploring parallel realities through déjà vu. Facing the innermost depths of his past – moments both joyous and painful...",
-   "rel": "2023-10-19",
-   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D"
-  },
-  {
    "id": 146697,
    "title": "Divinity: Original Sin - Enhanced Edition",
    "genre": "RPG",
    "plat": "Steam",
    "sale": 1330,
-   "normal": 13350,
+   "normal": 13360,
    "hue": 192,
    "rating": 4.3,
    "offers": [
@@ -141,7 +109,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 660,
-   "normal": 13350,
+   "normal": 13360,
    "hue": 301,
    "rating": 3.5,
    "offers": [
@@ -185,7 +153,7 @@
    "genre": "Simulation",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 10010,
+   "normal": 10020,
    "hue": 251,
    "rating": 4.7,
    "offers": [
@@ -217,7 +185,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 660,
-   "normal": 13350,
+   "normal": 13360,
    "hue": 299,
    "rating": 4.3,
    "offers": [
@@ -239,7 +207,7 @@
    "genre": "RPG",
    "plat": "Fanatical",
    "sale": 560,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 31,
    "rating": 4.55,
    "offers": [
@@ -271,7 +239,7 @@
    "genre": "RPG",
    "plat": "GameBillet",
    "sale": 2340,
-   "normal": 11680,
+   "normal": 11690,
    "hue": 359,
    "rating": 4.7,
    "offers": [
@@ -282,7 +250,7 @@
     },
     {
      "store": "GreenManGaming",
-     "price": 2370,
+     "price": 2380,
      "url": "https://www.cheapshark.com/redirect?dealID=3L68EO5oO8IpJ7%2FSiPokrMEUl4oW0EmVoFktcPw12%2Bg%3D"
     },
     {
@@ -325,7 +293,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 660,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 129,
    "rating": 4.4,
    "offers": [
@@ -357,7 +325,7 @@
    "genre": "Strategy",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 10010,
+   "normal": 10020,
    "hue": 15,
    "rating": 4.75,
    "offers": [
@@ -443,7 +411,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 660,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 262,
    "rating": 4.5,
    "offers": [
@@ -475,7 +443,7 @@
    "genre": "Simulation",
    "plat": "Steam",
    "sale": 660,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 76,
    "rating": 4.8,
    "offers": [
@@ -524,7 +492,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 750,
-   "normal": 8340,
+   "normal": 8350,
    "hue": 189,
    "rating": 3.45,
    "offers": [
@@ -600,7 +568,7 @@
    "genre": "Strategy",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 10010,
+   "normal": 10020,
    "hue": 251,
    "rating": 4,
    "offers": [
@@ -616,7 +584,7 @@
     },
     {
      "store": "Fanatical",
-     "price": 10010,
+     "price": 10020,
      "url": "https://www.cheapshark.com/redirect?dealID=JiyofpdvaidhbrzNOH2ZNG7vrWK9yjWBO%2FDly3nnhjA%3D"
     }
    ],
@@ -632,7 +600,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 830,
-   "normal": 16690,
+   "normal": 16700,
    "hue": 336,
    "rating": 3.55,
    "offers": [
@@ -654,7 +622,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 830,
-   "normal": 8340,
+   "normal": 8350,
    "hue": 84,
    "rating": 4.8,
    "offers": [
@@ -676,7 +644,7 @@
    "genre": "Strategy",
    "plat": "Steam",
    "sale": 1330,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 260,
    "rating": 4.6,
    "offers": [
@@ -692,7 +660,7 @@
     },
     {
      "store": "Gamesplanet",
-     "price": 6670,
+     "price": 6680,
      "url": "https://www.cheapshark.com/redirect?dealID=xl8KMfr%2Bl5VAXiPWx4I4BPpQ64Gupd7Ij6ZmUvqZz%2Bw%3D"
     }
    ],
@@ -708,7 +676,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 1600,
-   "normal": 20030,
+   "normal": 20040,
    "hue": 284,
    "rating": 3.9,
    "offers": [
@@ -772,7 +740,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 660,
-   "normal": 13350,
+   "normal": 13360,
    "hue": 302,
    "rating": 4.15,
    "offers": [
@@ -794,7 +762,7 @@
    "genre": "Adventure",
    "plat": "GameBillet",
    "sale": 1700,
-   "normal": 20030,
+   "normal": 20040,
    "hue": 297,
    "rating": 4.25,
    "offers": [
@@ -826,7 +794,7 @@
    "genre": "Action",
    "plat": "GameBillet",
    "sale": 690,
-   "normal": 8340,
+   "normal": 8350,
    "hue": 328,
    "rating": 4.25,
    "offers": [
@@ -858,7 +826,7 @@
    "genre": "Strategy",
    "plat": "WinGameStore",
    "sale": 830,
-   "normal": 13350,
+   "normal": 13360,
    "hue": 170,
    "rating": 4.7,
    "offers": [
@@ -890,7 +858,7 @@
    "genre": "Horror",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 10010,
+   "normal": 10020,
    "hue": 206,
    "rating": 4.6,
    "offers": [
@@ -966,7 +934,7 @@
    "genre": "Simulation",
    "plat": "Fanatical",
    "sale": 800,
-   "normal": 10010,
+   "normal": 10020,
    "hue": 358,
    "rating": 4.6,
    "offers": [
@@ -998,7 +966,7 @@
    "genre": "Adventure",
    "plat": "GOG",
    "sale": 660,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 310,
    "rating": 4.75,
    "offers": [
@@ -1030,7 +998,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 660,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 150,
    "rating": 4.5,
    "offers": [
@@ -1052,7 +1020,7 @@
    "genre": "Horror",
    "plat": "Steam",
    "sale": 2000,
-   "normal": 20030,
+   "normal": 20040,
    "hue": 202,
    "rating": 4.45,
    "offers": [
@@ -1074,7 +1042,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 830,
-   "normal": 8340,
+   "normal": 8350,
    "hue": 97,
    "rating": 4.5,
    "offers": [
@@ -1122,7 +1090,7 @@
     },
     {
      "store": "Fanatical",
-     "price": 4160,
+     "price": 4170,
      "url": "https://www.cheapshark.com/redirect?dealID=0k8e4w37WO7%2BPChEl2DEIFfo6m8qVdb7kJPSnsXEk8w%3D"
     }
    ],
@@ -1137,14 +1105,14 @@
    "title": "Prison Architect",
    "genre": "Strategy",
    "plat": "GameBillet",
-   "sale": 870,
-   "normal": 10010,
+   "sale": 880,
+   "normal": 10020,
    "hue": 304,
    "rating": 4.4,
    "offers": [
     {
      "store": "GameBillet",
-     "price": 870,
+     "price": 880,
      "url": "https://www.cheapshark.com/redirect?dealID=8iT7YayV%2BVkYbIrHIbAQpdRhg0BzDjrIzwOZ3bZQ5wQ%3D"
     },
     {
@@ -1202,7 +1170,7 @@
    "genre": "Action",
    "plat": "GameBillet",
    "sale": 1370,
-   "normal": 16690,
+   "normal": 16700,
    "hue": 292,
    "rating": 4.25,
    "offers": [
@@ -1234,7 +1202,7 @@
    "genre": "Adventure",
    "plat": "Steam",
    "sale": 660,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 324,
    "rating": 4.75,
    "offers": [
@@ -1256,7 +1224,7 @@
    "genre": "Strategy",
    "plat": "Steam",
    "sale": 660,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 5,
    "rating": 4.7,
    "offers": [
@@ -1272,7 +1240,7 @@
     },
     {
      "store": "GOG",
-     "price": 2330,
+     "price": 2340,
      "url": "https://www.cheapshark.com/redirect?dealID=IJjEXBFpB4x8GQ9zymFZSj9kcgfBBaOXexfoRx1oPf0%3D"
     }
    ],
@@ -1288,7 +1256,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 2000,
-   "normal": 20030,
+   "normal": 20040,
    "hue": 102,
    "rating": 4.55,
    "offers": [
@@ -1310,7 +1278,7 @@
    "genre": "Horror",
    "plat": "Steam",
    "sale": 2000,
-   "normal": 20030,
+   "normal": 20040,
    "hue": 197,
    "rating": 3.6,
    "offers": [
@@ -1326,7 +1294,7 @@
     },
     {
      "store": "GreenManGaming",
-     "price": 2610,
+     "price": 2620,
      "url": "https://www.cheapshark.com/redirect?dealID=r3flmGUTqhRxUTDmXx%2BLwjm62Vjv13jLQMRd32iPPnk%3D"
     }
    ],
@@ -1342,7 +1310,7 @@
    "genre": "Adventure",
    "plat": "Steam",
    "sale": 330,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 47,
    "rating": 3.8,
    "offers": [
@@ -1369,7 +1337,7 @@
    "genre": "Action",
    "plat": "IndieGala",
    "sale": 2500,
-   "normal": 20030,
+   "normal": 20040,
    "hue": 198,
    "rating": 4.4,
    "offers": [
@@ -1389,7 +1357,7 @@
      "url": "https://www.cheapshark.com/redirect?dealID=hBzFkwXV5CCVfkjbLZexRx1fhOrxUk1Idvnte3OGtao%3D"
     }
    ],
-   "lowest": 2330,
+   "lowest": 2340,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/518699/header.jpg",
    "url": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D"
   },
@@ -1431,7 +1399,7 @@
    "genre": "Action",
    "plat": "Steam",
    "sale": 330,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 63,
    "rating": 4.2,
    "offers": [
@@ -1463,7 +1431,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 1000,
-   "normal": 6670,
+   "normal": 6680,
    "hue": 74,
    "rating": 4.35,
    "offers": [
@@ -1490,7 +1458,7 @@
    "genre": "Simulation",
    "plat": "Steam",
    "sale": 2500,
-   "normal": 16690,
+   "normal": 16700,
    "hue": 214,
    "rating": 3.85,
    "offers": [
@@ -1501,12 +1469,12 @@
     },
     {
      "store": "GreenManGaming",
-     "price": 2500,
+     "price": 2510,
      "url": "https://www.cheapshark.com/redirect?dealID=4nISvW6CdcGhIWqmlMNyWGfMemSHeBQhZjbWKHrb0Dg%3D"
     },
     {
      "store": "Epic Games Store",
-     "price": 16690,
+     "price": 16700,
      "url": "https://www.cheapshark.com/redirect?dealID=Q%2FG36SByFK5fUA9fKhyVMEJr%2B0XuKuvs%2B7hBNciv%2Fmg%3D"
     }
    ],
@@ -1522,7 +1490,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 320,
-   "normal": 2330,
+   "normal": 2340,
    "hue": 71,
    "rating": 4,
    "offers": [
@@ -1549,7 +1517,7 @@
    "genre": "Shooter",
    "plat": "Steam",
    "sale": 410,
-   "normal": 8340,
+   "normal": 8350,
    "hue": 118,
    "rating": 4.05,
    "offers": [
@@ -1581,7 +1549,7 @@
    "genre": "Adventure",
    "plat": "GameBillet",
    "sale": 1130,
-   "normal": 13350,
+   "normal": 13360,
    "hue": 314,
    "rating": 4.4,
    "offers": [
@@ -1667,7 +1635,7 @@
    "genre": "RPG",
    "plat": "Steam",
    "sale": 830,
-   "normal": 8340,
+   "normal": 8350,
    "hue": 29,
    "rating": 4.7,
    "offers": [
@@ -1719,6 +1687,38 @@
    "desc": "Shoot, hack and grind your way through waves of sentient office appliances in Megabonk-like roguelite action. Level up, unlock upgrades and play in singleplayer or up to 4-player coop while 360 no-scoping on an office...",
    "rel": "2026-03-31",
    "url": "https://www.cheapshark.com/redirect?dealID=MxbcN1Wl2PrGnxWvGCg0VQV9q%2BBYECIBTq8NcFN%2F2J4%3D"
+  },
+  {
+   "id": 456,
+   "title": "Tomb Raider: Anniversary",
+   "genre": "Adventure",
+   "plat": "Steam",
+   "sale": 330,
+   "normal": 3000,
+   "hue": 219,
+   "rating": 3.9,
+   "offers": [
+    {
+     "store": "Steam",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
+    },
+    {
+     "store": "GOG",
+     "price": 330,
+     "url": "https://www.cheapshark.com/redirect?dealID=3zucYvHbJS202YS97ITT1PU%2BA%2Fl2RdF52OChuSszomU%3D"
+    },
+    {
+     "store": "GreenManGaming",
+     "price": 3000,
+     "url": "https://www.cheapshark.com/redirect?dealID=x1tWXn4JqhymGpDor5yB1eZIgyS2ZACkeRcD5unj4Zk%3D"
+    }
+   ],
+   "lowest": 270,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/8000/header.jpg",
+   "desc": "Tomb Raider: Anniversary retraces Lara Croft's original genre-defining adventure  globe-trotting 3rd person action-adventure in pursuit of the legendary Scion artifact. Using an enhanced 'Tomb Raider: Legend' game...",
+   "rel": "2007-06-05",
+   "url": "https://www.cheapshark.com/redirect?dealID=ryaV37fbWkAIG6ZLy%2FtViuEGOIShgUVV7kpgbYlDqQk%3D"
   }
  ],
  "news": [
@@ -2148,6 +2148,16 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
+  },
+  {
+   "id": 783090,
+   "title": "Neon",
+   "usd": 0.84,
+   "usdNormal": 16.99,
+   "off": 95,
+   "genre": "Action",
+   "hue": 70,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4340,16 +4350,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912710/header.jpg"
   },
   {
-   "id": 1902210,
-   "title": "Hidden Floating City Top-Down 3D",
-   "usd": 9.99,
-   "usdNormal": 199.99,
-   "off": 95,
-   "genre": "Simulation",
-   "hue": 14,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1902210/header.jpg"
-  },
-  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4370,6 +4370,17 @@
    "genre": "Action",
    "hue": 219,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
+  },
+  {
+   "id": 3121430,
+   "title": "MK-ULTRA Psychic Defense",
+   "usd": 3.5,
+   "usdNormal": 7,
+   "off": 50,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 90,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3121430/header.jpg"
   },
   {
    "id": 3764200,
@@ -4405,37 +4416,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5576280/header.jpg"
   },
   {
-   "id": 5794170,
-   "title": "Bunny Adventure: Golden Carrot",
-   "usd": 2.99,
-   "usdNormal": 4.99,
+   "id": 5584590,
+   "title": "Ueru",
+   "usd": 6.59,
+   "usdNormal": 10.99,
    "off": 40,
-   "endsAt": 1800036017000,
-   "genre": "Adventure",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794170/header.jpg"
+   "endsAt": 1800036031000,
+   "genre": "Action",
+   "hue": 267,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5584590/header.jpg"
   },
   {
-   "id": 5825150,
-   "title": "ZorcMaw",
-   "usd": 5.99,
-   "usdNormal": 9.99,
+   "id": 5622920,
+   "title": "Kiss Me Between Blackouts",
+   "usd": 4.19,
+   "usdNormal": 6.99,
    "off": 40,
-   "endsAt": 1800036052000,
+   "endsAt": 1800036054000,
    "genre": "Action",
-   "hue": 133,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5825150/header.jpg"
-  },
-  {
-   "id": 5827780,
-   "title": "Egguevo Over The Breakfast Tower",
-   "usd": 8.99,
-   "usdNormal": 14.99,
-   "off": 40,
-   "endsAt": 1800036007000,
-   "genre": "Action",
-   "hue": 131,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5827780/header.jpg"
+   "hue": 326,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5622920/header.jpg"
   },
   {
    "id": 5865520,
@@ -4471,28 +4471,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 5672320,
-   "title": "Mine Puncher",
-   "usd": 3.95,
-   "usdNormal": 5.99,
-   "off": 34,
-   "endsAt": 1800036037000,
-   "genre": "Action",
-   "hue": 254,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5672320/header.jpg"
-  },
-  {
-   "id": 1656740,
-   "title": "Mercenary Operator: Wolves",
-   "usd": 6.99,
-   "usdNormal": 9.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 84,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1656740/header.jpg"
-  },
-  {
    "id": 2551780,
    "title": "Midnight Monitor: Anomaly Watch",
    "usd": 6.99,
@@ -4513,6 +4491,28 @@
    "genre": "Action",
    "hue": 134,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
+  },
+  {
+   "id": 5679500,
+   "title": "Çiğdem",
+   "usd": 2.79,
+   "usdNormal": 3.99,
+   "off": 30,
+   "endsAt": 1799431212000,
+   "genre": "Action",
+   "hue": 15,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5679500/header.jpg"
+  },
+  {
+   "id": 2288340,
+   "title": "ACE COMBAT 8: WINGS OF THEVE",
+   "usd": 48.99,
+   "usdNormal": 69.99,
+   "off": 30,
+   "endsAt": 1799085600000,
+   "genre": "Action",
+   "hue": 318,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
   },
   {
    "id": 2406770,
@@ -4537,26 +4537,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4033820/header.jpg"
   },
   {
-   "id": 4860520,
-   "title": "Night Noodles",
-   "usd": 3.99,
-   "usdNormal": 4.99,
-   "off": 20,
-   "endsAt": 1799431223000,
-   "genre": "Action",
-   "hue": 52,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4860520/header.jpg"
-  },
-  {
-   "id": 5145090,
-   "title": "Mafia Wife: Forbidden Affair",
-   "usd": 6.39,
-   "usdNormal": 7.99,
-   "off": 20,
-   "endsAt": 1800036017000,
-   "genre": "Action",
-   "hue": 125,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5145090/header.jpg"
+   "id": 4561460,
+   "title": "Housewife Simulator",
+   "usd": 7.49,
+   "usdNormal": 9.99,
+   "off": 25,
+   "endsAt": 1799431255000,
+   "genre": "Simulation",
+   "hue": 173,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4561460/header.jpg"
   },
   {
    "id": 1203620,
@@ -4581,17 +4570,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/header.jpg"
   },
   {
-   "id": 3751260,
-   "title": "The Blood of Dawnwalker",
-   "usd": 55.99,
-   "usdNormal": 69.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 118,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751260/header.jpg"
-  },
-  {
    "id": 5335510,
    "title": "Moon Sweepers",
    "usd": 7.19,
@@ -4603,26 +4581,37 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg"
   },
   {
-   "id": 4440440,
-   "title": "FLEETING ESCAPE",
-   "usd": 7.64,
-   "usdNormal": 8.99,
+   "id": 5202570,
+   "title": "Mournhill",
+   "usd": 5.09,
+   "usdNormal": 5.99,
    "off": 15,
-   "endsAt": 1799431208000,
+   "endsAt": 1799431234000,
    "genre": "Action",
-   "hue": 221,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4440440/header.jpg"
+   "hue": 48,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5202570/header.jpg"
   },
   {
-   "id": 5819680,
-   "title": "Wayfellow",
-   "usd": 11.04,
-   "usdNormal": 12.99,
+   "id": 5619180,
+   "title": "Pixel Sweep",
+   "usd": 6.79,
+   "usdNormal": 7.99,
    "off": 15,
-   "endsAt": 1800036018000,
+   "endsAt": 1799431236000,
    "genre": "Action",
-   "hue": 326,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5819680/header.jpg"
+   "hue": 322,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5619180/header.jpg"
+  },
+  {
+   "id": 5717460,
+   "title": "Forge and Empire",
+   "usd": 4.24,
+   "usdNormal": 4.99,
+   "off": 15,
+   "endsAt": 1799690441000,
+   "genre": "Action",
+   "hue": 270,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5717460/header.jpg"
   },
   {
    "id": 5849740,
@@ -4634,6 +4623,17 @@
    "genre": "Action",
    "hue": 113,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5849740/header.jpg"
+  },
+  {
+   "id": 5852230,
+   "title": "A Little Grass on Mars",
+   "usd": 6.79,
+   "usdNormal": 7.99,
+   "off": 15,
+   "endsAt": 1799690455000,
+   "genre": "Action",
+   "hue": 33,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5852230/header.jpg"
   },
   {
    "id": 4588890,
@@ -4680,17 +4680,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5710800/header.jpg"
   },
   {
-   "id": 5733960,
-   "title": "Pair Power Party Plot",
-   "usd": 3.59,
-   "usdNormal": 3.99,
-   "off": 10,
-   "endsAt": 1799431259000,
-   "genre": "Action",
-   "hue": 188,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5733960/header.jpg"
-  },
-  {
    "id": 5818110,
    "title": "Dundustry",
    "usd": 8.09,
@@ -4700,17 +4689,6 @@
    "genre": "Action",
    "hue": 262,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5818110/header.jpg"
-  },
-  {
-   "id": 5838920,
-   "title": "Ironwood Hold",
-   "usd": 13.49,
-   "usdNormal": 14.99,
-   "off": 10,
-   "endsAt": 1799431229000,
-   "genre": "Action",
-   "hue": 298,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5838920/header.jpg"
   },
   {
    "id": 5865920,
@@ -4754,24 +4732,44 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
   },
   {
-   "id": 5327930,
-   "title": "Magical Angel Princess Lynn",
-   "usd": 12,
-   "usdNormal": 12,
+   "id": 4602110,
+   "title": "Chains of Vithra",
+   "usd": 49.99,
+   "usdNormal": 49.99,
    "off": 0,
    "genre": "Action",
-   "hue": 293,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5327930/header.jpg"
+   "hue": 353,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4602110/header.jpg"
   },
   {
-   "id": 5715370,
-   "title": "DEATH ROVER",
+   "id": 5783990,
+   "title": "1 Billion Pigs",
    "usd": 4.99,
    "usdNormal": 4.99,
    "off": 0,
    "genre": "Action",
-   "hue": 210,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5715370/header.jpg"
+   "hue": 27,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5783990/header.jpg"
+  },
+  {
+   "id": 5791480,
+   "title": "Lewd Manager : World Cup",
+   "usd": 11.99,
+   "usdNormal": 11.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 101,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5791480/header.jpg"
+  },
+  {
+   "id": 5794520,
+   "title": "Blunder Begone!",
+   "usd": 3.99,
+   "usdNormal": 3.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 45,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794520/header.jpg"
   },
   {
    "id": 5849640,
