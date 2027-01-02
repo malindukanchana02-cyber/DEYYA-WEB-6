@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:01:42.953Z",
+ "updated": "2027-01-02T09:46:32.676Z",
  "rate": 334.06,
  "games": [
   {
@@ -1703,6 +1703,21 @@
  ],
  "news": [
   {
+   "id": 200179426,
+   "cat": "NEWS",
+   "col": "var(--lime)",
+   "title": "What are we all playing this weekend?",
+   "sum": "",
+   "nolink": true,
+   "src": "Rock Paper Shotgun",
+   "date": "2027-01-02T08:00:00.000Z",
+   "g": {
+    "id": 300290239,
+    "genre": "Action",
+    "hue": 79
+   }
+  },
+  {
    "id": 200807807,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1763,21 +1778,6 @@
    }
   },
   {
-   "id": 200672151,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2027-01-01T14:00:00.000Z",
-   "g": {
-    "id": 300359907,
-    "genre": "RPG",
-    "hue": 267
-   }
-  },
-  {
    "id": 200372770,
    "cat": "NEWS",
    "col": "var(--lime)",
@@ -1790,6 +1790,21 @@
     "id": 300415363,
     "genre": "Action",
     "hue": 283
+   }
+  },
+  {
+   "id": 200672151,
+   "cat": "GUIDE",
+   "col": "#ffb347",
+   "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+   "sum": "",
+   "nolink": true,
+   "src": "PC Gamer",
+   "date": "2027-01-01T14:00:00.000Z",
+   "g": {
+    "id": 300359907,
+    "genre": "RPG",
+    "hue": 267
    }
   },
   {
@@ -1910,21 +1925,6 @@
     "id": 300487391,
     "genre": "Action",
     "hue": 311
-   }
-  },
-  {
-   "id": 200709968,
-   "cat": "GUIDE",
-   "col": "#ffb347",
-   "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
-   "sum": "",
-   "nolink": true,
-   "src": "PC Gamer",
-   "date": "2026-12-31T12:00:00.000Z",
-   "g": {
-    "id": 300190547,
-    "genre": "Action",
-    "hue": 107
    }
   }
  ],
@@ -2128,16 +2128,6 @@
    "genre": "Action",
    "hue": 145,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/521430/header.jpg"
-  },
-  {
-   "id": 783090,
-   "title": "Neon",
-   "usd": 0.84,
-   "usdNormal": 16.99,
-   "off": 95,
-   "genre": "Action",
-   "hue": 70,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/783090/header.jpg"
   },
   {
    "id": 1160700,
@@ -4330,6 +4320,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912710/header.jpg"
   },
   {
+   "id": 1902210,
+   "title": "Hidden Floating City Top-Down 3D",
+   "usd": 9.99,
+   "usdNormal": 199.99,
+   "off": 95,
+   "genre": "Simulation",
+   "hue": 14,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1902210/header.jpg"
+  },
+  {
    "id": 1174180,
    "title": "Red Dead Redemption 2",
    "usd": 14.99,
@@ -4350,6 +4350,17 @@
    "genre": "Action",
    "hue": 219,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
+  },
+  {
+   "id": 266410,
+   "title": "iRacing",
+   "usd": 4.63,
+   "usdNormal": 11.59,
+   "off": 60,
+   "endsAt": 1799085600000,
+   "genre": "Racing",
+   "hue": 79,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/266410/header.jpg"
   },
   {
    "id": 3121430,
@@ -4451,17 +4462,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
   },
   {
-   "id": 4435490,
-   "title": "Call of Duty®: Modern Warfare® 4",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 134,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg"
-  },
-  {
    "id": 4535750,
    "title": "Dragon Eggs: Survivors",
    "usd": 0.7,
@@ -4471,28 +4471,6 @@
    "genre": "Action",
    "hue": 116,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4535750/header.jpg"
-  },
-  {
-   "id": 2288340,
-   "title": "ACE COMBAT 8: WINGS OF THEVE",
-   "usd": 48.99,
-   "usdNormal": 69.99,
-   "off": 30,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 318,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2288340/header.jpg"
-  },
-  {
-   "id": 2406770,
-   "title": "Bodycam",
-   "usd": 24.99,
-   "usdNormal": 33.32,
-   "off": 25,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 149,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
    "id": 4561460,
@@ -4528,15 +4506,26 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5043370/header.jpg"
   },
   {
-   "id": 5099290,
-   "title": "Dub Night Live",
-   "usd": 2.24,
-   "usdNormal": 2.99,
+   "id": 5853290,
+   "title": "Crown and Claim",
+   "usd": 4.49,
+   "usdNormal": 5.99,
+   "off": 25,
+   "endsAt": 1800036056000,
+   "genre": "Action",
+   "hue": 306,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5853290/header.jpg"
+  },
+  {
+   "id": 2406770,
+   "title": "Bodycam",
+   "usd": 24.99,
+   "usdNormal": 33.32,
    "off": 25,
    "endsAt": 1799085600000,
    "genre": "Action",
-   "hue": 43,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5099290/header.jpg"
+   "hue": 149,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2406770/header.jpg"
   },
   {
    "id": 5459930,
@@ -4561,17 +4550,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5714400/header.jpg"
   },
   {
-   "id": 1203620,
-   "title": "Enshrouded",
-   "usd": 31.99,
-   "usdNormal": 39.99,
-   "off": 20,
-   "endsAt": 1799085600000,
-   "genre": "Action",
-   "hue": 33,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg"
-  },
-  {
    "id": 5335510,
    "title": "Moon Sweepers",
    "usd": 7.19,
@@ -4594,17 +4572,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5190360/header.jpg"
   },
   {
-   "id": 5202570,
-   "title": "Mournhill",
-   "usd": 5.09,
-   "usdNormal": 5.99,
-   "off": 15,
-   "endsAt": 1799431234000,
-   "genre": "Action",
-   "hue": 48,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5202570/header.jpg"
-  },
-  {
    "id": 5628260,
    "title": "Paradox Shift",
    "usd": 8.49,
@@ -4616,15 +4583,15 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5628260/header.jpg"
   },
   {
-   "id": 5717460,
-   "title": "Forge and Empire",
-   "usd": 4.24,
-   "usdNormal": 4.99,
+   "id": 5830470,
+   "title": "The Earth Is a Cube",
+   "usd": 8.49,
+   "usdNormal": 9.99,
    "off": 15,
-   "endsAt": 1799690441000,
+   "endsAt": 1800122440000,
    "genre": "Action",
-   "hue": 270,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5717460/header.jpg"
+   "hue": 229,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5830470/header.jpg"
   },
   {
    "id": 5409480,
@@ -4660,17 +4627,6 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5627230/header.jpg"
   },
   {
-   "id": 5710800,
-   "title": "Jetsam",
-   "usd": 7.19,
-   "usdNormal": 7.99,
-   "off": 10,
-   "endsAt": 1799431220000,
-   "genre": "Action",
-   "hue": 342,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5710800/header.jpg"
-  },
-  {
    "id": 5858920,
    "title": "CASINO SMASH",
    "usd": 6.29,
@@ -4691,6 +4647,16 @@
    "genre": "Action",
    "hue": 1,
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5862550/header.jpg"
+  },
+  {
+   "id": 1202520,
+   "title": "Fallout 1st",
+   "usd": 12.99,
+   "usdNormal": 12.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 269,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202520/header.jpg"
   },
   {
    "id": 1675200,
@@ -4753,6 +4719,16 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5678500/header.jpg"
   },
   {
+   "id": 5763600,
+   "title": "Blackout",
+   "usd": 9.99,
+   "usdNormal": 9.99,
+   "off": 0,
+   "genre": "Action",
+   "hue": 271,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5763600/header.jpg"
+  },
+  {
    "id": 5791480,
    "title": "Lewd Manager : World Cup",
    "usd": 11.99,
@@ -4763,14 +4739,14 @@
    "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5791480/header.jpg"
   },
   {
-   "id": 5794520,
-   "title": "Blunder Begone!",
-   "usd": 3.99,
-   "usdNormal": 3.99,
+   "id": 5807970,
+   "title": "Three Kingdoms Defense",
+   "usd": 8.99,
+   "usdNormal": 8.99,
    "off": 0,
    "genre": "Action",
-   "hue": 45,
-   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794520/header.jpg"
+   "hue": 314,
+   "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/5807970/header.jpg"
   }
  ]
 }
